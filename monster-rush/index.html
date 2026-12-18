@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>게임 소개 | Monster Rush 가이드</title>
+  <meta name="description" content="몬스터 러시(Monster Rush) 게임 소개, 전투 가이드, 속성 상성 및 초보자 팁" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">MR</span>
+        <span class="brand-text">
+          <strong>MONSTER RUSH</strong>
+          <small>공식 게임 가이드</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="주 메뉴">
+          <a href="index.html" class="nav-link active" aria-current="page">게임 소개</a>
+          <a href="monsters.html" class="nav-link">몬스터 도감</a>
+          <a href="dungeons.html" class="nav-link">던전 가이드</a>
+          <a href="systems.html" class="nav-link">유물 · 시너지</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <!-- Hero -->
+    <section class="hero" style="background-image: url('assets/background/start_bg.png');">
+      <div class="container hero-content">
+        <div class="hero-eyebrow">⚔️ 전략 수집 · 진화 · 방치형 RPG</div>
+        <h1>몬스터 러시 (Monster Rush)<br />공식 게임 가이드</h1>
+        <p class="hero-lead">
+          149종의 몬스터를 수집하고 진화시켜 나만의 3인 파티를 완성하세요.
+          속성 상성, 포지션 보너스, 30종의 태그 시너지와 유물을 조합해
+          시작의 탑부터 무한의 탑, 원소의 신전, 챔피언 리그까지 정복할 수 있습니다.
+        </p>
+        <div class="hero-actions">
+          <a href="monsters.html" class="btn btn-primary">📖 몬스터 도감 보기 (149종)</a>
+          <a href="dungeons.html" class="btn btn-secondary">🏰 던전 &amp; 컨텐츠 안내</a>
+          <a href="systems.html" class="btn btn-secondary">✨ 유물 · 태그 시너지</a>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-pill">
+            <div class="num">149종</div>
+            <div class="lbl">수집 가능 몬스터 (전설 13종)</div>
+          </div>
+          <div class="stat-pill">
+            <div class="num">13종</div>
+            <div class="lbl">궁극의 EX 진화 지원</div>
+          </div>
+          <div class="stat-pill">
+            <div class="num">10 + 9</div>
+            <div class="lbl">월드맵 &amp; 열쇠 던전</div>
+          </div>
+          <div class="stat-pill">
+            <div class="num">30종</div>
+            <div class="lbl">파티 태그 시너지</div>
+          </div>
+          <div class="stat-pill">
+            <div class="num">10종</div>
+            <div class="lbl">영구 강화 유물</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">🎮 게임 핵심 특징</h2>
+            <p class="section-sub">몬스터 러시의 플레이 흐름과 핵심 성장 구조를 한눈에 확인하세요.</p>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          <div class="card">
+            <div class="feature-icon">🥚</div>
+            <h3>수집 · 부화 · 도감 랭크</h3>
+            <p>전투 승리 시 상대한 몬스터의 알을 획득하거나 상점에서 등급별 알을 부화시킬 수 있습니다. 동일 몬스터를 반복 획득하면 도감 성급(★)이 올라 <strong>최대 +100% 능력치 보너스</strong>를 받습니다.</p>
+          </div>
+          <div class="card">
+            <div class="feature-icon">🐉</div>
+            <h3>다단계 진화 &amp; EX 각성</h3>
+            <p>레벨이 오르면 몬스터가 외형과 스킬이 강화된 상위 형태로 진화합니다. 일부 최상위 몬스터는 <strong>Lv.300 &amp; 도감 ★5</strong> 달성 시 궁극의 <strong>EX 형태</strong>로 각성합니다.</p>
+          </div>
+          <div class="card">
+            <div class="feature-icon">🧩</div>
+            <h3>3인 파티 전략 조합</h3>
+            <p>리더 스킬, 포지션 보너스(딜러/탱커), 속성 상성, 그리고 <strong>3마리 동일 태그 시너지</strong>를 조합해 전투력을 극대화할 수 있습니다.</p>
+          </div>
+          <div class="card">
+            <div class="feature-icon">⏳</div>
+            <h3>타임스톤 회귀 &amp; 유물</h3>
+            <p>마법사의 탑 클리어 후 해금되는 <strong>타임스톤</strong>으로 회귀하면 유물과 도감 랭크를 유지한 채 빠르게 재육성하며 레벨 달성 알 보상과 유물을 파밍할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Battle & Party Guide -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">⚔️ 전투 &amp; 파티 편성 가이드</h2>
+            <p class="section-sub">파티 자리 배치와 속성 상성만 잘 활용해도 훨씬 높은 층을 돌파할 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom: 18px;">
+          <div class="card">
+            <h3>🛡️ 파티 포지션 보너스 (3인 편성)</h3>
+            <ul class="info-list">
+              <li><strong>1번 [리더] 자리</strong>: 해당 몬스터가 보유한 <strong>리더 스킬</strong>이 발동합니다.</li>
+              <li><strong>2번 [딜러] 자리</strong>: 배치된 몬스터의 <strong>공격력(ATK) +10%</strong> 보너스를 받습니다.</li>
+              <li><strong>3번 [탱커] 자리</strong>: 배치된 몬스터의 <strong>방어력(DEF) +10%</strong> 보너스를 받으며, 적의 단일 공격을 최우선으로 받아냅니다.</li>
+            </ul>
+            <p style="margin-top: 10px; font-size: 0.85rem; color: var(--text-muted);">
+              ※ 로비에서 드래그 앤 드롭으로 몬스터의 포지션을 자유롭게 변경할 수 있습니다.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>⚡ 전투 공식 &amp; 피버 모드</h3>
+            <ul class="info-list">
+              <li><strong>선공 &amp; 치명타</strong>: 민첩(AGI)이 높을수록 먼저 행동하며, 치명타 확률(5% ~ 40%)이 상승합니다.</li>
+              <li><strong>치명타 피해</strong>: 치명타 발동 시 추가 피해 보너스(+15% ~ +20%)가 적용됩니다.</li>
+              <li><strong>던전 속성 버프</strong>: 던전과 같은 속성의 아군 몬스터는 능력치 버프(+10% ~ +20%)를 얻습니다.</li>
+              <li><strong>피버 게이지</strong>: 전투 중 충전되며 발동 시 능력치 상승 및 <strong>2배속 고속 전투</strong>가 진행됩니다.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="element-chart-wrap">
+          <div class="card">
+            <h3>🔄 4대 속성 순환 상성 (유리 시 1.5배 피해)</h3>
+            <div class="cycle-flow">
+              <span class="badge elem-water">💧 물</span>
+              <span class="cycle-arrow">→ <strong>x1.5</strong></span>
+              <span class="badge elem-fire">🔥 불</span>
+              <span class="cycle-arrow">→ <strong>x1.5</strong></span>
+              <span class="badge elem-wind">🍃 바람</span>
+              <span class="cycle-arrow">→ <strong>x1.5</strong></span>
+              <span class="badge elem-earth">⛰️ 땅</span>
+              <span class="cycle-arrow">→ <strong>x1.5</strong></span>
+              <span class="badge elem-water">💧 물</span>
+            </div>
+            <p>보스 공략이 막힐 때는 보스 속성에 유리한 속성 딜러를 편성해 1.5배 약점 피해를 노려보세요.</p>
+          </div>
+
+          <div class="card">
+            <h3>✨ 빛 &amp; 어둠 상호 상성 (상호 1.5배 피해)</h3>
+            <div class="cycle-flow">
+              <span class="badge elem-light">☀️ 빛</span>
+              <span class="cycle-arrow">⇄ <strong>상호 x1.5</strong> ⇄</span>
+              <span class="badge elem-dark">🌙 어둠</span>
+            </div>
+            <p>빛과 어둠 속성은 서로에게 1.5배의 피해를 입힙니다. 강력한 공격력을 가진 대신 역상성 피해도 크므로 탱커 배치가 중요합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Legendary Monsters -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">👑 대표 레전더리 몬스터</h2>
+            <p class="section-sub">카드를 클릭하면 몬스터 도감에서 상세 스탯, 진화 단계, 스킬을 바로 확인할 수 있습니다.</p>
+          </div>
+          <a href="monsters.html?rank=Legendary" class="btn btn-secondary">레전더리 전체 보기 →</a>
+        </div>
+
+        <div class="monster-grid">
+          
+        <a href="monsters.html?monster=black_dragon" class="monster-card card-legendary">
+          <div class="monster-card-thumb">
+            <div class="thumb-top-left">
+              <span class="badge rank-legendary">Legendary</span>
+              <span class="badge badge-ex">EX</span>
+            </div>
+            <div class="thumb-top-right">
+              <span class="badge elem-dark">🌙 어둠</span>
+            </div>
+            <img src="assets/monsters/black_dragon4.png" alt="블랙엘더드래곤 EX" loading="lazy" />
+          </div>
+          <div class="monster-card-body">
+            <div class="monster-name-row">
+              <span class="monster-name">블랙해츨링</span>
+              <span class="monster-evo-count">4단 진화</span>
+            </div>
+            <div class="monster-final-name">최종: 블랙엘더드래곤 EX</div>
+          </div>
+        </a>
+
+        <a href="monsters.html?monster=cave_dragon" class="monster-card card-legendary">
+          <div class="monster-card-thumb">
+            <div class="thumb-top-left">
+              <span class="badge rank-legendary">Legendary</span>
+              <span class="badge badge-ex">EX</span>
+            </div>
+            <div class="thumb-top-right">
+              <span class="badge elem-earth">⛰️ 땅</span>
+            </div>
+            <img src="assets/monsters/cave_dragon3.png" alt="케이브드래곤 EX" loading="lazy" />
+          </div>
+          <div class="monster-card-body">
+            <div class="monster-name-row">
+              <span class="monster-name">케이브해츨링</span>
+              <span class="monster-evo-count">3단 진화</span>
+            </div>
+            <div class="monster-final-name">최종: 케이브드래곤 EX</div>
+          </div>
+        </a>
+
+        <a href="monsters.html?monster=red_dragon" class="monster-card card-legendary">
+          <div class="monster-card-thumb">
+            <div class="thumb-top-left">
+              <span class="badge rank-legendary">Legendary</span>
+              <span class="badge badge-ex">EX</span>
+            </div>
+            <div class="thumb-top-right">
+              <span class="badge elem-fire">🔥 불</span>
+            </div>
+            <img src="assets/monsters/red_dragon4.png" alt="엘더레드드래곤 EX" loading="lazy" />
+          </div>
+          <div class="monster-card-body">
+            <div class="monster-name-row">
+              <span class="monster-name">레드해츨링</span>
+              <span class="monster-evo-count">4단 진화</span>
+            </div>
+            <div class="monster-final-name">최종: 엘더레드드래곤 EX</div>
+          </div>
+        </a>
+
+        <a href="monsters.html?monster=crystal_dragon" class="monster-card card-legendary">
+          <div class="monster-card-thumb">
+            <div class="thumb-top-left">
+              <span class="badge rank-legendary">Legendary</span>
+              <span class="badge badge-ex">EX</span>
+            </div>
+            <div class="thumb-top-right">
+              <span class="badge elem-light">☀️ 빛</span>
+            </div>
+            <img src="assets/monsters/crystal_dragon3.png" alt="크리스탈드래곤 EX" loading="lazy" />
+          </div>
+          <div class="monster-card-body">
+            <div class="monster-name-row">
+              <span class="monster-name">크리스탈해츨링</span>
+              <span class="monster-evo-count">3단 진화</span>
+            </div>
+            <div class="monster-final-name">최종: 크리스탈드래곤 EX</div>
+          </div>
+        </a>
+
+        <a href="monsters.html?monster=flame_dragon" class="monster-card card-legendary">
+          <div class="monster-card-thumb">
+            <div class="thumb-top-left">
+              <span class="badge rank-legendary">Legendary</span>
+              <span class="badge badge-ex">EX</span>
+            </div>
+            <div class="thumb-top-right">
+              <span class="badge elem-fire">🔥 불</span>
+            </div>
+            <img src="assets/monsters/flame_dragon4.png" alt="인페르노드래곤 EX" loading="lazy" />
+          </div>
+          <div class="monster-card-body">
+            <div class="monster-name-row">
+              <span class="monster-name">플레임해츨링</span>
+              <span class="monster-evo-count">4단 진화</span>
+            </div>
+            <div class="monster-final-name">최종: 인페르노드래곤 EX</div>
+          </div>
+        </a>
+
+        <a href="monsters.html?monster=green_dragon" class="monster-card card-legendary">
+          <div class="monster-card-thumb">
+            <div class="thumb-top-left">
+              <span class="badge rank-legendary">Legendary</span>
+              <span class="badge badge-ex">EX</span>
+            </div>
+            <div class="thumb-top-right">
+              <span class="badge elem-earth">⛰️ 땅</span>
+            </div>
+            <img src="assets/monsters/green_dragon4.png" alt="에메랄드드래곤 EX" loading="lazy" />
+          </div>
+          <div class="monster-card-body">
+            <div class="monster-name-row">
+              <span class="monster-name">그린해츨링</span>
+              <span class="monster-evo-count">4단 진화</span>
+            </div>
+            <div class="monster-final-name">최종: 에메랄드드래곤 EX</div>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beginner Tips -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">💡 모험가 핵심 팁</h2>
+            <p class="section-sub">게임 내 로비 도움말에 수록된 실전 공략 팁입니다.</p>
+          </div>
+        </div>
+
+        <div class="tips-grid">
+          
+        <div class="tip-item">
+          <span class="tip-num">1</span>
+          <span>전투 승리 시 낮은 확률로 상대한 몬스터의 알을 획득합니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">2</span>
+          <span>드래그 앤 드롭을 통해 몬스터의 위치를 변경할 수 있습니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">3</span>
+          <span>리더스킬은 해당 스킬을 보유한 몬스터를 1번 [리더] 자리에 배치해야 발동합니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">4</span>
+          <span>파티 편성 시 [딜러]자리는 공격력 +10%, [탱커]자리는 방어력 +10% 보너스를 받습니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">5</span>
+          <span>적의 단일 공격은 최전방에 위치한 [탱커]를 최우선으로 공격합니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">6</span>
+          <span>민첩(AGI)이 높을수록 먼저 공격을 하고, 크리티컬 확률이 상승합니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">7</span>
+          <span>진화하면 능력치가 대폭 상승하며, 스킬의 위력도 강화됩니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">8</span>
+          <span>일부 강력한 몬스터는 300레벨과 도감 5성(★5)을 달성하면 궁극의 EX 형태로 진화할 수 있습니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">9</span>
+          <span>진행이 어렵다면 성장의 비약을 써보세요.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">10</span>
+          <span>성장의 비전서를 수집하면 전투 획득 경험치가 영구적으로 상승합니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">11</span>
+          <span>타임스톤은 마법사의 탑을 클리어해야 사용 가능합니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">12</span>
+          <span>개척자의 휘슬을 모으면 다시 시작할 때 모든 몬스터가 더 높은 레벨로 시작합니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">13</span>
+          <span>몬스터 레어도별 레벨(100~300Lv) 달성 시 해당 몬스터의 알을 보상으로 획득합니다.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">14</span>
+          <span>몬스터의 랭크 작업이 필요할 땐 [다시 시작]으로 1레벨부터 재육성하여 레벨 보상 알을 모으세요.</span>
+        </div>
+
+        <div class="tip-item">
+          <span class="tip-num">15</span>
+          <span>피버 게이지는 전투중 충전되며 발동 시 능력치 상승 및 2배속 전투를 진행합니다.</span>
+        </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-title">MONSTER RUSH · 게임 안내 사이트</div>
+        <p class="footer-desc">수집 · 진화 · 태그 시너지 기반 전략 방치형 RPG 가이드 (등록 몬스터 149종)</p>
+      </div>
+    </div>
+  </footer>
+  
+</body>
+</html>

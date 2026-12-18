@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>카드 도감 | 카드오브판타지 2 공식 가이드</title>
+  <meta name="description" content="카드오브판타지 2 전체 695종 카드 도감. 등급, 레벨, 스킬별 필터링과 진화 계통도 조회." />
+  <link rel="icon" type="image/png" href="assets/images/ui/logo512.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/images/ui/logo512.png" alt="카드오브판타지 2" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-title">카드오브판타지 2</span>
+          <span class="brand-sub">Card of Fantasy 2 Guide</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="주 메뉴">
+          <a class="nav-link" href="index.html">홈</a>
+          <a class="nav-link" href="guide.html">게임 가이드</a>
+          <a class="nav-link" href="modes.html">마스터 &amp; 컨텐츠</a>
+          <a class="nav-link is-active" href="cards.html">카드 도감<span class="nav-badge">695</span></a>
+          <a class="nav-link" href="skills.html">스킬 백과<span class="nav-badge">153</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="page-hero page-hero-compact">
+      <div class="container">
+        <span class="section-kicker">DYNAMIC CARD ENCYCLOPEDIA</span>
+        <h1>카드 도감</h1>
+        <p class="page-lead">
+          게임 데이터에서 자동 생성된 최신 카드 도감입니다. 전체 <strong>695종</strong>
+          (기본 수집 <strong>344종</strong> · 진화 형태 <strong>351종</strong>)의 스탯, 스킬, 진화 계통도를 검색하고 비교해 보세요.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="filter-panel">
+          <div class="filter-top">
+            <div class="search-box">
+              <input
+                type="search"
+                id="cardSearch"
+                placeholder="카드명, 영문명, 스킬명 또는 #번호 검색..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="segmented" role="group" aria-label="진화 표시 모드">
+              <button type="button" class="seg-btn is-active" data-mode="base">기본 카드만 (344)</button>
+              <button type="button" class="seg-btn" data-mode="all">진화 포함 전체 (695)</button>
+            </div>
+
+            <select id="skillFilter" class="select-input" aria-label="스킬 필터">
+              <option value="">모든 스킬</option>
+              <option value="가시1">가시1 (3)</option>
+              <option value="가시2">가시2 (4)</option>
+              <option value="가시3">가시3 (1)</option>
+              <option value="가시4">가시4 (1)</option>
+              <option value="가시5">가시5 (1)</option>
+              <option value="감전">감전 (8)</option>
+              <option value="강타1">강타1 (8)</option>
+              <option value="강타2">강타2 (2)</option>
+              <option value="강화1">강화1 (2)</option>
+              <option value="강화2">강화2 (2)</option>
+              <option value="강화3">강화3 (2)</option>
+              <option value="격파">격파 (3)</option>
+              <option value="경계태세">경계태세 (4)</option>
+              <option value="경험공유">경험공유 (16)</option>
+              <option value="경험부여">경험부여 (3)</option>
+              <option value="공포1">공포1 (1)</option>
+              <option value="공포2">공포2 (5)</option>
+              <option value="공포3">공포3 (3)</option>
+              <option value="공포4">공포4 (1)</option>
+              <option value="관통1">관통1 (16)</option>
+              <option value="관통2">관통2 (17)</option>
+              <option value="관통3">관통3 (10)</option>
+              <option value="관통4">관통4 (5)</option>
+              <option value="관통5">관통5 (2)</option>
+              <option value="관통부여">관통부여 (2)</option>
+              <option value="근성">근성 (2)</option>
+              <option value="기세">기세 (10)</option>
+              <option value="기습">기습 (9)</option>
+              <option value="기원">기원 (4)</option>
+              <option value="돌격1">돌격1 (8)</option>
+              <option value="돌격2">돌격2 (4)</option>
+              <option value="리더쉽">리더쉽 (8)</option>
+              <option value="리턴">리턴 (5)</option>
+              <option value="무쌍">무쌍 (7)</option>
+              <option value="반격회피">반격회피 (17)</option>
+              <option value="복수의칼날1">복수의칼날1 (1)</option>
+              <option value="복수의칼날2">복수의칼날2 (2)</option>
+              <option value="복수의칼날3">복수의칼날3 (3)</option>
+              <option value="복수의칼날4">복수의칼날4 (2)</option>
+              <option value="복수의칼날5">복수의칼날5 (1)</option>
+              <option value="복원">복원 (4)</option>
+              <option value="복제">복제 (1)</option>
+              <option value="분노1">분노1 (6)</option>
+              <option value="분노2">분노2 (5)</option>
+              <option value="분노3">분노3 (2)</option>
+              <option value="분노4">분노4 (2)</option>
+              <option value="분노5">분노5 (1)</option>
+              <option value="분쇄">분쇄 (4)</option>
+              <option value="브레스">브레스 (2)</option>
+              <option value="빛의은총">빛의은총 (2)</option>
+              <option value="석화">석화 (2)</option>
+              <option value="수호의오라">수호의오라 (4)</option>
+              <option value="스플래시1">스플래시1 (8)</option>
+              <option value="스플래시2">스플래시2 (11)</option>
+              <option value="스플래시3">스플래시3 (7)</option>
+              <option value="아이스볼트">아이스볼트 (1)</option>
+              <option value="아이스스피어">아이스스피어 (2)</option>
+              <option value="암살1">암살1 (6)</option>
+              <option value="암살2">암살2 (6)</option>
+              <option value="암살3">암살3 (3)</option>
+              <option value="암살부여">암살부여 (2)</option>
+              <option value="용기부여">용기부여 (5)</option>
+              <option value="용맹">용맹 (13)</option>
+              <option value="유혹">유혹 (7)</option>
+              <option value="인페르노">인페르노 (2)</option>
+              <option value="일반공격">일반공격 (137)</option>
+              <option value="장비강화">장비강화 (2)</option>
+              <option value="장비보급">장비보급 (14)</option>
+              <option value="장비부여">장비부여 (3)</option>
+              <option value="재생1">재생1 (17)</option>
+              <option value="재생2">재생2 (21)</option>
+              <option value="재생3">재생3 (9)</option>
+              <option value="재생4">재생4 (1)</option>
+              <option value="저력">저력 (8)</option>
+              <option value="저주1">저주1 (3)</option>
+              <option value="저주2">저주2 (3)</option>
+              <option value="저주3">저주3 (1)</option>
+              <option value="정령의가호">정령의가호 (2)</option>
+              <option value="제압">제압 (7)</option>
+              <option value="지원1">지원1 (7)</option>
+              <option value="지원2">지원2 (8)</option>
+              <option value="지원3">지원3 (3)</option>
+              <option value="지원4">지원4 (2)</option>
+              <option value="지원부여">지원부여 (2)</option>
+              <option value="진급">진급 (1)</option>
+              <option value="축복1">축복1 (3)</option>
+              <option value="축복2">축복2 (5)</option>
+              <option value="축복3">축복3 (2)</option>
+              <option value="치유1">치유1 (4)</option>
+              <option value="치유2">치유2 (3)</option>
+              <option value="치유3">치유3 (1)</option>
+              <option value="치유4">치유4 (1)</option>
+              <option value="태세전환">태세전환 (4)</option>
+              <option value="터프">터프 (5)</option>
+              <option value="투지">투지 (26)</option>
+              <option value="파이어볼">파이어볼 (8)</option>
+              <option value="파이어볼트">파이어볼트 (5)</option>
+              <option value="프레스">프레스 (13)</option>
+              <option value="프로스트노바">프로스트노바 (1)</option>
+              <option value="협공">협공 (9)</option>
+              <option value="협공부여">협공부여 (2)</option>
+              <option value="혼란">혼란 (3)</option>
+              <option value="환영">환영 (2)</option>
+              <option value="흡혈1">흡혈1 (10)</option>
+              <option value="흡혈2">흡혈2 (2)</option>
+              <option value="희망1">희망1 (1)</option>
+              <option value="희망2">희망2 (2)</option>
+              <option value="희생1">희생1 (3)</option>
+              <option value="희생2">희생2 (3)</option>
+              <option value="희생3">희생3 (2)</option>
+              <option value="희생4">희생4 (2)</option>
+              <option value="EN생성">EN생성 (7)</option>
+              <option value="EN생성부여">EN생성부여 (2)</option>
+            </select>
+
+            <select id="sortSelect" class="select-input" aria-label="정렬 기준">
+              <option value="id-asc">번호순 (#1 →)</option>
+              <option value="grade-asc">등급 높은순 (L → C)</option>
+              <option value="lv-asc">레벨 낮은순 (EN)</option>
+              <option value="lv-desc">레벨 높은순 (EN)</option>
+              <option value="ap-desc">공격력 높은순 (AP)</option>
+              <option value="dp-desc">방어력 높은순 (DP)</option>
+              <option value="hp-desc">체력 높은순 (HP)</option>
+            </select>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">등급</span>
+            <div class="chip-group" id="gradeFilters">
+              <button type="button" class="chip is-active" data-grade="">전체</button>
+              <button type="button" class="chip grade-chip-btn" data-grade="1"><span class="dot grade-bg-1"></span>L 전설</button><button type="button" class="chip grade-chip-btn" data-grade="2"><span class="dot grade-bg-2"></span>S 특수</button><button type="button" class="chip grade-chip-btn" data-grade="3"><span class="dot grade-bg-3"></span>R 희귀</button><button type="button" class="chip grade-chip-btn" data-grade="4"><span class="dot grade-bg-4"></span>U 고급</button><button type="button" class="chip grade-chip-btn" data-grade="5"><span class="dot grade-bg-5"></span>C 일반</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">레벨</span>
+            <div class="chip-group" id="lvFilters">
+              <button type="button" class="chip is-active" data-lv="">전체</button>
+              <button type="button" class="chip lv-chip-btn" data-lv="1">Lv 1</button><button type="button" class="chip lv-chip-btn" data-lv="2">Lv 2</button><button type="button" class="chip lv-chip-btn" data-lv="3">Lv 3</button><button type="button" class="chip lv-chip-btn" data-lv="4">Lv 4</button><button type="button" class="chip lv-chip-btn" data-lv="5">Lv 5</button><button type="button" class="chip lv-chip-btn" data-lv="6">Lv 6</button><button type="button" class="chip lv-chip-btn" data-lv="7">Lv 7</button><button type="button" class="chip lv-chip-btn" data-lv="8">Lv 8</button><button type="button" class="chip lv-chip-btn" data-lv="9">Lv 9</button>
+            </div>
+          </div>
+
+          <div class="filter-meta">
+            <span id="resultCount">로딩 중...</span>
+            <button type="button" class="btn-reset" id="resetFilters">필터 초기화</button>
+          </div>
+        </div>
+
+        <div class="card-grid" id="cardGrid" aria-live="polite"></div>
+
+        <div class="load-more-wrap" id="loadMoreWrap" hidden>
+          <button type="button" class="btn btn-secondary" id="loadMoreBtn">더 보기</button>
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>조건에 맞는 카드가 없습니다</h3>
+          <p>검색어나 필터 조건을 변경하거나 초기화해 보세요.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">전체 카드 보기</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal-backdrop" id="cardModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalCardTitle">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" id="modalClose" aria-label="닫기">×</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>카드오브판타지 2 (Card of Fantasy 2)</strong>
+        <p>정통 25장 턴제 전략 카드 배틀 RPG 안내 &amp; 카드 도감</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">홈</a>
+        <a href="guide.html">게임 가이드</a>
+        <a href="modes.html">마스터 &amp; 컨텐츠</a>
+        <a href="cards.html">카드 도감</a>
+        <a href="skills.html">스킬 백과</a>
+      </div>
+      <div class="footer-meta">
+        <span>데이터 기준일: 2026-12-18</span>
+        <span>·</span>
+        <span>카드 695종 (기본 344 / 진화 351)</span>
+        <span>·</span>
+        <span>스킬 153종</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="맨 위로 이동">↑</button>
+
+  <script src="assets/site.js"></script>
+  <script src="assets/data/cards-data.js"></script>
+  <script src="assets/cards-app.js"></script>
+</body>
+</html>

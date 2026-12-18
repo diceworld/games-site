@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>홈 | 카드오브판타지 2 공식 가이드</title>
+  <meta name="description" content="카드오브판타지 2 공식 안내 사이트. 전체 695종 카드 도감, 153종 스킬 백과, 전투 가이드 및 게임 컨텐츠 소개." />
+  <link rel="icon" type="image/png" href="assets/images/ui/logo512.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/images/ui/logo512.png" alt="카드오브판타지 2" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-title">카드오브판타지 2</span>
+          <span class="brand-sub">Card of Fantasy 2 Guide</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="주 메뉴">
+          <a class="nav-link is-active" href="index.html">홈</a>
+          <a class="nav-link" href="guide.html">게임 가이드</a>
+          <a class="nav-link" href="modes.html">마스터 &amp; 컨텐츠</a>
+          <a class="nav-link" href="cards.html">카드 도감<span class="nav-badge">695</span></a>
+          <a class="nav-link" href="skills.html">스킬 백과<span class="nav-badge">153</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">TURN-BASED STRATEGY CARD BATTLE</div>
+          <img class="hero-logo" src="assets/images/ui/title.png" alt="카드오브판타지 2" />
+          <h1 class="sr-only">카드오브판타지 2 공식 안내 사이트</h1>
+          <p class="hero-lead">
+            <strong>정확히 25장의 카드</strong>로 완성하는 정통 턴제 전략 배틀.<br />
+            전투 중 실시간으로 진화하는 유닛, 5대 마스터의 고유 오라, 그리고 150 스테이지와 드래프트 투기장까지 한눈에 확인해 보세요.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="cards.html">카드 도감 둘러보기 (695종)</a>
+            <a class="btn btn-secondary" href="guide.html">초보자 게임 가이드</a>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-tile">
+            <span class="stat-num">695</span>
+            <span class="stat-label">전체 카드 (기본 344 · 진화 351)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num">153</span>
+            <span class="stat-label">전투 · 마스터 · 보스 스킬</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num">150</span>
+            <span class="stat-label">모험 모드 스테이지</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num">17</span>
+            <span class="stat-label">카드리그 클래스 (170 대진)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">WHY CARD OF FANTASY 2</span>
+            <h2>게임 핵심 특징</h2>
+          </div>
+          <a class="text-link" href="guide.html">전투 규칙 자세히 보기 →</a>
+        </div>
+        <div class="grid-4">
+          <article class="feature-card">
+            <div class="feature-icon">25</div>
+            <h3>25장 덱 전략 빌딩</h3>
+            <p>모든 덱은 정확히 25장으로 편성합니다. 초반 EN 수급부터 후반 피니셔까지 정교한 코스트 커브와 스킬 연계를 설계하세요.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">EVO</div>
+            <h3>실시간 전투 진화</h3>
+            <p>카드가 전장에서 경험치(EXP)를 쌓으면 즉시 상위 형태로 진화합니다. 최대 4단계 진화 계통으로 전황을 뒤집을 수 있습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">5</div>
+            <h3>5대 마스터 영웅</h3>
+            <p>나이트, 드루이드, 아마존, 네크로맨서, 바바리안 중 원하는 마스터를 선택해 Lv 30까지 육성하고 전용 오라를 해금하세요.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">4</div>
+            <h3>풍성한 4대 모드</h3>
+            <p>모험 150 스테이지, 17개 클래스 카드리그, 11종 거대 보스 레이드, 그리고 10연전 드래프트 투기장까지 즐길 수 있습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">FEATURED LEGEND CARDS</span>
+            <h2>대표 전설 등급 카드</h2>
+          </div>
+          <a class="text-link" href="cards.html?grade=1">전설 카드 전체 보기 (21종) →</a>
+        </div>
+        <div class="showcase-grid">
+          
+        <a class="showcase-card grade-border-1" href="cards.html?card=81">
+          <div class="showcase-thumb">
+            <img src="assets/images/card/fairy_dragon1.png" alt="어린요정용" loading="lazy" />
+            <span class="grade-chip grade-bg-1">L 전설</span>
+            <span class="lv-chip">Lv 1</span>
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-name-row">
+              <h3>어린요정용</h3>
+              <span class="evo-pill">진화 4단계</span>
+            </div>
+            <p class="showcase-en">Baby Fairy Dragon</p>
+            <div class="mini-stats">
+              <span class="st-ap" title="공격력">공 3</span>
+              <span class="st-dp" title="방어력">방 0</span>
+              <span class="st-hp" title="체력">체 3</span>
+            </div>
+            <div class="skill-tag">관통2</div>
+          </div>
+        </a>
+        <a class="showcase-card grade-border-1" href="cards.html?card=184">
+          <div class="showcase-thumb">
+            <img src="assets/images/card/green_dragon1.png" alt="그린해츨링" loading="lazy" />
+            <span class="grade-chip grade-bg-1">L 전설</span>
+            <span class="lv-chip">Lv 4</span>
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-name-row">
+              <h3>그린해츨링</h3>
+              <span class="evo-pill">진화 3단계</span>
+            </div>
+            <p class="showcase-en">Green Hatchling</p>
+            <div class="mini-stats">
+              <span class="st-ap" title="공격력">공 5</span>
+              <span class="st-dp" title="방어력">방 0</span>
+              <span class="st-hp" title="체력">체 7</span>
+            </div>
+            <div class="skill-tag">재생2</div>
+          </div>
+        </a>
+        <a class="showcase-card grade-border-1" href="cards.html?card=197">
+          <div class="showcase-thumb">
+            <img src="assets/images/card/black_dragon1.png" alt="블랙해츨링" loading="lazy" />
+            <span class="grade-chip grade-bg-1">L 전설</span>
+            <span class="lv-chip">Lv 5</span>
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-name-row">
+              <h3>블랙해츨링</h3>
+              <span class="evo-pill">진화 3단계</span>
+            </div>
+            <p class="showcase-en">Black Hatchling</p>
+            <div class="mini-stats">
+              <span class="st-ap" title="공격력">공 7</span>
+              <span class="st-dp" title="방어력">방 0</span>
+              <span class="st-hp" title="체력">체 7</span>
+            </div>
+            <div class="skill-tag">프레스</div>
+          </div>
+        </a>
+        <a class="showcase-card grade-border-1" href="cards.html?card=200">
+          <div class="showcase-thumb">
+            <img src="assets/images/card/red_dragon1.png" alt="레드해츨링" loading="lazy" />
+            <span class="grade-chip grade-bg-1">L 전설</span>
+            <span class="lv-chip">Lv 5</span>
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-name-row">
+              <h3>레드해츨링</h3>
+              <span class="evo-pill">진화 3단계</span>
+            </div>
+            <p class="showcase-en">Red Hatchling</p>
+            <div class="mini-stats">
+              <span class="st-ap" title="공격력">공 5</span>
+              <span class="st-dp" title="방어력">방 0</span>
+              <span class="st-hp" title="체력">체 7</span>
+            </div>
+            <div class="skill-tag">강타1</div>
+          </div>
+        </a>
+        <a class="showcase-card grade-border-1" href="cards.html?card=268">
+          <div class="showcase-thumb">
+            <img src="assets/images/card/crystal_dragon1.png" alt="크리스탈해츨링" loading="lazy" />
+            <span class="grade-chip grade-bg-1">L 전설</span>
+            <span class="lv-chip">Lv 6</span>
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-name-row">
+              <h3>크리스탈해츨링</h3>
+              <span class="evo-pill">진화 2단계</span>
+            </div>
+            <p class="showcase-en">Young Crystal Dragon</p>
+            <div class="mini-stats">
+              <span class="st-ap" title="공격력">공 8</span>
+              <span class="st-dp" title="방어력">방 0</span>
+              <span class="st-hp" title="체력">체 8</span>
+            </div>
+            <div class="skill-tag">재생1</div>
+          </div>
+        </a>
+        <a class="showcase-card grade-border-1" href="cards.html?card=292">
+          <div class="showcase-thumb">
+            <img src="assets/images/card/dragonian1.png" alt="드래고니안" loading="lazy" />
+            <span class="grade-chip grade-bg-1">L 전설</span>
+            <span class="lv-chip">Lv 3</span>
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-name-row">
+              <h3>드래고니안</h3>
+              <span class="evo-pill">진화 2단계</span>
+            </div>
+            <p class="showcase-en">Dragonian</p>
+            <div class="mini-stats">
+              <span class="st-ap" title="공격력">공 4</span>
+              <span class="st-dp" title="방어력">방 0</span>
+              <span class="st-hp" title="체력">체 6</span>
+            </div>
+            <div class="skill-tag">용맹</div>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">MASTER HEROES</span>
+            <h2>5대 마스터 영웅</h2>
+          </div>
+          <a class="text-link" href="modes.html#masters">마스터 성장표 보기 →</a>
+        </div>
+        <div class="master-strip">
+          
+        <a class="master-mini" href="modes.html#master-1">
+          <img src="assets/images/card/knight.png" alt="나이트" loading="lazy" />
+          <div class="master-mini-info">
+            <strong>나이트</strong>
+            <span>방어 · 관통 특화</span>
+          </div>
+        </a>
+        <a class="master-mini" href="modes.html#master-2">
+          <img src="assets/images/card/druid.png" alt="드루이드" loading="lazy" />
+          <div class="master-mini-info">
+            <strong>드루이드</strong>
+            <span>체력 · 재생 · 진화 육성 특화</span>
+          </div>
+        </a>
+        <a class="master-mini" href="modes.html#master-3">
+          <img src="assets/images/card/amazon.png" alt="아마존" loading="lazy" />
+          <div class="master-mini-info">
+            <strong>아마존</strong>
+            <span>속공 · 공격력 · 제압 특화</span>
+          </div>
+        </a>
+        <a class="master-mini" href="modes.html#master-4">
+          <img src="assets/images/card/necromancer.png" alt="네크로맨서" loading="lazy" />
+          <div class="master-mini-info">
+            <strong>네크로맨서</strong>
+            <span>자원 · EN 순환 특화</span>
+          </div>
+        </a>
+        <a class="master-mini" href="modes.html#master-5">
+          <img src="assets/images/card/barbarian.png" alt="바바리안" loading="lazy" />
+          <div class="master-mini-info">
+            <strong>바바리안</strong>
+            <span>초고화력 · 광폭화 버서커</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">QUICK NAVIGATION</span>
+            <h2>원하는 정보를 바로 찾아보세요</h2>
+          </div>
+        </div>
+        <div class="grid-4">
+          <a class="quick-card" href="guide.html">
+            <strong>게임 가이드</strong>
+            <p>턴 진행 순서, 데미지 공식, 진화, 희귀도, 25장 덱 편성 팁과 재화 구조 정리</p>
+            <span>바로가기 →</span>
+          </a>
+          <a class="quick-card" href="modes.html">
+            <strong>마스터 &amp; 컨텐츠</strong>
+            <p>5대 마스터 해금표, 모험·리그·보스 레이드(11종)·투기장 드래프트 안내</p>
+            <span>바로가기 →</span>
+          </a>
+          <a class="quick-card" href="cards.html">
+            <strong>카드 도감</strong>
+            <p>전체 695종 카드 실시간 검색, 등급·레벨·스킬 필터 및 진화 계통도 확인</p>
+            <span>바로가기 →</span>
+          </a>
+          <a class="quick-card" href="skills.html">
+            <strong>스킬 백과</strong>
+            <p>카드·마스터·보스 스킬 153종 효과 정리 및 스킬별 보유 카드 즉시 조회</p>
+            <span>바로가기 →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>카드오브판타지 2 (Card of Fantasy 2)</strong>
+        <p>정통 25장 턴제 전략 카드 배틀 RPG 안내 &amp; 카드 도감</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">홈</a>
+        <a href="guide.html">게임 가이드</a>
+        <a href="modes.html">마스터 &amp; 컨텐츠</a>
+        <a href="cards.html">카드 도감</a>
+        <a href="skills.html">스킬 백과</a>
+      </div>
+      <div class="footer-meta">
+        <span>데이터 기준일: 2026-12-18</span>
+        <span>·</span>
+        <span>카드 695종 (기본 344 / 진화 351)</span>
+        <span>·</span>
+        <span>스킬 153종</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="맨 위로 이동">↑</button>
+
+  <script src="assets/site.js"></script>
+
+</body>
+</html>

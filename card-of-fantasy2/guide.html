@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>게임 가이드 | 카드오브판타지 2 공식 가이드</title>
+  <meta name="description" content="카드오브판타지 2 전투 흐름, 데미지 공식, 카드 진화, 희귀도 등급, 25장 덱 편성 및 재화 가이드." />
+  <link rel="icon" type="image/png" href="assets/images/ui/logo512.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/images/ui/logo512.png" alt="카드오브판타지 2" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-title">카드오브판타지 2</span>
+          <span class="brand-sub">Card of Fantasy 2 Guide</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="주 메뉴">
+          <a class="nav-link" href="index.html">홈</a>
+          <a class="nav-link is-active" href="guide.html">게임 가이드</a>
+          <a class="nav-link" href="modes.html">마스터 &amp; 컨텐츠</a>
+          <a class="nav-link" href="cards.html">카드 도감<span class="nav-badge">695</span></a>
+          <a class="nav-link" href="skills.html">스킬 백과<span class="nav-badge">153</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">GAME GUIDE</span>
+        <h1>게임 가이드</h1>
+        <p class="page-lead">카드오브판타지 2의 기본 전투 흐름부터 데미지 공식, 카드 진화, 25장 덱 편성 노하우까지 핵심 시스템을 한눈에 정리했습니다.</p>
+        <div class="anchor-pills">
+          <a href="#battle">전투 흐름</a>
+          <a href="#damage">데미지 &amp; 판정</a>
+          <a href="#evolution">스탯 &amp; 진화</a>
+          <a href="#grades">희귀도 등급</a>
+          <a href="#deck">25장 덱 편성</a>
+          <a href="#economy">재화 &amp; 상점</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="battle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01. BATTLE FLOW</span>
+            <h2>턴제 전투 기본 흐름</h2>
+          </div>
+        </div>
+        <p class="body-text">
+          전투는 플레이어 공격 턴과 상대 공격 턴이 번갈아 진행됩니다. 아군 필드(최대 5슬롯)에 카드를 배치하고 전투를 개시하면,
+          좌측 선두 카드부터 순차적으로 교전을 벌입니다. <strong>상대 마스터의 HP를 0 이하로 만들면 승리</strong>합니다.
+        </p>
+        <div class="step-grid">
+          <div class="step-card">
+            <span class="step-num">STEP 1</span>
+            <h3>EN 확보 &amp; 카드 소환</h3>
+            <p>매 턴 기본 에너지(EN)가 점진적으로 증가합니다. 카드의 <strong>레벨(Lv) = 소환 EN 비용</strong>이며, 가용 EN 내에서 핸드의 카드를 필드로 소환합니다.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 2</span>
+            <h3>전투 개시 &amp; 선공 스킬</h3>
+            <p>전투를 시작하면 전투 개시 스킬(기세·기원·저력 등)이 발동하고, 선두 유닛이 대치 중인 상대 카드를 공격하며 공격 시 스킬을 발동합니다.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 3</span>
+            <h3>생존 시 즉시 반격</h3>
+            <p>피격된 방어 카드가 파괴되지 않고 생존했다면 즉시 반격을 가합니다. 반격 회피 스킬을 가진 유닛은 반격 피해를 받지 않습니다.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 4</span>
+            <h3>마스터 직접 타격</h3>
+            <p>대치할 상대 필드 카드가 모두 제거되면 아군 유닛이 <strong>상대 마스터 본체를 직접 타격</strong>합니다. 암살·관통 스킬로도 본체 HP를 압박할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="damage">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02. COMBAT MECHANICS</span>
+            <h2>데미지 공식 &amp; 주요 특수 판정</h2>
+          </div>
+          <a class="text-link" href="skills.html">전체 153종 스킬 백과 →</a>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula-label">기본 교전 피해량 공식</div>
+          <div class="formula-eq">유효 피해량 = max( 0, 공격자 공격력(AP) - 방어자 방어력(DP) )</div>
+          <p class="formula-note">방어력(DP)이 공격력(AP) 이상이면 기본 물리 피해는 0이 됩니다. 높은 방어력의 탱커를 뚫기 위해 <strong>격파·분쇄·관통·스플래시</strong> 같은 스킬이 중요합니다.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="info-card">
+            <h3>관통 &amp; 스플래시</h3>
+            <p><strong>관통</strong>은 전방 유닛 뒤의 다음 상대 카드에 직접 피해를 주며, <strong>스플래시·브레스</strong>는 상대 필드 전체에 광역 피해를 입힙니다.</p>
+          </div>
+          <div class="info-card">
+            <h3>암살 &amp; 치유</h3>
+            <p><strong>암살</strong>은 상대 필드 유닛을 무시하고 적 마스터 HP를 즉시 깎습니다. 반대로 <strong>치유</strong>는 아군 마스터의 HP를 회복합니다.</p>
+          </div>
+          <div class="info-card">
+            <h3>격파 &amp; 분쇄</h3>
+            <p><strong>격파</strong>는 상대의 방어력(DP)을 즉시 0으로 무너뜨리며, <strong>분쇄</strong>는 방어력이 0 이하인 상대 카드를 즉시 파괴합니다.</p>
+          </div>
+          <div class="info-card">
+            <h3>재생 &amp; 흡혈</h3>
+            <p><strong>재생</strong>은 공격 시 자신의 체력을 고정 회복하고, <strong>흡혈</strong>은 입힌 유효 피해량의 50~100%만큼 체력을 흡수합니다.</p>
+          </div>
+          <div class="info-card">
+            <h3>제압 &amp; 혼란 · 석화</h3>
+            <p><strong>제압</strong>은 상대의 특수 스킬을 일반공격으로 봉인하며, <strong>석화</strong>는 상대 공격력을 0으로 만들어 무력화합니다.</p>
+          </div>
+          <div class="info-card">
+            <h3>반격 반응 (분노 · 가시 · 희생)</h3>
+            <p>피격 시 <strong>분노</strong>는 공격력을 높여 반격을 강화하고, <strong>가시</strong>는 고정 반사 피해를 주며, <strong>희생</strong>은 다음 아군을 치유합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="evolution">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03. STATS &amp; EVOLUTION</span>
+            <h2>카드 5대 스탯 &amp; 실시간 진화</h2>
+          </div>
+          <a class="text-link" href="cards.html">카드 도감에서 진화 계통 보기 →</a>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <h3>카드 5대 기본 스탯</h3>
+            <ul class="stat-list">
+              <li><span class="badge-pill lv">LV</span><div><strong>레벨 (소환 EN)</strong> — 필드에 소환할 때 소모되는 에너지 비용이자 기본 체급입니다.</div></li>
+              <li><span class="badge-pill ap">AP</span><div><strong>공격력</strong> — 교전 시 상대 유닛과 마스터에게 가하는 기본 공격 수치입니다.</div></li>
+              <li><span class="badge-pill dp">DP</span><div><strong>방어력</strong> — 피격 시 들어오는 물리 피해를 수치만큼 상쇄합니다.</div></li>
+              <li><span class="badge-pill hp">HP</span><div><strong>체력</strong> — 0 이하가 되면 카드가 파괴되어 묘지로 이동합니다.</div></li>
+              <li><span class="badge-pill exp">EXP</span><div><strong>진화 필요 경험치</strong> — 해당 수치만큼 전투에서 경험치를 쌓으면 다음 단계로 진화합니다.</div></li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>전투 중 실시간 진화 시스템</h3>
+            <p class="body-text">
+              카드오브판타지 2의 기본 수집 카드는 총 <strong>344종</strong>이며, 전투 중 경험치(EXP)를 누적하면
+              총 <strong>351종의 상위 진화 형태</strong>로 성장합니다.
+            </p>
+            <ul class="bullet-list">
+              <li>전투 참여 및 승리, 드루이드의 <strong>EXP오라</strong>, 카드의 <strong>경험공유·경험부여</strong> 스킬로 EXP를 획득합니다.</li>
+              <li>필요 EXP에 도달하면 즉시 상위 카드로 진화하여 스탯과 스킬이 강화됩니다.</li>
+              <li>카드 도감에서 원하는 카드를 클릭하면 <strong>1단계 → 최종 진화까지의 전체 계통도</strong>를 한 번에 비교할 수 있습니다.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="grades">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">04. RARITY GRADES</span>
+            <h2>5단계 희귀도 등급 체계</h2>
+          </div>
+        </div>
+        <p class="body-text">
+          모든 카드는 스탯 포인트 예산 공식(<code>레벨 기본 포인트 + 희귀도 보너스 - 스킬 소모 포인트</code>)에 따라 밸런스가 설계되어 있으며,
+          높은 등급일수록 더 높은 기본 보너스 포인트와 강력한 스킬을 보유합니다.
+        </p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>등급</th>
+                <th>기본 카드 수</th>
+                <th>스탯 보너스</th>
+                <th>특징</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+        <tr>
+          <td><span class="grade-chip grade-bg-1">L</span> <strong>전설</strong> <span class="muted">(Legend)</span></td>
+          <td><strong>21종</strong></td>
+          <td>+2.0 pt</td>
+          <td>최상위 전설 유닛, 전황을 뒤집는 강력한 고유 스킬 보유</td>
+        </tr>
+        <tr>
+          <td><span class="grade-chip grade-bg-2">S</span> <strong>특수</strong> <span class="muted">(Special)</span></td>
+          <td><strong>60종</strong></td>
+          <td>+1.5 pt</td>
+          <td>핵심 정예 유닛, 광역기·시너지 등 전장 장악에 특화</td>
+        </tr>
+        <tr>
+          <td><span class="grade-chip grade-bg-3">R</span> <strong>희귀</strong> <span class="muted">(Rare)</span></td>
+          <td><strong>106종</strong></td>
+          <td>+1.0 pt</td>
+          <td>전략적 연계 유닛, 버프·디버프·특수 효과 중심</td>
+        </tr>
+        <tr>
+          <td><span class="grade-chip grade-bg-4">U</span> <strong>고급</strong> <span class="muted">(Uncommon)</span></td>
+          <td><strong>106종</strong></td>
+          <td>+0.5 pt</td>
+          <td>안정적인 가성비 전력, 중반 라인 유지의 핵심</td>
+        </tr>
+        <tr>
+          <td><span class="grade-chip grade-bg-5">C</span> <strong>일반</strong> <span class="muted">(Common)</span></td>
+          <td><strong>51종</strong></td>
+          <td>+0.0 pt</td>
+          <td>기본 유닛, 초반 빠른 필드 전개 및 EN 수급용</td>
+        </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="deck">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">05. DECK BUILDING</span>
+            <h2>정확히 25장 덱 편성 &amp; 권장 코스트 커브</h2>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <h3>25장 덱 필수 규칙</h3>
+            <ul class="bullet-list">
+              <li>덱 에디터에서 <strong>정확히 25장</strong>을 채워야만 저장 및 전투 출격이 가능합니다.</li>
+              <li>초반 EN이 적을 때 낼 수 있는 저레벨 카드가 부족하면 필드를 선점당하기 쉽습니다.</li>
+              <li>마스터의 고유 오라(예: 네크로맨서의 EN 생성, 드루이드의 EXP 육성)에 맞춰 덱 비중을 조절하면 승률이 크게 올라갑니다.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>초보자 권장 코스트 커브</h3>
+            <div class="curve-bars">
+              <div class="curve-row">
+                <span class="curve-label">초반 (Lv 1~2)</span>
+                <div class="curve-track"><div class="curve-fill" style="width: 38%"></div></div>
+                <span class="curve-val">8 ~ 10장</span>
+              </div>
+              <div class="curve-row">
+                <span class="curve-label">중반 (Lv 3~4)</span>
+                <div class="curve-track"><div class="curve-fill is-mid" style="width: 46%"></div></div>
+                <span class="curve-val">10 ~ 12장</span>
+              </div>
+              <div class="curve-row">
+                <span class="curve-label">후반 (Lv 5+)</span>
+                <div class="curve-track"><div class="curve-fill is-high" style="width: 20%"></div></div>
+                <span class="curve-val">3 ~ 5장</span>
+              </div>
+            </div>
+            <p class="muted-small">네크로맨서처럼 EN 수급이 빠른 마스터라면 Lv 5+ 비중을 소폭 늘리는 전략도 유효합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="economy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">06. ECONOMY &amp; SHOP</span>
+            <h2>3대 재화 &amp; 상점 부스터팩</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="info-card">
+            <h3>골드 (Gold)</h3>
+            <p><strong>획득:</strong> 모험 스테이지, 리그 승리, 출석<br /><strong>사용:</strong> 기본 팩(3,000G), 고급 팩(15,000G), 카드 육성</p>
+          </div>
+          <div class="info-card">
+            <h3>다이아몬드 (Diamond)</h3>
+            <p><strong>획득:</strong> 리그 클래스 승급 보상, 투기장(승당 10 다이아), 쿠폰<br /><strong>사용:</strong> 다이아 팩(200~300 다이아), 편의 기능</p>
+          </div>
+          <div class="info-card">
+            <h3>카드 조각 (Piece)</h3>
+            <p><strong>획득:</strong> 거대 보스 레이드 격파 보상(보스 레벨 비례 증가)<br /><strong>사용:</strong> 미보유 특수(S)·전설(L) 카드 확정 제작</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>카드오브판타지 2 (Card of Fantasy 2)</strong>
+        <p>정통 25장 턴제 전략 카드 배틀 RPG 안내 &amp; 카드 도감</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">홈</a>
+        <a href="guide.html">게임 가이드</a>
+        <a href="modes.html">마스터 &amp; 컨텐츠</a>
+        <a href="cards.html">카드 도감</a>
+        <a href="skills.html">스킬 백과</a>
+      </div>
+      <div class="footer-meta">
+        <span>데이터 기준일: 2026-12-18</span>
+        <span>·</span>
+        <span>카드 695종 (기본 344 / 진화 351)</span>
+        <span>·</span>
+        <span>스킬 153종</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="맨 위로 이동">↑</button>
+
+  <script src="assets/site.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마스터 &amp; 컨텐츠 | 카드오브판타지 2 공식 가이드</title>
+  <meta name="description" content="카드오브판타지 2 5대 마스터 성장표, 모험 150 스테이지, 17개 클래스 카드리그, 11종 보스 레이드 및 투기장 드래프트 안내." />
+  <link rel="icon" type="image/png" href="assets/images/ui/logo512.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/images/ui/logo512.png" alt="카드오브판타지 2" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-title">카드오브판타지 2</span>
+          <span class="brand-sub">Card of Fantasy 2 Guide</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="주 메뉴">
+          <a class="nav-link" href="index.html">홈</a>
+          <a class="nav-link" href="guide.html">게임 가이드</a>
+          <a class="nav-link is-active" href="modes.html">마스터 &amp; 컨텐츠</a>
+          <a class="nav-link" href="cards.html">카드 도감<span class="nav-badge">695</span></a>
+          <a class="nav-link" href="skills.html">스킬 백과<span class="nav-badge">153</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">MASTERS &amp; GAME MODES</span>
+        <h1>마스터 &amp; 컨텐츠</h1>
+        <p class="page-lead">개성 넘치는 5대 마스터 영웅의 성장 트리와 모험·카드리그·보스 레이드·투기장 드래프트 4대 컨텐츠를 소개합니다.</p>
+        <div class="anchor-pills">
+          <a href="#masters">5대 마스터</a>
+          <a href="#adventure">모험 모드</a>
+          <a href="#league">카드리그</a>
+          <a href="#boss">거대 보스 레이드</a>
+          <a href="#arena">투기장 드래프트</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="masters">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">PLAYABLE HEROES</span>
+            <h2>5대 마스터 영웅</h2>
+          </div>
+        </div>
+        <p class="body-text">
+          플레이어는 로비에서 언제든지 주력 마스터를 자유롭게 교체할 수 있습니다. 각 마스터는 Lv 5부터 Lv 30까지 5레벨 단위로 고유 오라와 스탯, 최종 특기를 해금합니다.
+        </p>
+        <div class="master-grid">
+          
+        <article class="master-card" id="master-1">
+          <div class="master-header">
+            <img class="master-portrait" src="assets/images/card/knight.png" alt="나이트" loading="lazy" />
+            <div>
+              <span class="role-badge">방어 · 관통 특화</span>
+              <h3>나이트 <span class="muted">(Knight)</span></h3>
+              <p class="master-summary">매 턴 아군 전체의 체력을 보강하는 디펜시브오라로 전열을 단단히 유지하고, 후반에는 관통으로 상대 후열까지 돌파합니다.</p>
+            </div>
+          </div>
+          <div class="master-unlocks">
+            <h4>레벨별 성장 해금 (Lv 5 ~ 30)</h4>
+            <ul class="unlock-list">
+              
+            <li>
+              <span class="lv-tag">Lv 5</span>
+              <span>디펜시브오라1 (방어턴 전체 HP+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 10</span>
+              <span>공격력 +1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 15</span>
+              <span>방어력 +1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 20</span>
+              <span>디펜시브오라2 (매턴 전체 HP+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 25</span>
+              <span>공격력 +1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 30</span>
+              <span>관통1 해금 (최종 완성)</span>
+            </li>
+            </ul>
+          </div>
+        </article>
+        <article class="master-card" id="master-2">
+          <div class="master-header">
+            <img class="master-portrait" src="assets/images/card/druid.png" alt="드루이드" loading="lazy" />
+            <div>
+              <span class="role-badge">체력 · 재생 · 진화 육성 특화</span>
+              <h3>드루이드 <span class="muted">(Druid)</span></h3>
+              <p class="master-summary">EXP오라로 전장 위 아군 카드의 경험치를 빠르게 끌어올려 실시간 진화를 가속하고, 높은 체력과 재생으로 장기전을 지배합니다.</p>
+            </div>
+          </div>
+          <div class="master-unlocks">
+            <h4>레벨별 성장 해금 (Lv 5 ~ 30)</h4>
+            <ul class="unlock-list">
+              
+            <li>
+              <span class="lv-tag">Lv 5</span>
+              <span>EXP오라1 (2턴마다 랜덤 EXP+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 10</span>
+              <span>체력 +5</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 15</span>
+              <span>재생1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 20</span>
+              <span>EXP오라2 (매턴 랜덤 EXP+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 25</span>
+              <span>체력 +5</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 30</span>
+              <span>EXP오라3 해금 (최종 완성)</span>
+            </li>
+            </ul>
+          </div>
+        </article>
+        <article class="master-card" id="master-3">
+          <div class="master-header">
+            <img class="master-portrait" src="assets/images/card/amazon.png" alt="아마존" loading="lazy" />
+            <div>
+              <span class="role-badge">속공 · 공격력 · 제압 특화</span>
+              <h3>아마존 <span class="muted">(Amazon)</span></h3>
+              <p class="master-summary">오펜시브오라로 아군 전체 화력을 끌어올려 빠른 템포로 전열을 무너뜨리고, 제압 스킬로 까다로운 상대 능력을 무력화합니다.</p>
+            </div>
+          </div>
+          <div class="master-unlocks">
+            <h4>레벨별 성장 해금 (Lv 5 ~ 30)</h4>
+            <ul class="unlock-list">
+              
+            <li>
+              <span class="lv-tag">Lv 5</span>
+              <span>오펜시브오라1 (공격턴 전체 AP+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 10</span>
+              <span>공격력 +1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 15</span>
+              <span>체력 +5</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 20</span>
+              <span>오펜시브오라2 (매턴 전체 AP+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 25</span>
+              <span>공격력 +1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 30</span>
+              <span>제압 해금 (최종 완성)</span>
+            </li>
+            </ul>
+          </div>
+        </article>
+        <article class="master-card" id="master-4">
+          <div class="master-header">
+            <img class="master-portrait" src="assets/images/card/necromancer.png" alt="네크로맨서" loading="lazy" />
+            <div>
+              <span class="role-badge">자원 · EN 순환 특화</span>
+              <h3>네크로맨서 <span class="muted">(Necromancer)</span></h3>
+              <p class="master-summary">EN오라와 EN회수로 남들보다 압도적으로 많은 에너지를 확보해 고레벨 핵심 카드를 빠르게 필드에 전개합니다.</p>
+            </div>
+          </div>
+          <div class="master-unlocks">
+            <h4>레벨별 성장 해금 (Lv 5 ~ 30)</h4>
+            <ul class="unlock-list">
+              
+            <li>
+              <span class="lv-tag">Lv 5</span>
+              <span>EN오라1 (3턴마다 EN+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 10</span>
+              <span>EN회수1 (Lv4+ 해제 시 EN+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 15</span>
+              <span>EN오라2 (2턴마다 EN+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 20</span>
+              <span>EN회수2 (Lv3+ 해제 시 EN+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 25</span>
+              <span>EN오라3 (매턴 EN+1)</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 30</span>
+              <span>EN회수3 해금 (최종 완성)</span>
+            </li>
+            </ul>
+          </div>
+        </article>
+        <article class="master-card" id="master-5">
+          <div class="master-header">
+            <img class="master-portrait" src="assets/images/card/barbarian.png" alt="바바리안" loading="lazy" />
+            <div>
+              <span class="role-badge">초고화력 · 광폭화 버서커</span>
+              <h3>바바리안 <span class="muted">(Barbarian)</span></h3>
+              <p class="master-summary">가장 강력한 직접 공격력과 재생력을 바탕으로 전투를 주도하며, 체력이 15 이하로 떨어지면 버서커가 발동해 폭발적인 역전극을 만듭니다.</p>
+            </div>
+          </div>
+          <div class="master-unlocks">
+            <h4>레벨별 성장 해금 (Lv 5 ~ 30)</h4>
+            <ul class="unlock-list">
+              
+            <li>
+              <span class="lv-tag">Lv 5</span>
+              <span>공격력 +2</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 10</span>
+              <span>체력 +5</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 15</span>
+              <span>공격력 +1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 20</span>
+              <span>재생1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 25</span>
+              <span>공격력 +1</span>
+            </li>
+            <li>
+              <span class="lv-tag">Lv 30</span>
+              <span>버서커 해금 (체력 15 이하 시 AP+2)</span>
+            </li>
+            </ul>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="adventure">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">PVE CAMPAIGN</span>
+            <h2>모험 모드 (150 스테이지)</h2>
+          </div>
+        </div>
+        <p class="body-text">
+          1번부터 150번 스테이지까지 순차적으로 개방되는 메인 캠페인입니다. 클리어 시 골드와 경험치를 획득하며, 스테이지가 올라갈수록 적 AI 레벨(Lv 1~5)과 덱 완성도가 높아집니다.
+        </p>
+        <div class="grid-4">
+          <div class="tier-card">
+            <span class="tier-range">Stage 1 ~ 30</span>
+            <h3>초심자 평원 / 야수</h3>
+            <p>기본 전투 규칙과 EN 순환을 익히는 입문 구간입니다. 기본 골드 파밍과 초기 덱 구성에 적합합니다.</p>
+          </div>
+          <div class="tier-card">
+            <span class="tier-range">Stage 31 ~ 70</span>
+            <h3>고블린 · 오크 · 언데드</h3>
+            <p>본격적인 스킬 조합과 반격·디버프가 등장하는 중반 요새 구간입니다.</p>
+          </div>
+          <div class="tier-card">
+            <span class="tier-range">Stage 71 ~ 110</span>
+            <h3>드레이크 · 타이탄 · 정령</h3>
+            <p>고화력 광역기와 단단한 방어 진형을 돌파하기 위한 시너지 덱이 요구됩니다.</p>
+          </div>
+          <div class="tier-card">
+            <span class="tier-range">Stage 111 ~ 150</span>
+            <h3>고대 드래곤 · 마신 심연</h3>
+            <p>최상위 엔드게임 구간입니다. 150 스테이지를 모두 정복하면 <strong>투기장 드래프트</strong>가 해금됩니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="league">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">DIVISION LEAGUE</span>
+            <h2>카드리그 (17개 클래스 · 170 대진)</h2>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <h3>풀리그 승격 시스템</h3>
+            <ul class="bullet-list">
+              <li>최하위 클래스 1부터 최상위 클래스 17까지 총 <strong>17개 디비전</strong>으로 구성됩니다.</li>
+              <li>각 클래스마다 8개 덱이 풀리그 방식으로 10라운드를 치러 실시간 순위를 가립니다.</li>
+              <li>시즌 종료 시 우승 및 승격 보상으로 <strong>대량의 다이아몬드</strong>를 획득하고 상위 클래스로 진출합니다.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>클래스 구간별 난이도</h3>
+            <ul class="bullet-list">
+              <li><strong>Class 1 ~ 4</strong> (브론즈 / 실버) — AI Lv 1~2, 기본 덱 운용</li>
+              <li><strong>Class 5 ~ 9</strong> (골드 / 플래티넘) — AI Lv 2~3, 스킬 연계 시작</li>
+              <li><strong>Class 10 ~ 14</strong> (다이아 / 마스터) — AI Lv 3~4, 고등급 시너지 덱</li>
+              <li><strong>Class 15 ~ 17</strong> (그랜드마스터 / 챌린저) — AI Lv 4~5, 최정예 카운터 덱</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="boss">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">RAID CONTENT</span>
+            <h2>거대 보스 레이드 (11종)</h2>
+          </div>
+        </div>
+        <div class="grid-2" style="margin-bottom: 1.75rem;">
+          <div class="info-card">
+            <h3>HP 누적 보존 시스템</h3>
+            <p>보스를 한 번에 쓰러뜨리지 못해 패배하더라도, 입힌 피해가 그대로 저장되어 다음 도전 시 <strong>깎인 체력부터 이어서 공략</strong>할 수 있습니다.</p>
+          </div>
+          <div class="info-card">
+            <h3>레벨 비례 카드 조각 증폭</h3>
+            <p>보스를 격파할 때마다 보스 레벨이 +1 상승하며, <code>기본 조각 × ((보스 Lv - 1) × 0.2 + 1)</code> 공식으로 조각 보상이 영구 증폭됩니다.</p>
+          </div>
+        </div>
+        <div class="boss-grid">
+          
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/theif.png" alt="도적단두목" loading="lazy" />
+            <span class="boss-no">BOSS #1</span>
+          </div>
+          <div class="boss-body">
+            <h3>도적단두목</h3>
+            <p class="boss-en">Rogue Guildmaster</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>30</strong></span>
+              <span>기본 보상 <strong>20 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 랜덤 상대 1기 체력-5">단검투척1</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/lizard_warrior.png" alt="리자드맨워리어" loading="lazy" />
+            <span class="boss-no">BOSS #2</span>
+          </div>
+          <div class="boss-body">
+            <h3>리자드맨워리어</h3>
+            <p class="boss-en">Lizardman Warrior</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>35</strong></span>
+              <span>기본 보상 <strong>20 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 전체 상대 체력-2">메스어택2</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/centaur.png" alt="켄타우로스킹" loading="lazy" />
+            <span class="boss-no">BOSS #3</span>
+          </div>
+          <div class="boss-body">
+            <h3>켄타우로스킹</h3>
+            <p class="boss-en">Centaur King</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>40</strong></span>
+              <span>기본 보상 <strong>40 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 랜덤 상대 1기 체력-8">싱글어택</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/lycanthrope.png" alt="라이칸" loading="lazy" />
+            <span class="boss-no">BOSS #4</span>
+          </div>
+          <div class="boss-body">
+            <h3>라이칸</h3>
+            <p class="boss-en">Lycanthrope</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>40</strong></span>
+              <span>기본 보상 <strong>40 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag" title="방어시 방어카드 공격력+1">분노1</span> <span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 랜덤 상대 2기 체력-6">더블어택</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/troll.png" alt="마운틴트롤" loading="lazy" />
+            <span class="boss-no">BOSS #5</span>
+          </div>
+          <div class="boss-body">
+            <h3>마운틴트롤</h3>
+            <p class="boss-en">Mountain Troll</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>60</strong></span>
+              <span>기본 보상 <strong>60 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 랜덤 상대 2기 체력-6">더블어택</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/ancient_minotaur.png" alt="미노타광전사" loading="lazy" />
+            <span class="boss-no">BOSS #6</span>
+          </div>
+          <div class="boss-body">
+            <h3>미노타광전사</h3>
+            <p class="boss-en">Minotaur Berserker</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>45</strong></span>
+              <span>기본 보상 <strong>60 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag" title="방어시 방어카드 공격력+1">분노1</span> <span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 전체 상대 체력-2">메스어택2</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/nightmare.png" alt="고대나이트메어" loading="lazy" />
+            <span class="boss-no">BOSS #7</span>
+          </div>
+          <div class="boss-body">
+            <h3>고대나이트메어</h3>
+            <p class="boss-en">Ancient Nightmare</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>50</strong></span>
+              <span>기본 보상 <strong>80 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag" title="공격시 공격카드 공격력+1">강화1</span> <span class="skill-tag is-boss" title="공격턴 상대 마스터 체력-6">나이트메어1</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/drake.png" alt="드레이크" loading="lazy" />
+            <span class="boss-no">BOSS #8</span>
+          </div>
+          <div class="boss-body">
+            <h3>드레이크</h3>
+            <p class="boss-en">Drake</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>50</strong></span>
+              <span>기본 보상 <strong>80 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag" title="공격시 다음 상대카드 체력-1">관통1</span> <span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 전체 상대 체력-3">메스어택3</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/titan.png" alt="타이탄" loading="lazy" />
+            <span class="boss-no">BOSS #9</span>
+          </div>
+          <div class="boss-body">
+            <h3>타이탄</h3>
+            <p class="boss-en">Titan</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>55</strong></span>
+              <span>기본 보상 <strong>100 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag" title="공격시 공격카드 공격력+1">강화1</span> <span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 랜덤 상대 3기 체력-5">트리플어택</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/daemon.png" alt="아크데몬" loading="lazy" />
+            <span class="boss-no">BOSS #10</span>
+          </div>
+          <div class="boss-body">
+            <h3>아크데몬</h3>
+            <p class="boss-en">Arc Demon</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>60</strong></span>
+              <span>기본 보상 <strong>120 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag" title="공격시 상대카드 공격형태 일반공격부여">제압</span> <span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 전체 상대 체력-3">메스어택3</span></div>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-thumb">
+            <img src="assets/images/boss/cave_dragon.png" alt="케이브에이션트" loading="lazy" />
+            <span class="boss-no">BOSS #11</span>
+          </div>
+          <div class="boss-body">
+            <h3>케이브에이션트</h3>
+            <p class="boss-en">Ancient Cave Dragon</p>
+            <div class="boss-metrics">
+              <span>기본 HP <strong>55</strong></span>
+              <span>기본 보상 <strong>140 조각</strong></span>
+            </div>
+            <div class="boss-skills"><span class="skill-tag" title="공격시 전체 상대카드 체력-1">스플래시1</span> <span class="skill-tag is-boss" title="공격턴 상대 마스터 포함 전체 상대 체력-3">메스어택3</span></div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="arena">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">ENDGAME DRAFT MODE</span>
+            <h2>투기장 모드 (10연전 드래프트)</h2>
+          </div>
+        </div>
+        <div class="arena-banner-card">
+          <img class="arena-banner-img" src="assets/images/ui/arena_banner.png" alt="투기장 드래프트" loading="lazy" />
+          <div class="arena-banner-body">
+            <span class="role-badge">모험 150 스테이지 클리어 시 해금 · 일일 1회</span>
+            <h3>매번 새로운 25장 덱으로 도전하는 10연전 건틀릿</h3>
+            <p>보유 카드와 무관하게 전체 카드 풀에서 즉석으로 덱을 구성해 실력을 겨루는 최고난도 일일 드래프트 모드입니다.</p>
+            <ul class="bullet-list">
+              <li><strong>1단계 (마스터 픽):</strong> 5대 마스터 중 무작위 3명 중 1명을 선택합니다. (<strong>Lv 30 고정 스펙</strong>)</li>
+              <li><strong>2단계 (25장 드래프트):</strong> 3지선다를 25회 반복해 정확히 25장 덱을 완성합니다. <strong>1픽 · 10픽 · 25픽은 특수(S) 또는 전설(L) 확정!</strong></li>
+              <li><strong>3단계 (10연전 보상):</strong> 1승당 즉시 <strong>10 다이아몬드</strong> 지급 (10연승 시 총 100 다이아). 1패 시 해당 일자 도전이 종료됩니다.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>카드오브판타지 2 (Card of Fantasy 2)</strong>
+        <p>정통 25장 턴제 전략 카드 배틀 RPG 안내 &amp; 카드 도감</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">홈</a>
+        <a href="guide.html">게임 가이드</a>
+        <a href="modes.html">마스터 &amp; 컨텐츠</a>
+        <a href="cards.html">카드 도감</a>
+        <a href="skills.html">스킬 백과</a>
+      </div>
+      <div class="footer-meta">
+        <span>데이터 기준일: 2026-12-18</span>
+        <span>·</span>
+        <span>카드 695종 (기본 344 / 진화 351)</span>
+        <span>·</span>
+        <span>스킬 153종</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="맨 위로 이동">↑</button>
+
+  <script src="assets/site.js"></script>
+
+</body>
+</html>

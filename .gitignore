@@ -1,0 +1,43 @@
+# ========================
+# Node / Web
+# ========================
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+*.log
+
+# env
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# keystore (절대 올리면 안됨)
+*.keystore
+*.jks
+
+# ========================
+# IDE
+# ========================
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ========================
+# opencode generated
+# ========================
+tools/tmp/
+tools/output/
+tools/cache/
+
+# ========================
+# assets build output
+# ========================
+app/assets/generated/
+app/assets/atlas/
+app/assets/compressed/

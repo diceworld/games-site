@@ -1,0 +1,3184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>스킬 백과 | 카드오브판타지 2 공식 가이드</title>
+  <meta name="description" content="카드오브판타지 2 전체 153종 스킬 백과. 카드·마스터·보스 스킬 효과 및 보유 카드 조회." />
+  <link rel="icon" type="image/png" href="assets/images/ui/logo512.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/images/ui/logo512.png" alt="카드오브판타지 2" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-title">카드오브판타지 2</span>
+          <span class="brand-sub">Card of Fantasy 2 Guide</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="주 메뉴">
+          <a class="nav-link" href="index.html">홈</a>
+          <a class="nav-link" href="guide.html">게임 가이드</a>
+          <a class="nav-link" href="modes.html">마스터 &amp; 컨텐츠</a>
+          <a class="nav-link" href="cards.html">카드 도감<span class="nav-badge">695</span></a>
+          <a class="nav-link is-active" href="skills.html">스킬 백과<span class="nav-badge">153</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="page-hero page-hero-compact">
+      <div class="container">
+        <span class="section-kicker">SKILLS GLOSSARY</span>
+        <h1>스킬 백과</h1>
+        <p class="page-lead">
+          카드 스킬 <strong>122종</strong>, 마스터 스킬 <strong>15종</strong>, 보스 스킬 <strong>16종</strong> 등
+          총 <strong>153종</strong>의 스킬 효과를 확인하고, 해당 스킬을 가진 카드를 바로 조회할 수 있습니다.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="filter-panel">
+          <div class="filter-top">
+            <div class="search-box">
+              <input
+                type="search"
+                id="skillSearch"
+                placeholder="스킬명, 영문명 또는 효과 설명 검색 (예: 관통, EN, 마스터, 방어력)..."
+                autocomplete="off"
+              />
+            </div>
+            <div class="segmented" role="group" aria-label="스킬 구분">
+              <button type="button" class="seg-btn is-active" data-type="">전체 (153)</button>
+              <button type="button" class="seg-btn" data-type="1">카드 (122)</button>
+              <button type="button" class="seg-btn" data-type="2">마스터 (15)</button>
+              <button type="button" class="seg-btn" data-type="3">보스 (16)</button>
+            </div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-label">분류</span>
+            <div class="chip-group" id="catFilters">
+              <button type="button" class="chip is-active" data-category="">전체</button>
+              <button type="button" class="chip cat-chip-btn" data-category="자원 / EN">자원 / EN</button><button type="button" class="chip cat-chip-btn" data-category="마스터 타격">마스터 타격</button><button type="button" class="chip cat-chip-btn" data-category="공격 / 버프">공격 / 버프</button><button type="button" class="chip cat-chip-btn" data-category="회복 / 방어">회복 / 방어</button><button type="button" class="chip cat-chip-btn" data-category="피격 / 반격">피격 / 반격</button><button type="button" class="chip cat-chip-btn" data-category="디버프 / 제어">디버프 / 제어</button><button type="button" class="chip cat-chip-btn" data-category="원거리 / 광역">원거리 / 광역</button><button type="button" class="chip cat-chip-btn" data-category="전장 시너지 / 특수">전장 시너지 / 특수</button><button type="button" class="chip cat-chip-btn" data-category="기본">기본</button><button type="button" class="chip cat-chip-btn" data-category="마스터 전용">마스터 전용</button><button type="button" class="chip cat-chip-btn" data-category="보스 전용">보스 전용</button>
+            </div>
+          </div>
+          <div class="filter-meta">
+            <span id="skillResultCount">총 153개 스킬 표시 중</span>
+            <button type="button" class="btn-reset" id="resetSkillFilters">필터 초기화</button>
+          </div>
+        </div>
+
+        <div class="skill-grid" id="skillGrid">
+          
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="자원 / EN"
+          data-search="en생성 en producer 공격시 다음턴 en+1 when this card attacks, next turn en+1 자원 / en 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EN생성</h3>
+              <span class="skill-en">EN producer</span>
+            </div>
+            <span class="skill-cat-badge type-1">자원 / EN</span>
+          </div>
+          <p class="skill-desc">공격시 다음턴 EN+1</p>
+          <p class="skill-desc-en">When this card attacks, next turn EN+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#1</span>
+            <a class="skill-card-link" href="cards.html?skill=EN%EC%83%9D%EC%84%B1&mode=all">보유 카드 7종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="자원 / EN"
+          data-search="en생성부여 make en producer 공격시 공격카드포함 전체 아군카드 en생성부여 when this card attacks, all allies cards get [en producer] skill 자원 / en 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EN생성부여</h3>
+              <span class="skill-en">make EN producer</span>
+            </div>
+            <span class="skill-cat-badge type-1">자원 / EN</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드포함 전체 아군카드 EN생성부여</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards get [En producer] skill</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#2</span>
+            <a class="skill-card-link" href="cards.html?skill=EN%EC%83%9D%EC%84%B1%EB%B6%80%EC%97%AC&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="마스터 타격"
+          data-search="암살1 assassinate1 공격시 상대 마스터 체력-1 when this card attacks, rival master&#39;s hp-1 마스터 타격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>암살1</h3>
+              <span class="skill-en">assassinate1</span>
+            </div>
+            <span class="skill-cat-badge type-1">마스터 타격</span>
+          </div>
+          <p class="skill-desc">공격시 상대 마스터 체력-1</p>
+          <p class="skill-desc-en">When this card attacks, rival master&#39;s HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#3</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%95%94%EC%82%B41&mode=all">보유 카드 6종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="마스터 타격"
+          data-search="암살2 assassinate2 공격시 상대 마스터 체력-2 when this card attacks, rival master&#39;s hp-2 마스터 타격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>암살2</h3>
+              <span class="skill-en">assassinate2</span>
+            </div>
+            <span class="skill-cat-badge type-1">마스터 타격</span>
+          </div>
+          <p class="skill-desc">공격시 상대 마스터 체력-2</p>
+          <p class="skill-desc-en">When this card attacks, rival master&#39;s HP-2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#4</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%95%94%EC%82%B42&mode=all">보유 카드 6종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="마스터 타격"
+          data-search="암살3 assassinate3 공격시 상대 마스터 체력-3 when this card attacks, rival master&#39;s hp-3 마스터 타격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>암살3</h3>
+              <span class="skill-en">assassinate3</span>
+            </div>
+            <span class="skill-cat-badge type-1">마스터 타격</span>
+          </div>
+          <p class="skill-desc">공격시 상대 마스터 체력-3</p>
+          <p class="skill-desc-en">When this card attacks, rival master&#39;s HP-3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#5</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%95%94%EC%82%B43&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="마스터 타격"
+          data-search="암살부여 train assassinate 공격시 공격카드포함 전체 아군카드 암살2부여 when this card attacks, all allies cards get [assassinate2] skill 마스터 타격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>암살부여</h3>
+              <span class="skill-en">train assassinate</span>
+            </div>
+            <span class="skill-cat-badge type-1">마스터 타격</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드포함 전체 아군카드 암살2부여</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards get [assassinate2] skill</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#6</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%95%94%EC%82%B4%EB%B6%80%EC%97%AC&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="용기부여 encourage 공격시 전체 아군 일반공격카드 공격력+2 체력+1 when this card attacks, all allies [normal attack] cards ap+2, hp+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>용기부여</h3>
+              <span class="skill-en">encourage</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 전체 아군 일반공격카드 공격력+2 체력+1</p>
+          <p class="skill-desc-en">When this card attacks, all allies [normal attack] cards AP+2, HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#7</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9A%A9%EA%B8%B0%EB%B6%80%EC%97%AC&mode=all">보유 카드 5종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="장비보급 equip share 공격시 전체 아군 장비보급카드 공격력+1 when this card attacks, all allies [equip share] cards ap+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>장비보급</h3>
+              <span class="skill-en">equip share</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 전체 아군 장비보급카드 공격력+1</p>
+          <p class="skill-desc-en">When this card attacks, all allies [equip share] cards AP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#8</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9E%A5%EB%B9%84%EB%B3%B4%EA%B8%89&mode=all">보유 카드 14종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="장비강화 strengthen equip 공격시 전체 아군 장비보급, 강화카드 공격력+2 when this card attacks, all allies [equip share], [strengthen equip] cards ap+2 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>장비강화</h3>
+              <span class="skill-en">strengthen equip</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 전체 아군 장비보급, 강화카드 공격력+2</p>
+          <p class="skill-desc-en">When this card attacks, all allies [equip share], [strengthen equip] cards AP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#9</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9E%A5%EB%B9%84%EA%B0%95%ED%99%94&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="장비부여 equip supply 공격시 전체 아군 카드 장비보급부여 when this card attacks, all allies cards get [equip share] skill 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>장비부여</h3>
+              <span class="skill-en">equip supply</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 전체 아군 카드 장비보급부여</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards get [equip share] skill</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#10</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9E%A5%EB%B9%84%EB%B6%80%EC%97%AC&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="반격회피 evasion 모든 반격 회피 this card avoids a counterattack 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>반격회피</h3>
+              <span class="skill-en">evasion</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">모든 반격 회피</p>
+          <p class="skill-desc-en">This card avoids a counterattack</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#11</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B0%98%EA%B2%A9%ED%9A%8C%ED%94%BC&mode=all">보유 카드 17종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="재생1 regeneration1 공격시 공격카드 체력+1 when this card attacks, this card&#39;s hp+1 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>재생1</h3>
+              <span class="skill-en">regeneration1</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 체력+1</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#12</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9E%AC%EC%83%9D1&mode=all">보유 카드 17종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="재생2 regeneration2 공격시 공격카드 체력+2 when this card attacks, this card&#39;s hp+2 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>재생2</h3>
+              <span class="skill-en">regeneration2</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 체력+2</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s HP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#13</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9E%AC%EC%83%9D2&mode=all">보유 카드 21종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="재생3 regeneration3 공격시 공격카드 체력+3 when this card attacks, this card&#39;s hp+3 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>재생3</h3>
+              <span class="skill-en">regeneration3</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 체력+3</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s HP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#14</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9E%AC%EC%83%9D3&mode=all">보유 카드 9종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="재생4 regeneration4 공격시 공격카드 체력+4 when this card attacks, this card&#39;s hp+4 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>재생4</h3>
+              <span class="skill-en">regeneration4</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 체력+4</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s HP+4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#15</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9E%AC%EC%83%9D4&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="흡혈1 bloodsucker1 공격시 데미지의 반만큼 공격카드 체력+ when this card attacks, this card&#39;s hp+[half of damage] 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>흡혈1</h3>
+              <span class="skill-en">bloodsucker1</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 데미지의 반만큼 공격카드 체력+</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s HP+[half of damage]</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#16</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%9D%A1%ED%98%881&mode=all">보유 카드 10종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="흡혈2 bloodsucker2 공격시 데미지만큼 공격카드 체력+ when this card attacks, this card&#39;s hp+[damage] 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>흡혈2</h3>
+              <span class="skill-en">bloodsucker2</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 데미지만큼 공격카드 체력+</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s HP+[damage]</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#17</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%9D%A1%ED%98%882&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="협공부여 pincer tactics 공격시 전체 아군 투지카드 협공부여 when this card attacks, all allies [passion] cards get [pincer] skill 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>협공부여</h3>
+              <span class="skill-en">pincer tactics</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 전체 아군 투지카드 협공부여</p>
+          <p class="skill-desc-en">When this card attacks, all allies [passion] cards get [pincer] skill</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#18</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%98%91%EA%B3%B5%EB%B6%80%EC%97%AC&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="분노1 rage1 방어시 방어카드 공격력+1 when this card defends, this card&#39;s ap+1 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>분노1</h3>
+              <span class="skill-en">rage1</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 방어카드 공격력+1</p>
+          <p class="skill-desc-en">When this card defends, this card&#39;s AP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#19</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B6%84%EB%85%B81&mode=all">보유 카드 6종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="분노2 rage2 방어시 방어카드 공격력+2 when this card defends, this card&#39;s ap+2 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>분노2</h3>
+              <span class="skill-en">rage2</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 방어카드 공격력+2</p>
+          <p class="skill-desc-en">When this card defends, this card&#39;s AP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#20</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B6%84%EB%85%B82&mode=all">보유 카드 5종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="분노3 rage3 방어시 방어카드 공격력+3 when this card defends, this card&#39;s ap+3 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>분노3</h3>
+              <span class="skill-en">rage3</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 방어카드 공격력+3</p>
+          <p class="skill-desc-en">When this card defends, this card&#39;s AP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#21</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B6%84%EB%85%B83&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="분노4 rage4 방어시 방어카드 공격력+4 when this card defends, this card&#39;s ap+4 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>분노4</h3>
+              <span class="skill-en">rage4</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 방어카드 공격력+4</p>
+          <p class="skill-desc-en">When this card defends, this card&#39;s AP+4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#22</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B6%84%EB%85%B84&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="분노5 rage5 방어시 방어카드 공격력+5 when this card defends, this card&#39;s ap+5 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>분노5</h3>
+              <span class="skill-en">rage5</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 방어카드 공격력+5</p>
+          <p class="skill-desc-en">When this card defends, this card&#39;s AP+5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#23</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B6%84%EB%85%B85&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="강화1 strength1 공격시 공격카드 공격력+1 when this card attacks, this card&#39;s ap+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>강화1</h3>
+              <span class="skill-en">strength1</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력+1</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#24</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%95%ED%99%941&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="강화2 strength2 공격시 공격카드 공격력+2 when this card attacks, this card&#39;s ap+2 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>강화2</h3>
+              <span class="skill-en">strength2</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력+2</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#25</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%95%ED%99%942&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="강화3 strength3 공격시 공격카드 공격력+3 when this card attacks, this card&#39;s ap+3 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>강화3</h3>
+              <span class="skill-en">strength3</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력+3</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#26</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%95%ED%99%943&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="강화4 strength4 공격시 공격카드 공격력+4 when this card attacks, this card&#39;s ap+4 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>강화4</h3>
+              <span class="skill-en">strength4</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력+4</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP+4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#27</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="강화5 strength5 공격시 공격카드 공격력+5 when this card attacks, this card&#39;s ap+5 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>강화5</h3>
+              <span class="skill-en">strength5</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력+5</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP+5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#28</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="용맹 bravery 공격시 공격카드 공격력+1 체력+1 when this card attacks, this card&#39;s ap+1 hp+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>용맹</h3>
+              <span class="skill-en">bravery</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력+1 체력+1</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP+1 HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#29</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9A%A9%EB%A7%B9&mode=all">보유 카드 13종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="무쌍 supereminence 공격시 공격카드 공격력+1 체력+2 when this card attacks, this card&#39;s ap+1 hp+2 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>무쌍</h3>
+              <span class="skill-en">supereminence</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력+1 체력+2</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP+1 HP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#30</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%AC%B4%EC%8C%8D&mode=all">보유 카드 7종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="경계태세 guardian 공격시 공격카드 공격력-1 방어력+1 when this card attacks, this card&#39;s ap-1 dp+1 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>경계태세</h3>
+              <span class="skill-en">guardian</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력-1 방어력+1</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP-1 DP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#31</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B2%BD%EA%B3%84%ED%83%9C%EC%84%B8&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="제압 dominate 공격시 상대카드 공격형태 일반공격부여 when this card attacks, rival card get [normal attack] skill 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>제압</h3>
+              <span class="skill-en">dominate</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격형태 일반공격부여</p>
+          <p class="skill-desc-en">When this card attacks, rival card get [normal attack] skill</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#32</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A0%9C%EC%95%95&mode=all">보유 카드 7종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="혼란 confuse 공격시 상대카드 공격형태 혼란부여 when this card attacks, rival card get [confuse] skill 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>혼란</h3>
+              <span class="skill-en">confuse</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격형태 혼란부여</p>
+          <p class="skill-desc-en">When this card attacks, rival card get [confuse] skill</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#33</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%98%BC%EB%9E%80&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="터프 tough 공격시 상대카드 공격력-1, 내 체력+2 when this card attacks, this card&#39;s hp+2 rival card&#39;s ap-1 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>터프</h3>
+              <span class="skill-en">tough</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격력-1, 내 체력+2</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s HP+2 rival card&#39;s AP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#34</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%84%B0%ED%94%84&mode=all">보유 카드 5종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="공포1 fear1 공격시 상대카드 공격력-1 when this card attacks, rival card&#39;s ap-1 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>공포1</h3>
+              <span class="skill-en">fear1</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격력-1</p>
+          <p class="skill-desc-en">When this card attacks, rival card&#39;s AP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#35</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B3%B5%ED%8F%AC1&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="공포2 fear2 공격시 상대카드 공격력-2 when this card attacks, rival card&#39;s ap-2 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>공포2</h3>
+              <span class="skill-en">fear2</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격력-2</p>
+          <p class="skill-desc-en">When this card attacks, rival card&#39;s AP-2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#36</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B3%B5%ED%8F%AC2&mode=all">보유 카드 5종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="공포3 fear3 공격시 상대카드 공격력-3 when this card attacks, rival card&#39;s ap-3 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>공포3</h3>
+              <span class="skill-en">fear3</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격력-3</p>
+          <p class="skill-desc-en">When this card attacks, rival card&#39;s AP-3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#37</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B3%B5%ED%8F%AC3&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="공포4 fear4 공격시 상대카드 공격력-4 when this card attacks, rival card&#39;s ap-4 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>공포4</h3>
+              <span class="skill-en">fear4</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격력-4</p>
+          <p class="skill-desc-en">When this card attacks, rival card&#39;s AP-4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#38</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B3%B5%ED%8F%AC4&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="공포5 fear5 공격시 상대카드 공격력-5 when this card attacks, rival card&#39;s ap-5 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>공포5</h3>
+              <span class="skill-en">fear5</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격력-5</p>
+          <p class="skill-desc-en">When this card attacks, rival card&#39;s AP-5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#39</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="석화 petrify 공격시 상대카드 공격력=0 when this card attacks, rival card&#39;s ap=0 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>석화</h3>
+              <span class="skill-en">petrify</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 공격력=0</p>
+          <p class="skill-desc-en">When this card attacks, rival card&#39;s AP=0</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#40</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%84%9D%ED%99%94&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="치유1 heal1 공격시 아군 마스터 체력+1 when this card attacks, my master&#39;s hp+1 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>치유1</h3>
+              <span class="skill-en">heal1</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 아군 마스터 체력+1</p>
+          <p class="skill-desc-en">When this card attacks, my master&#39;s HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#41</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%B9%98%EC%9C%A01&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="치유2 heal2 공격시 아군 마스터 체력+2 when this card attacks, my master&#39;s hp+2 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>치유2</h3>
+              <span class="skill-en">heal2</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 아군 마스터 체력+2</p>
+          <p class="skill-desc-en">When this card attacks, my master&#39;s HP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#42</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%B9%98%EC%9C%A02&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="치유3 heal3 공격시 아군 마스터 체력+3 when this card attacks, my master&#39;s hp+3 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>치유3</h3>
+              <span class="skill-en">heal3</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 아군 마스터 체력+3</p>
+          <p class="skill-desc-en">When this card attacks, my master&#39;s HP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#43</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%B9%98%EC%9C%A03&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="치유4 heal4 공격시 아군 마스터 체력+4 when this card attacks, my master&#39;s hp+4 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>치유4</h3>
+              <span class="skill-en">heal4</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 아군 마스터 체력+4</p>
+          <p class="skill-desc-en">When this card attacks, my master&#39;s HP+4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#44</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%B9%98%EC%9C%A04&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="치유5 heal5 공격시 아군 마스터 체력+5 when this card attacks, my master&#39;s hp+5 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>치유5</h3>
+              <span class="skill-en">heal5</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 아군 마스터 체력+5</p>
+          <p class="skill-desc-en">When this card attacks, my master&#39;s HP+5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#45</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="격파 guard break 공격시 상대카드 방어력=0 when this card attacks, rival card&#39;s dp=0 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>격파</h3>
+              <span class="skill-en">guard break</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 방어력=0</p>
+          <p class="skill-desc-en">When this card attacks, rival card&#39;s DP=0</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#46</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B2%A9%ED%8C%8C&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="리더쉽 leadership 공격시 공격카드를 제외한 아군카드 공격력+1 체력+1 when this card attacks, all allies cards except this card ap+1 hp+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>리더쉽</h3>
+              <span class="skill-en">leadership</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드를 제외한 아군카드 공격력+1 체력+1</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards except this card AP+1 HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#47</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%A6%AC%EB%8D%94%EC%89%BD&mode=all">보유 카드 8종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="수호의오라 protection aura 공격시 공격카드를 제외한 아군카드 체력+2 when this card attacks, all allies cards except this card hp+2 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>수호의오라</h3>
+              <span class="skill-en">protection aura</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드를 제외한 아군카드 체력+2</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards except this card HP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#48</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%88%98%ED%98%B8%EC%9D%98%EC%98%A4%EB%9D%BC&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="빛의은총 divine grace 공격시 공격카드를 제외한 아군카드 공격력+1 when this card attacks, all allies cards except this card ap+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>빛의은총</h3>
+              <span class="skill-en">divine grace</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드를 제외한 아군카드 공격력+1</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards except this card AP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#49</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B9%9B%EC%9D%98%EC%9D%80%EC%B4%9D&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="정령의가호 spirit grace 공격시 공격카드를 제외한 아군카드 공격력+2 체력+1 when this card attacks, all allies cards except this card ap+2 hp+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>정령의가호</h3>
+              <span class="skill-en">spirit grace</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드를 제외한 아군카드 공격력+2 체력+1</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards except this card AP+2 HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#50</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A0%95%EB%A0%B9%EC%9D%98%EA%B0%80%ED%98%B8&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="스플래시1 splash1 공격시 전체 상대카드 체력-1 when this card attacks, all rival cards hp-1 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>스플래시1</h3>
+              <span class="skill-en">splash1</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 전체 상대카드 체력-1</p>
+          <p class="skill-desc-en">When this card attacks, all rival cards HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#51</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C1&mode=all">보유 카드 8종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="스플래시2 splash2 공격시 전체 상대카드 체력-2 when this card attacks, all rival cards hp-2 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>스플래시2</h3>
+              <span class="skill-en">splash2</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 전체 상대카드 체력-2</p>
+          <p class="skill-desc-en">When this card attacks, all rival cards HP-2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#52</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C2&mode=all">보유 카드 11종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="스플래시3 splash3 공격시 전체 상대카드 체력-3 when this card attacks, all rival cards hp-3 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>스플래시3</h3>
+              <span class="skill-en">splash3</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 전체 상대카드 체력-3</p>
+          <p class="skill-desc-en">When this card attacks, all rival cards HP-3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#53</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C3&mode=all">보유 카드 7종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="브레스 breath 공격시 전체 상대카드 체력-4 when this card attacks, all rival cards hp-4 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>브레스</h3>
+              <span class="skill-en">breath</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 전체 상대카드 체력-4</p>
+          <p class="skill-desc-en">When this card attacks, all rival cards HP-4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#54</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B8%8C%EB%A0%88%EC%8A%A4&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="관통1 penetrate1 공격시 다음 상대카드 체력-1 when this card attacks, next rival card&#39;s hp-1 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>관통1</h3>
+              <span class="skill-en">penetrate1</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 체력-1</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#55</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B4%80%ED%86%B51&mode=all">보유 카드 16종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="관통2 penetrate2 공격시 다음 상대카드 체력-2 when this card attacks, next rival card&#39;s hp-2 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>관통2</h3>
+              <span class="skill-en">penetrate2</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 체력-2</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s HP-2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#56</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B4%80%ED%86%B52&mode=all">보유 카드 17종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="관통3 penetrate3 공격시 다음 상대카드 체력-3 when this card attacks, next rival card&#39;s hp-3 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>관통3</h3>
+              <span class="skill-en">penetrate3</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 체력-3</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s HP-3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#57</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B4%80%ED%86%B53&mode=all">보유 카드 10종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="관통4 penetrate4 공격시 다음 상대카드 체력-4 when this card attacks, next rival card&#39;s hp-4 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>관통4</h3>
+              <span class="skill-en">penetrate4</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 체력-4</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s HP-4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#58</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B4%80%ED%86%B54&mode=all">보유 카드 5종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="관통5 penetrate5 공격시 다음 상대카드 체력-5 when this card attacks, next rival card&#39;s hp-5 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>관통5</h3>
+              <span class="skill-en">penetrate5</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 체력-5</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s HP-5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#59</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B4%80%ED%86%B55&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="아이스볼트 ice bolt 공격시 다음 상대카드 공격력-1, 체력-1 when this card attacks, next rival card&#39;s ap-1 hp-1 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>아이스볼트</h3>
+              <span class="skill-en">ice bolt</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 공격력-1, 체력-1</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s AP-1 HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#60</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%95%84%EC%9D%B4%EC%8A%A4%EB%B3%BC%ED%8A%B8&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="아이스스피어 ice spear 공격시 다음 상대카드 공격력-2, 체력-1 when this card attacks, next rival card&#39;s ap-2 hp-1 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>아이스스피어</h3>
+              <span class="skill-en">ice spear</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 공격력-2, 체력-1</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s AP-2 HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#61</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%95%84%EC%9D%B4%EC%8A%A4%EC%8A%A4%ED%94%BC%EC%96%B4&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="프로스트노바 frost nova 공격시 다음 상대카드 공격력-3, 체력-1 when this card attacks, next rival card&#39;s ap-3 hp-1 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>프로스트노바</h3>
+              <span class="skill-en">frost nova</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 공격력-3, 체력-1</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s AP-3 HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#62</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%94%84%EB%A1%9C%EC%8A%A4%ED%8A%B8%EB%85%B8%EB%B0%94&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="파이어볼트 fire bolt 공격시 다음 상대카드 공격력-1, 체력-1 when this card attacks, next rival card&#39;s ap-1 hp-1 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>파이어볼트</h3>
+              <span class="skill-en">fire bolt</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 공격력-1, 체력-1</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s AP-1 HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#63</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B3%BC%ED%8A%B8&mode=all">보유 카드 5종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="파이어볼 fireball 공격시 다음 상대카드 공격력-1, 체력-2 when this card attacks, next rival card&#39;s ap-1 hp-2 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>파이어볼</h3>
+              <span class="skill-en">fireball</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 공격력-1, 체력-2</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s AP-1 HP-2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#64</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B3%BC&mode=all">보유 카드 8종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="인페르노 inferno 공격시 다음 상대카드 공격력-1, 체력-3 when this card attacks, next rival card&#39;s ap-1 hp-3 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>인페르노</h3>
+              <span class="skill-en">inferno</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 다음 상대카드 공격력-1, 체력-3</p>
+          <p class="skill-desc-en">When this card attacks, next rival card&#39;s AP-1 HP-3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#65</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9D%B8%ED%8E%98%EB%A5%B4%EB%85%B8&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="저주1 curse1 공격시 전체 상대카드 공격력-1 when this card attacks, all rival cards ap-1 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>저주1</h3>
+              <span class="skill-en">curse1</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 전체 상대카드 공격력-1</p>
+          <p class="skill-desc-en">When this card attacks, all rival cards AP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#66</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A0%80%EC%A3%BC1&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="저주2 curse2 공격시 전체 상대카드 공격력-2 when this card attacks, all rival cards ap-2 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>저주2</h3>
+              <span class="skill-en">curse2</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 전체 상대카드 공격력-2</p>
+          <p class="skill-desc-en">When this card attacks, all rival cards AP-2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#67</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A0%80%EC%A3%BC2&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="저주3 curse3 공격시 전체 상대카드 공격력-3 when this card attacks, all rival cards ap-3 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>저주3</h3>
+              <span class="skill-en">curse3</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 전체 상대카드 공격력-3</p>
+          <p class="skill-desc-en">When this card attacks, all rival cards AP-3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#68</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A0%80%EC%A3%BC3&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="분쇄 pulverize 공격시 상대카드의 방어력이 0 이하면 즉시 파괴 when this card attacks, if rival card&#39;s dp=0 then rival card will be destroyed 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>분쇄</h3>
+              <span class="skill-en">pulverize</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드의 방어력이 0 이하면 즉시 파괴</p>
+          <p class="skill-desc-en">When this card attacks, if rival card&#39;s DP=0 then rival card will be destroyed</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#69</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B6%84%EC%87%84&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="강타1 smash1 공격시 추가 데미지 3, 공격카드 공격력-1 (공격력 1이상 발동) when this card attacks, add 3 damage and this card&#39;s ap-1 (activated when ap 1 or higher) 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>강타1</h3>
+              <span class="skill-en">smash1</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 추가 데미지 3, 공격카드 공격력-1 (공격력 1이상 발동)</p>
+          <p class="skill-desc-en">When this card attacks, add 3 damage and this card&#39;s AP-1 (Activated when AP 1 or higher)</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#70</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%95%ED%83%801&mode=all">보유 카드 8종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="강타2 smash2 공격시 추가 데미지 4, 공격카드 공격력-1 (공격력 1이상 발동) when this card attacks, add 4 damage and this card&#39;s ap-1 (activated when ap 1 or higher) 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>강타2</h3>
+              <span class="skill-en">smash2</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 추가 데미지 4, 공격카드 공격력-1 (공격력 1이상 발동)</p>
+          <p class="skill-desc-en">When this card attacks, add 4 damage and this card&#39;s AP-1 (Activated when AP 1 or higher)</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#71</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%95%ED%83%802&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="강타3 smash3 공격시 추가 데미지 5, 공격카드 공격력-1 (공격력 1이상 발동) when this card attacks, add 5 damage and this card&#39;s ap-1 (activated when ap 1 or higher) 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>강타3</h3>
+              <span class="skill-en">smash3</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 추가 데미지 5, 공격카드 공격력-1 (공격력 1이상 발동)</p>
+          <p class="skill-desc-en">When this card attacks, add 5 damage and this card&#39;s AP-1 (Activated when AP 1 or higher)</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#72</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="돌격1 charge1 공격시 공격카드 방어력만큼 추가데미지, 공격카드 방어력=-1 when this card attacks, add [this card&#39;s dp] damage and this card&#39;s dp=-1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>돌격1</h3>
+              <span class="skill-en">charge1</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 방어력만큼 추가데미지, 공격카드 방어력=-1</p>
+          <p class="skill-desc-en">When this card attacks, add [this card&#39;s DP] damage and this card&#39;s DP=-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#73</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%8F%8C%EA%B2%A91&mode=all">보유 카드 8종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="돌격2 charge2 공격시 공격카드 방어력만큼 추가데미지, 공격카드 방어력=0 when this card attacks, add [this card&#39;s dp] damage and this card&#39;s dp=0 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>돌격2</h3>
+              <span class="skill-en">charge2</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 방어력만큼 추가데미지, 공격카드 방어력=0</p>
+          <p class="skill-desc-en">When this card attacks, add [this card&#39;s DP] damage and this card&#39;s DP=0</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#74</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%8F%8C%EA%B2%A92&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="협공 pincer 공격시 전체 아군카드 수만큼 추가데미지 when this card attacks, add [number of allies card] damage 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>협공</h3>
+              <span class="skill-en">pincer</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 전체 아군카드 수만큼 추가데미지</p>
+          <p class="skill-desc-en">When this card attacks, add [number of allies card] damage</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#75</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%98%91%EA%B3%B5&mode=all">보유 카드 9종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="지원1 support1 공격시 다음 아군카드 공격력+1 when this card attacks, next card&#39;s ap+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>지원1</h3>
+              <span class="skill-en">support1</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 다음 아군카드 공격력+1</p>
+          <p class="skill-desc-en">When this card attacks, next card&#39;s AP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#76</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A7%80%EC%9B%901&mode=all">보유 카드 7종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="지원2 support2 공격시 다음 아군카드 공격력+2 when this card attacks, next card&#39;s ap+2 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>지원2</h3>
+              <span class="skill-en">support2</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 다음 아군카드 공격력+2</p>
+          <p class="skill-desc-en">When this card attacks, next card&#39;s AP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#77</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A7%80%EC%9B%902&mode=all">보유 카드 8종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="지원3 support3 공격시 다음 아군카드 공격력+3 when this card attacks, next card&#39;s ap+3 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>지원3</h3>
+              <span class="skill-en">support3</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 다음 아군카드 공격력+3</p>
+          <p class="skill-desc-en">When this card attacks, next card&#39;s AP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#78</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A7%80%EC%9B%903&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="지원4 support4 공격시 다음 아군카드 공격력+4 when this card attacks, next card&#39;s ap+4 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>지원4</h3>
+              <span class="skill-en">support4</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 다음 아군카드 공격력+4</p>
+          <p class="skill-desc-en">When this card attacks, next card&#39;s AP+4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#79</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A7%80%EC%9B%904&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="지원5 support5 공격시 다음 아군카드 공격력+5 when this card attacks, next card&#39;s ap+5 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>지원5</h3>
+              <span class="skill-en">support5</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 다음 아군카드 공격력+5</p>
+          <p class="skill-desc-en">When this card attacks, next card&#39;s AP+5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#80</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="축복1 blessing1 공격시 다음 아군카드 공격력+1 체력+1 when this card attacks, next card&#39;s ap+1 hp+1 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>축복1</h3>
+              <span class="skill-en">blessing1</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 다음 아군카드 공격력+1 체력+1</p>
+          <p class="skill-desc-en">When this card attacks, next card&#39;s AP+1 HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#81</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%B6%95%EB%B3%B51&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="축복2 blessing2 공격시 다음 아군카드 공격력+2 체력+2 when this card attacks, next card&#39;s ap+2 hp+2 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>축복2</h3>
+              <span class="skill-en">blessing2</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 다음 아군카드 공격력+2 체력+2</p>
+          <p class="skill-desc-en">When this card attacks, next card&#39;s AP+2 HP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#82</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%B6%95%EB%B3%B52&mode=all">보유 카드 5종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="축복3 blessing3 공격시 다음 아군카드 공격력+3 체력+3 when this card attacks, next card&#39;s ap+3 hp+3 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>축복3</h3>
+              <span class="skill-en">blessing3</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 다음 아군카드 공격력+3 체력+3</p>
+          <p class="skill-desc-en">When this card attacks, next card&#39;s AP+3 HP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#83</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%B6%95%EB%B3%B53&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="프레스 pressure 공격시 상대카드 exp=0 when this card attacks, rival card&#39;s exp=0 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>프레스</h3>
+              <span class="skill-en">pressure</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 상대카드 EXP=0</p>
+          <p class="skill-desc-en">When this card attacks, rival card&#39;s EXP=0</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#84</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%94%84%EB%A0%88%EC%8A%A4&mode=all">보유 카드 13종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="마스터 타격"
+          data-search="투지 passion 마스터공격시 추가 데미지 2 when this card attacks rival master, add 2 damage 마스터 타격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>투지</h3>
+              <span class="skill-en">passion</span>
+            </div>
+            <span class="skill-cat-badge type-1">마스터 타격</span>
+          </div>
+          <p class="skill-desc">마스터공격시 추가 데미지 2</p>
+          <p class="skill-desc-en">When this card attacks rival master, add 2 damage</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#85</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%88%AC%EC%A7%80&mode=all">보유 카드 26종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="환영 illusion 공격실패시 공격카드 체력+3 if this card attack fails, this card&#39;s hp+3 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>환영</h3>
+              <span class="skill-en">illusion</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격실패시 공격카드 체력+3</p>
+          <p class="skill-desc-en">if this card attack fails, this card&#39;s HP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#86</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%99%98%EC%98%81&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="경험공유 exp share 공격시 공격카드를 제외한 아군 경험공유카드 공격력+1, exp+1 when this card attacks, all allies [exp share] cards except this card ap+1 exp+1 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>경험공유</h3>
+              <span class="skill-en">exp share</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드를 제외한 아군 경험공유카드 공격력+1, EXP+1</p>
+          <p class="skill-desc-en">When this card attacks, all allies [exp share] cards except this card AP+1 EXP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#87</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B2%BD%ED%97%98%EA%B3%B5%EC%9C%A0&mode=all">보유 카드 16종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="경험부여 give exp 공격시 공격카드를 제외한 아군카드 exp+1 when this card attacks, all allies cards except this card exp+1 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>경험부여</h3>
+              <span class="skill-en">give exp</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드를 제외한 아군카드 EXP+1</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards except this card EXP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#88</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B2%BD%ED%97%98%EB%B6%80%EC%97%AC&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="기세 force 전투시작시 남은 en만큼 공격력+, 체력+ when start battle, this card&#39;s ap and hp+[remaining en] 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>기세</h3>
+              <span class="skill-en">force</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">전투시작시 남은 EN만큼 공격력+, 체력+</p>
+          <p class="skill-desc-en">When start battle, this card&#39;s AP and HP+[Remaining EN]</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#89</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B8%B0%EC%84%B8&mode=all">보유 카드 10종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="기원 pray 전투시작시 필드 아군수만큼 공격력+ 체력+ when start battle, this card&#39;s ap and hp+[number of allies card] 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>기원</h3>
+              <span class="skill-en">pray</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">전투시작시 필드 아군수만큼 공격력+ 체력+</p>
+          <p class="skill-desc-en">When start battle, this card&#39;s AP and HP+[number of allies card]</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#90</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B8%B0%EC%9B%90&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="저력 potential 전투시작시 필드에 혼자 있으면 공격력+3, 체력+3 if this card alone in the field at the start of the battle, this card&#39;s ap+3 hp+3 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>저력</h3>
+              <span class="skill-en">potential</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">전투시작시 필드에 혼자 있으면 공격력+3, 체력+3</p>
+          <p class="skill-desc-en">If this card alone in the field at the start of the battle, this card&#39;s AP+3 HP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#91</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A0%80%EB%A0%A5&mode=all">보유 카드 8종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="지원부여 train. support 공격시 공격카드포함 전체 아군카드 지원2부여 when this card attacks, all allies cards get [support2] skill 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>지원부여</h3>
+              <span class="skill-en">train. support</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드포함 전체 아군카드 지원2부여</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards get [support2] skill</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#92</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A7%80%EC%9B%90%EB%B6%80%EC%97%AC&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="관통부여 train. penetrate 공격시 공격카드포함 전체 아군카드 관통2부여 when this card attacks, all allies cards get [penetrate2] skill 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>관통부여</h3>
+              <span class="skill-en">train. penetrate</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드포함 전체 아군카드 관통2부여</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards get [penetrate2] skill</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#93</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B4%80%ED%86%B5%EB%B6%80%EC%97%AC&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="근성 concentration 공격시 공격카드포함 전체 아군카드 일반공격부여, 공격력+2 when this card attacks, all allies cards get [normal attack] skill and ap+2 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>근성</h3>
+              <span class="skill-en">concentration</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드포함 전체 아군카드 일반공격부여, 공격력+2</p>
+          <p class="skill-desc-en">When this card attacks, all allies cards get [normal attack] skill and AP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#94</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B7%BC%EC%84%B1&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="희생1 sacrifice1 방어시 다음 아군카드 체력+1 when this card defends, next card&#39;s hp+1 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>희생1</h3>
+              <span class="skill-en">sacrifice1</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 체력+1</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#95</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%9D%AC%EC%83%9D1&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="희생2 sacrifice2 방어시 다음 아군카드 체력+2 when this card defends, next card&#39;s hp+2 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>희생2</h3>
+              <span class="skill-en">sacrifice2</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 체력+2</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s HP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#96</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%9D%AC%EC%83%9D2&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="희생3 sacrifice3 방어시 다음 아군카드 체력+3 when this card defends, next card&#39;s hp+3 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>희생3</h3>
+              <span class="skill-en">sacrifice3</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 체력+3</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s HP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#97</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%9D%AC%EC%83%9D3&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="희생4 sacrifice4 방어시 다음 아군카드 체력+4 when this card defends, next card&#39;s hp+4 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>희생4</h3>
+              <span class="skill-en">sacrifice4</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 체력+4</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s HP+4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#98</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%9D%AC%EC%83%9D4&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="희생5 sacrifice5 방어시 다음 아군카드 체력+5 when this card defends, next card&#39;s hp+5 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>희생5</h3>
+              <span class="skill-en">sacrifice5</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 체력+5</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s HP+5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#99</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="복수의칼날1 vengeance1 방어시 다음 아군카드 공격력+1 when this card defends, next card&#39;s ap+1 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>복수의칼날1</h3>
+              <span class="skill-en">vengeance1</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 공격력+1</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s AP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#100</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B3%B5%EC%88%98%EC%9D%98%EC%B9%BC%EB%82%A01&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="복수의칼날2 vengeance2 방어시 다음 아군카드 공격력+2 when this card defends, next card&#39;s ap+2 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>복수의칼날2</h3>
+              <span class="skill-en">vengeance2</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 공격력+2</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s AP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#101</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B3%B5%EC%88%98%EC%9D%98%EC%B9%BC%EB%82%A02&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="복수의칼날3 vengeance3 방어시 다음 아군카드 공격력+3 when this card defends, next card&#39;s ap+3 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>복수의칼날3</h3>
+              <span class="skill-en">vengeance3</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 공격력+3</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s AP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#102</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B3%B5%EC%88%98%EC%9D%98%EC%B9%BC%EB%82%A03&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="복수의칼날4 vengeance4 방어시 다음 아군카드 공격력+4 when this card defends, next card&#39;s ap+4 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>복수의칼날4</h3>
+              <span class="skill-en">vengeance4</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 공격력+4</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s AP+4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#103</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B3%B5%EC%88%98%EC%9D%98%EC%B9%BC%EB%82%A04&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="복수의칼날5 vengeance5 방어시 다음 아군카드 공격력+5 when this card defends, next card&#39;s ap+5 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>복수의칼날5</h3>
+              <span class="skill-en">vengeance5</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 공격력+5</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s AP+5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#104</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B3%B5%EC%88%98%EC%9D%98%EC%B9%BC%EB%82%A05&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="희망1 hope1 방어시 다음 아군카드 공격력+1, 체력+1 when this card defends, next card&#39;s ap+1 hp+1 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>희망1</h3>
+              <span class="skill-en">hope1</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 공격력+1, 체력+1</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s AP+1 HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#105</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%9D%AC%EB%A7%9D1&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="희망2 hope2 방어시 다음 아군카드 공격력+2, 체력+2 when this card defends, next card&#39;s ap+2 hp+2 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>희망2</h3>
+              <span class="skill-en">hope2</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 공격력+2, 체력+2</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s AP+2 HP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#106</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%9D%AC%EB%A7%9D2&mode=all">보유 카드 2종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="희망3 hope3 방어시 다음 아군카드 공격력+3, 체력+3 when this card defends, next card&#39;s ap+3 hp+3 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>희망3</h3>
+              <span class="skill-en">hope3</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 다음 아군카드 공격력+3, 체력+3</p>
+          <p class="skill-desc-en">When this card defends, next card&#39;s AP+3 HP+3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#107</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="가시1 thorn1 방어시 상대 공격카드 체력-1 when this card defends, rival card&#39;s hp-1 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>가시1</h3>
+              <span class="skill-en">thorn1</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 상대 공격카드 체력-1</p>
+          <p class="skill-desc-en">When this card defends, rival card&#39;s HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#108</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%80%EC%8B%9C1&mode=all">보유 카드 3종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="가시2 thorn2 방어시 상대 공격카드 체력-2 when this card defends, rival card&#39;s hp-2 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>가시2</h3>
+              <span class="skill-en">thorn2</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 상대 공격카드 체력-2</p>
+          <p class="skill-desc-en">When this card defends, rival card&#39;s HP-2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#109</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%80%EC%8B%9C2&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="가시3 thorn3 방어시 상대 공격카드 체력-3 when this card defends, rival card&#39;s hp-3 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>가시3</h3>
+              <span class="skill-en">thorn3</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 상대 공격카드 체력-3</p>
+          <p class="skill-desc-en">When this card defends, rival card&#39;s HP-3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#110</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%80%EC%8B%9C3&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="가시4 thorn4 방어시 상대 공격카드 체력-4 when this card defends, rival card&#39;s hp-4 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>가시4</h3>
+              <span class="skill-en">thorn4</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 상대 공격카드 체력-4</p>
+          <p class="skill-desc-en">When this card defends, rival card&#39;s HP-4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#111</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%80%EC%8B%9C4&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="피격 / 반격"
+          data-search="가시5 thorn5 방어시 상대 공격카드 체력-5 when this card defends, rival card&#39;s hp-5 피격 / 반격 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>가시5</h3>
+              <span class="skill-en">thorn5</span>
+            </div>
+            <span class="skill-cat-badge type-1">피격 / 반격</span>
+          </div>
+          <p class="skill-desc">방어시 상대 공격카드 체력-5</p>
+          <p class="skill-desc-en">When this card defends, rival card&#39;s HP-5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#112</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%80%EC%8B%9C5&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="원거리 / 광역"
+          data-search="감전 electric shock 방어시 전체 상대카드 공격력-1, 체력-1 when this card defends, all rival cards ap-1 hp-1 원거리 / 광역 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>감전</h3>
+              <span class="skill-en">electric shock</span>
+            </div>
+            <span class="skill-cat-badge type-1">원거리 / 광역</span>
+          </div>
+          <p class="skill-desc">방어시 전체 상대카드 공격력-1, 체력-1</p>
+          <p class="skill-desc-en">When this card defends, all rival cards AP-1 HP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#113</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B0%90%EC%A0%84&mode=all">보유 카드 8종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="공격 / 버프"
+          data-search="기습 surprise attack 공격턴만 전투참여 this card only participates in the attack turn 공격 / 버프 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>기습</h3>
+              <span class="skill-en">surprise attack</span>
+            </div>
+            <span class="skill-cat-badge type-1">공격 / 버프</span>
+          </div>
+          <p class="skill-desc">공격턴만 전투참여</p>
+          <p class="skill-desc-en">This card only participates in the attack turn</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#114</span>
+            <a class="skill-card-link" href="cards.html?skill=%EA%B8%B0%EC%8A%B5&mode=all">보유 카드 9종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="태세전환 set shifting 공격시 공격카드 공격력과 체력 교체 when this card attacks, this card changes ap and hp 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>태세전환</h3>
+              <span class="skill-en">set shifting</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력과 체력 교체</p>
+          <p class="skill-desc-en">When this card attacks, this card changes AP and HP</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#115</span>
+            <a class="skill-card-link" href="cards.html?skill=%ED%83%9C%EC%84%B8%EC%A0%84%ED%99%98&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="복제 clone 공격시 상대 방어카드 공격형태로 변환 when this card attacks, this card get [rival card&#39;s skill] 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>복제</h3>
+              <span class="skill-en">clone</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">공격시 상대 방어카드 공격형태로 변환</p>
+          <p class="skill-desc-en">When this card attacks, this card get [rival card&#39;s skill]</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#116</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B3%B5%EC%A0%9C&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="디버프 / 제어"
+          data-search="유혹 lure 공격시 공격카드 공격력+1, 상대카드 공격력-1 when this card attacks, this card&#39;s ap+1 rival card&#39;s ap-1 디버프 / 제어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>유혹</h3>
+              <span class="skill-en">lure</span>
+            </div>
+            <span class="skill-cat-badge type-1">디버프 / 제어</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 공격력+1, 상대카드 공격력-1</p>
+          <p class="skill-desc-en">When this card attacks, this card&#39;s AP+1 rival card&#39;s AP-1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#117</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9C%A0%ED%98%B9&mode=all">보유 카드 7종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="회복 / 방어"
+          data-search="복원 restoration 공격시 공격카드 모든 스탯 초기상태로 복원 when this card attacks, this card will be restored to their initial state 회복 / 방어 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>복원</h3>
+              <span class="skill-en">restoration</span>
+            </div>
+            <span class="skill-cat-badge type-1">회복 / 방어</span>
+          </div>
+          <p class="skill-desc">공격시 공격카드 모든 스탯 초기상태로 복원</p>
+          <p class="skill-desc-en">When this card attacks, this card will be restored to their initial state</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#118</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%B3%B5%EC%9B%90&mode=all">보유 카드 4종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="기본"
+          data-search="일반공격 normal attack 일반적인 공격형태 no special effect 기본 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>일반공격</h3>
+              <span class="skill-en">normal attack</span>
+            </div>
+            <span class="skill-cat-badge type-1">기본</span>
+          </div>
+          <p class="skill-desc">일반적인 공격형태</p>
+          <p class="skill-desc-en">No Special effect</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#119</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%9D%BC%EB%B0%98%EA%B3%B5%EA%B2%A9&mode=all">보유 카드 137종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="디펜시브오라1 defensive aura1 방어턴마다 전체 아군 필드카드 체력+1 at defensive turn, all allies cards hp+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>디펜시브오라1</h3>
+              <span class="skill-en">defensive aura1</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">방어턴마다 전체 아군 필드카드 체력+1</p>
+          <p class="skill-desc-en">At defensive turn, all allies cards HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#120</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="디펜시브오라2 defensive aura2 매턴마다 전체 아군 필드카드 체력+1 at every turn, all allies cards hp+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>디펜시브오라2</h3>
+              <span class="skill-en">defensive aura2</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">매턴마다 전체 아군 필드카드 체력+1</p>
+          <p class="skill-desc-en">At every turn, all allies cards HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#121</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="오펜시브오라1 offensive aura1 공격턴마다 전체 아군 필드카드 공격력+1 at offensive turn, all allies cards ap+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>오펜시브오라1</h3>
+              <span class="skill-en">offensive aura1</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">공격턴마다 전체 아군 필드카드 공격력+1</p>
+          <p class="skill-desc-en">At offensive turn, all allies cards AP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#122</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="오펜시브오라2 offensive aura2 매턴마다 전체 아군 필드카드 공격력+1 at every turn, all allies cards ap+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>오펜시브오라2</h3>
+              <span class="skill-en">offensive aura2</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">매턴마다 전체 아군 필드카드 공격력+1</p>
+          <p class="skill-desc-en">At every turn, all allies cards AP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#123</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="퍼펙트오라 perfect aura 매턴마다 전체 아군 필드카드 공격력+1, 체력+1 at every turn, all allies cards ap+1 hp+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>퍼펙트오라</h3>
+              <span class="skill-en">perfect aura</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">매턴마다 전체 아군 필드카드 공격력+1, 체력+1</p>
+          <p class="skill-desc-en">At every turn, all allies cards AP+1 HP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#124</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="exp오라1 exp aura1 2턴마다 랜덤 아군카드 1기 exp+1 at every 2 turn, 1 random allies card exp+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EXP오라1</h3>
+              <span class="skill-en">EXP aura1</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">2턴마다 랜덤 아군카드 1기 EXP+1</p>
+          <p class="skill-desc-en">At every 2 turn, 1 random allies card EXP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#125</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="exp오라2 exp aura2 매턴마다 랜덤 아군카드 1기 exp+1 at every turn, 1 random allies card exp+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EXP오라2</h3>
+              <span class="skill-en">EXP aura2</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">매턴마다 랜덤 아군카드 1기 EXP+1</p>
+          <p class="skill-desc-en">At every turn, 1 random allies card EXP+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#126</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="exp오라3 exp aura3 매턴마다 랜덤 아군카드 1기 exp+2 at every turn, 1 random allies card exp+2 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EXP오라3</h3>
+              <span class="skill-en">EXP aura3</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">매턴마다 랜덤 아군카드 1기 EXP+2</p>
+          <p class="skill-desc-en">At every turn, 1 random allies card EXP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#127</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="en회수1 en collector1 lv4이상 카드 소환해제시 en+1 if you unsommon lv4 or higher card then you get en+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EN회수1</h3>
+              <span class="skill-en">EN collector1</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">Lv4이상 카드 소환해제시 EN+1</p>
+          <p class="skill-desc-en">If you unsommon Lv4 or higher card then you get EN+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#128</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="en회수2 en collector2 lv3이상 카드 소환해제시 en+1 if you unsommon lv3 or higher card then you get en+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EN회수2</h3>
+              <span class="skill-en">EN collector2</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">Lv3이상 카드 소환해제시 EN+1</p>
+          <p class="skill-desc-en">If you unsommon Lv3 or higher card then you get EN+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#129</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="en회수3 en collector3 lv2이상 카드 소환해제시 en+1 if you unsommon lv2 or higher card then you get en+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EN회수3</h3>
+              <span class="skill-en">EN collector3</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">Lv2이상 카드 소환해제시 EN+1</p>
+          <p class="skill-desc-en">If you unsommon Lv2 or higher card then you get EN+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#130</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="en오라1 en aura1 3턴마다 en+1 at every 3 turn, en+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EN오라1</h3>
+              <span class="skill-en">EN aura1</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">3턴마다 EN+1</p>
+          <p class="skill-desc-en">At every 3 turn, EN+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#131</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="en오라2 en aura2 2턴마다 en+1 at every 2 turn, en+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EN오라2</h3>
+              <span class="skill-en">EN aura2</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">2턴마다 EN+1</p>
+          <p class="skill-desc-en">At every 2 turn, EN+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#132</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="en오라3 en aura3 매턴마다 en+1 at every turn, en+1 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>EN오라3</h3>
+              <span class="skill-en">EN aura3</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">매턴마다 EN+1</p>
+          <p class="skill-desc-en">At every turn, EN+1</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#133</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="2"
+          data-category="마스터 전용"
+          data-search="버서커 berserker 체력이 50% 이하인 경우 공격력+2 if this card hp is lower 50% then this card&#39;s ap+2 마스터 전용 마스터 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>버서커</h3>
+              <span class="skill-en">berserker</span>
+            </div>
+            <span class="skill-cat-badge type-2">마스터 전용</span>
+          </div>
+          <p class="skill-desc">체력이 50% 이하인 경우 공격력+2</p>
+          <p class="skill-desc-en">If this card HP is lower 50% then this card&#39;s AP+2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#134</span>
+            <span class="skill-card-none">마스터 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="단검투척1 dagger1 공격턴 상대 마스터 포함 랜덤 상대 1기 체력-5 at offensive turn, 1 random rival cards including rival master hp-5 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>단검투척1</h3>
+              <span class="skill-en">dagger1</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 랜덤 상대 1기 체력-5</p>
+          <p class="skill-desc-en">At offensive turn, 1 random rival cards including rival master HP-5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#135</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="단검투척2 dagger2 공격턴 상대 마스터 포함 랜덤 상대 2기 체력-5 at offensive turn, 2 random rival cards including rival master hp-5 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>단검투척2</h3>
+              <span class="skill-en">dagger2</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 랜덤 상대 2기 체력-5</p>
+          <p class="skill-desc-en">At offensive turn, 2 random rival cards including rival master HP-5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#136</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="단검투척3 dagger3 공격턴 상대 마스터 포함 랜덤 상대 3기 체력-5 at offensive turn, 3 random rival cards including rival master hp-5 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>단검투척3</h3>
+              <span class="skill-en">dagger3</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 랜덤 상대 3기 체력-5</p>
+          <p class="skill-desc-en">At offensive turn, 3 random rival cards including rival master HP-5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#137</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="싱글어택 single attack 공격턴 상대 마스터 포함 랜덤 상대 1기 체력-8 at offensive turn, 1 random rival cards including rival master hp-8 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>싱글어택</h3>
+              <span class="skill-en">single attack</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 랜덤 상대 1기 체력-8</p>
+          <p class="skill-desc-en">At offensive turn, 1 random rival cards including rival master HP-8</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#138</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="더블어택 double attack 공격턴 상대 마스터 포함 랜덤 상대 2기 체력-6 at offensive turn, 2 random rival cards including rival master hp-6 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>더블어택</h3>
+              <span class="skill-en">double attack</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 랜덤 상대 2기 체력-6</p>
+          <p class="skill-desc-en">At offensive turn, 2 random rival cards including rival master HP-6</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#139</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="트리플어택 triple attack 공격턴 상대 마스터 포함 랜덤 상대 3기 체력-5 at offensive turn, 3 random rival cards including rival master hp-5 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>트리플어택</h3>
+              <span class="skill-en">triple attack</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 랜덤 상대 3기 체력-5</p>
+          <p class="skill-desc-en">At offensive turn, 3 random rival cards including rival master HP-5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#140</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="트리플어택2 triple attack2 공격턴 상대 마스터 포함 랜덤 상대 3기 체력-6 at offensive turn, 3 random rival cards including rival master hp-6 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>트리플어택2</h3>
+              <span class="skill-en">triple attack2</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 랜덤 상대 3기 체력-6</p>
+          <p class="skill-desc-en">At offensive turn, 3 random rival cards including rival master HP-6</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#141</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="트리플어택3 triple attack3 공격턴 상대 마스터 포함 랜덤 상대 3기 체력-7 at offensive turn, 3 random rival cards including rival master hp-7 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>트리플어택3</h3>
+              <span class="skill-en">triple attack3</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 랜덤 상대 3기 체력-7</p>
+          <p class="skill-desc-en">At offensive turn, 3 random rival cards including rival master HP-7</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#142</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="나이트메어1 nightmare1 공격턴 상대 마스터 체력-6 at offensive turn, rival master&#39;s hp-6 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>나이트메어1</h3>
+              <span class="skill-en">nightmare1</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 체력-6</p>
+          <p class="skill-desc-en">At offensive turn, rival master&#39;s HP-6</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#143</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="나이트메어2 nightmare2 공격턴 상대 마스터 체력-8 at offensive turn, rival master&#39;s hp-8 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>나이트메어2</h3>
+              <span class="skill-en">nightmare2</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 체력-8</p>
+          <p class="skill-desc-en">At offensive turn, rival master&#39;s HP-8</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#144</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="나이트메어3 nightmare3 공격턴 상대 마스터 체력-10 at offensive turn, rival master&#39;s hp-10 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>나이트메어3</h3>
+              <span class="skill-en">nightmare3</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 체력-10</p>
+          <p class="skill-desc-en">At offensive turn, rival master&#39;s HP-10</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#145</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="메스어택2 mass attack2 공격턴 상대 마스터 포함 전체 상대 체력-2 at offensive turn, all rival cards including rival master hp-2 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>메스어택2</h3>
+              <span class="skill-en">mass attack2</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 전체 상대 체력-2</p>
+          <p class="skill-desc-en">At offensive turn, all rival cards including rival master HP-2</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#146</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="메스어택3 mass attack3 공격턴 상대 마스터 포함 전체 상대 체력-3 at offensive turn, all rival cards including rival master hp-3 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>메스어택3</h3>
+              <span class="skill-en">mass attack3</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 전체 상대 체력-3</p>
+          <p class="skill-desc-en">At offensive turn, all rival cards including rival master HP-3</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#147</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="메스어택4 mass attack4 공격턴 상대 마스터 포함 전체 상대 체력-4 at offensive turn, all rival cards including rival master hp-4 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>메스어택4</h3>
+              <span class="skill-en">mass attack4</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 전체 상대 체력-4</p>
+          <p class="skill-desc-en">At offensive turn, all rival cards including rival master HP-4</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#148</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="메스어택5 mass attack5 공격턴 상대 마스터 포함 전체 상대 체력-5 at offensive turn, all rival cards including rival master hp-5 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>메스어택5</h3>
+              <span class="skill-en">mass attack5</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 전체 상대 체력-5</p>
+          <p class="skill-desc-en">At offensive turn, all rival cards including rival master HP-5</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#149</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="3"
+          data-category="보스 전용"
+          data-search="메스어택6 mass attack6 공격턴 상대 마스터 포함 전체 상대 체력-6 at offensive turn, all rival cards including rival master hp-6 보스 전용 보스 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>메스어택6</h3>
+              <span class="skill-en">mass attack6</span>
+            </div>
+            <span class="skill-cat-badge type-3">보스 전용</span>
+          </div>
+          <p class="skill-desc">공격턴 상대 마스터 포함 전체 상대 체력-6</p>
+          <p class="skill-desc-en">At offensive turn, all rival cards including rival master HP-6</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#150</span>
+            <span class="skill-card-none">보스 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="보스전 제한 disabled 보스전 마스터스킬 사용 불가 master skill cannot be used in boss mode 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>보스전 제한</h3>
+              <span class="skill-en">disabled</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">보스전 마스터스킬 사용 불가</p>
+          <p class="skill-desc-en">Master skill cannot be used in boss mode</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#151</span>
+            <span class="skill-card-none">카드 스킬</span>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="리턴 return 전투종료시 진화 전으로 리턴 when end battle, this card return to before evolution 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>리턴</h3>
+              <span class="skill-en">return</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">전투종료시 진화 전으로 리턴</p>
+          <p class="skill-desc-en">When end battle, this card return to before evolution</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#152</span>
+            <a class="skill-card-link" href="cards.html?skill=%EB%A6%AC%ED%84%B4&mode=all">보유 카드 5종 보기 →</a>
+          </div>
+        </article>
+        <article
+          class="skill-item"
+          data-type="1"
+          data-category="전장 시너지 / 특수"
+          data-search="진급 promotion 전투종료시 진급 when end battle, this card is promoted 전장 시너지 / 특수 카드 스킬"
+        >
+          <div class="skill-item-head">
+            <div>
+              <h3>진급</h3>
+              <span class="skill-en">promotion</span>
+            </div>
+            <span class="skill-cat-badge type-1">전장 시너지 / 특수</span>
+          </div>
+          <p class="skill-desc">전투종료시 진급</p>
+          <p class="skill-desc-en">When end battle, this card is promoted</p>
+          <div class="skill-item-foot">
+            <span class="skill-id">#153</span>
+            <a class="skill-card-link" href="cards.html?skill=%EC%A7%84%EA%B8%89&mode=all">보유 카드 1종 보기 →</a>
+          </div>
+        </article>
+        </div>
+
+        <div class="empty-state" id="skillEmpty" hidden>
+          <h3>조건에 맞는 스킬이 없습니다</h3>
+          <p>다른 키워드로 검색하거나 필터를 초기화해 보세요.</p>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>카드오브판타지 2 (Card of Fantasy 2)</strong>
+        <p>정통 25장 턴제 전략 카드 배틀 RPG 안내 &amp; 카드 도감</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">홈</a>
+        <a href="guide.html">게임 가이드</a>
+        <a href="modes.html">마스터 &amp; 컨텐츠</a>
+        <a href="cards.html">카드 도감</a>
+        <a href="skills.html">스킬 백과</a>
+      </div>
+      <div class="footer-meta">
+        <span>데이터 기준일: 2026-12-18</span>
+        <span>·</span>
+        <span>카드 695종 (기본 344 / 진화 351)</span>
+        <span>·</span>
+        <span>스킬 153종</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="맨 위로 이동">↑</button>
+
+  <script src="assets/site.js"></script>
+  <script src="assets/skills-app.js"></script>
+</body>
+</html>
