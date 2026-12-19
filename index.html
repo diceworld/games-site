@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Guide Hub | 공식 게임 가이드 · 도감 포털</title>
+  <meta name="description" content="카드오브판타지 2, 몬스터 러시, 몬스터즈, 무림 매니저 등 공식 게임 가이드와 전체 도감·스킬 백과·던전·문파 공략을 한곳에서 확인하세요." />
+  <link rel="icon" type="image/png" href="assets/hub-emblem.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="assets/hub.css" />
+</head>
+<body>
+  <header class="hub-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-emblem" id="brandEmblem" src="assets/hub-emblem.png" alt="Game Guide Hub 엠블럼" width="38" height="38" />
+        <div class="brand-text">
+          <span class="brand-title" id="brandTitle">GAME GUIDE HUB</span>
+          <span class="brand-sub" id="brandSub">공식 게임 가이드 · 도감 포털</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="주 메뉴">
+        <a class="header-link" href="#games">게임 목록</a>
+        <a class="header-link header-link-pill" href="#directory">전체 바로가기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hub-hero">
+      <div class="hero-bg" id="heroBg" style="background-image: url('assets/hub-hero.png');" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+            <span id="heroEyebrowText">OFFICIAL GAME ARCHIVE &amp; STRATEGY PORTAL</span>
+          </div>
+          <h1 class="hero-title" id="heroTitle">모든 게임의 공략과 도감을 한곳에서</h1>
+          <p class="hero-lead" id="heroLead">
+            현재 서비스 중인 게임들의 공식 가이드, 전체 도감, 스킬 백과, 던전 공략을 한눈에 탐색하세요.
+            새로운 타이틀이 출시될 때마다 이곳 중앙 허브에 계속 추가됩니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#games">게임 가이드 둘러보기 ↓</a>
+            <a class="btn btn-secondary" href="#directory">전체 페이지 바로가기</a>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="포털 현황">
+          <div class="hero-stat-card">
+            <span class="hero-stat-num" id="statGames">4종</span>
+            <span class="hero-stat-label">서비스 중인 게임 가이드</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="hero-stat-num" id="statPages">20개</span>
+            <span class="hero-stat-label">가이드 · 도감 · 공략 페이지</span>
+          </div>
+          <div class="hero-stat-card is-wide">
+            <div>
+              <span class="hero-stat-num" id="statEntries">1,394+</span>
+              <span class="hero-stat-label">수록 카드 · 스킬 · 몬스터 · 무공 도감 데이터</span>
+            </div>
+            <span class="hero-stat-badge">확장형 아카이브</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Games Catalog -->
+    <section class="hub-section" id="games">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">GAME GUIDES</span>
+            <h2 class="section-title">게임 가이드</h2>
+            <p class="section-sub">원하는 게임의 공식 가이드 또는 도감·공략 페이지로 바로 이동할 수 있습니다.</p>
+          </div>
+          <div class="result-count" id="resultCount" aria-live="polite"></div>
+        </div>
+
+        <div class="catalog-toolbar" role="region" aria-label="게임 필터 및 검색">
+          <div class="filter-chips" id="filterChips" role="group" aria-label="장르 필터"></div>
+
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <label class="sr-only" for="searchInput">게임 또는 키워드 검색</label>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="게임명, 장르, 키워드 검색... (/)"
+              autocomplete="off"
+              enterkeyhint="search"
+            />
+            <button type="button" id="searchClear" class="search-clear" aria-label="검색어 지우기">✕</button>
+          </div>
+        </div>
+
+        <div class="games-grid" id="gamesGrid">
+          <!-- Rendered dynamically from assets/games-data.js -->
+          <noscript>
+            <div class="empty-state">
+              <h3>JavaScript가 비활성화되어 있습니다</h3>
+              <p>아래 링크를 통해 각 게임의 공식 가이드로 직접 이동하실 수 있습니다.</p>
+              <p>
+                <a href="card-of-fantasy2/index.html">카드오브판타지 2</a> ·
+                <a href="monster-rush/index.html">몬스터 러시</a> ·
+                <a href="monsters/index.html">몬스터즈</a> ·
+                <a href="murim-manager/index.html">무림 매니저</a>
+              </p>
+            </div>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Directory -->
+    <section class="hub-section hub-section-alt" id="directory">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">QUICK DIRECTORY</span>
+            <h2 class="section-title">전체 가이드 한눈에 바로가기</h2>
+            <p class="section-sub">도감, 스킬 백과, 던전 공략 등 자주 찾는 세부 페이지로 즉시 이동하세요.</p>
+          </div>
+        </div>
+
+        <div class="directory-grid" id="directoryGrid">
+          <!-- Rendered dynamically from assets/games-data.js -->
+          <noscript>
+            <div class="empty-state">
+              <p>
+                <a href="card-of-fantasy2/index.html">카드오브판타지 2</a> ·
+                <a href="monster-rush/index.html">몬스터 러시</a> ·
+                <a href="monsters/index.html">몬스터즈</a> ·
+                <a href="murim-manager/index.html">무림 매니저</a>
+              </p>
+            </div>
+          </noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="hub-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong id="footerTitle">GAME GUIDE HUB</strong>
+        <p id="footerSub">공식 게임 가이드 · 도감 · 공략 중앙 아카이브</p>
+      </div>
+      <div class="footer-meta" id="footerMeta">
+        <span>서비스 게임 4종</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="맨 위로 이동">↑</button>
+
+  <script src="assets/games-data.js"></script>
+  <script src="assets/hub.js"></script>
+</body>
+</html>

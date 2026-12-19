@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>전투 &amp; 듀얼 전술 | 무림 매니저 공식 안내서</title>
+  <meta name="description" content="선발 4+후보 2 진법, 3대 포지션 상성 시뮬레이터, 2단계 듀얼 전술과 7대 타겟팅 해설.">
+  <link rel="icon" type="image/webp" href="assets/images/ic_launcher_round.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/images/ic_launcher_round.webp" alt="무림 매니저 아이콘">
+        <span class="brand-text">
+          <span class="brand-title">무림 매니저</span>
+          <span class="brand-sub">Murim Manager Guide</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="site-nav" data-site-nav aria-label="주요 메뉴">
+          <a class="nav-link" href="index.html">게임 소개</a>
+          <a class="nav-link" href="guide.html">입문 가이드</a>
+          <a class="nav-link" href="systems.html">문파·육성</a>
+          <a class="nav-link active" href="battle.html" aria-current="page">전투·전술</a>
+          <a class="nav-link" href="skills.html">무공 도감</a>
+          <a class="nav-link" href="guilds.html">문파 백과</a>
+          <a class="nav-link" href="adventure.html">탐험 모드</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+  <section class="page-banner">
+    <div class="hero-bg" style="background-image:url('assets/images/battle_window_bg.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <span class="eyebrow">⚔️ 전투 엔진 &amp; 듀얼 전술</span>
+      <h1>상성을 꿰뚫고 2단계 전술로 승부를 뒤집어라</h1>
+      <p>선발 4인 + 후보 2인 진법, 1.5배 포지션 상성, 조건부 2전술 전환, 7대 타겟팅 우선순위까지 전투의 모든 규칙을 정리했습니다.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">Position Counter</span>
+          <h2>3대 포지션 상성 (1.5배 피해 증폭)</h2>
+        </div>
+        <p>무림인의 5종 포지션은 3대 상성 그룹으로 묶여 가위바위보 관계를 이룹니다. 상성 우위 타격 시 중계창에 <strong>황금색 강조 텍스트</strong>와 함께 공격력이 1.5배로 증폭됩니다.</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:24px;">
+        <div class="card card-vermilion">
+          <span class="badge badge-vermilion">공격 그룹</span>
+          <h3 style="margin-top:8px;">공격 / 돌격</h3>
+          <p style="margin:0;font-size:0.9rem;">
+            <strong>균형</strong> 포지션에게 <strong>1.5배 피해 우세</strong>.<br>
+            <em>공격</em>은 공격 중점 포지션이며, <em>돌격</em>은 방어력을 희생해 공격력을 극대화하는 포지션으로 <strong>앞열만 선택 가능</strong>합니다.
+          </p>
+        </div>
+        <div class="card card-gold">
+          <span class="badge badge-gold">균형 그룹</span>
+          <h3 style="margin-top:8px;">균형</h3>
+          <p style="margin:0;font-size:0.9rem;">
+            <strong>방어 / 사수</strong> 포지션에게 <strong>1.5배 피해 우세</strong>.<br>
+            공격과 방어가 균형 잡혀 있으며, 단단하게 버티는 수비 진형을 무너뜨리는 데 최적화되어 있습니다.
+          </p>
+        </div>
+        <div class="card card-jade">
+          <span class="badge badge-jade">방어 그룹</span>
+          <h3 style="margin-top:8px;">방어 / 사수</h3>
+          <p style="margin:0;font-size:0.9rem;">
+            <strong>공격 / 돌격</strong> 포지션에게 <strong>1.5배 피해 우세</strong>.<br>
+            <em>방어</em>는 자신과 뒷열을 보호하는 데 적합하며, <em>사수</em>는 공격력을 희생해 방어력을 극대화합니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="sim-box" data-pos-sim>
+        <h3 style="margin-bottom:14px;">🎯 포지션 상성 미리보기 시뮬레이터</h3>
+        <div class="sim-grid">
+          <div class="field-group">
+            <label for="pos-atk">아군 공격자 포지션</label>
+            <select id="pos-atk" class="select-field" data-pos-atk style="flex:none;width:100%;">
+              <option value="공격">공격 (표준 공격)</option>
+              <option value="돌격">돌격 (1·3번 슬롯 급습)</option>
+              <option value="균형">균형 (공방 밸런스)</option>
+              <option value="방어">방어 (반격 태세)</option>
+              <option value="사수">사수 (위치 고수)</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="pos-def">적군 방어자 포지션</label>
+            <select id="pos-def" class="select-field" data-pos-def style="flex:none;width:100%;">
+              <option value="균형">균형 (공방 밸런스)</option>
+              <option value="공격">공격 (표준 공격)</option>
+              <option value="돌격">돌격 (1·3번 슬롯 급습)</option>
+              <option value="방어">방어 (반격 태세)</option>
+              <option value="사수">사수 (위치 고수)</option>
+            </select>
+          </div>
+        </div>
+        <div class="sim-result">
+          <div class="big-num" data-pos-mult>-</div>
+          <div style="font-weight:600;color:var(--parchment);margin-bottom:4px;" data-pos-result-title></div>
+          <div style="font-size:0.88rem;color:var(--parchment-muted);" data-pos-result-desc></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">Dual Tactics</span>
+          <h2>2단계 듀얼 전술 &amp; 6종 자동 전환 조건</h2>
+        </div>
+        <p>선발 무림인은 <strong>경기 시작시</strong>(후보는 <strong>앞열 교체시 / 뒷열 교체시</strong>) 1전술을 실행하며, 아래 2전술 조건이 충족되는 순간 자동으로 2전술(포지션·방침·사용 무공)로 전환합니다.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>코드</th><th>발동 조건</th><th>실전 활용 추천</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="badge">0</span></td><td><strong>설정하지 않음</strong></td><td>전투 종료까지 1전술을 일관되게 유지</td></tr>
+            <tr><td><span class="badge badge-gold">1</span></td><td><strong>16턴 초과</strong></td><td>장기전 돌입 시 지구전 태세 또는 결정타 총공격 전환</td></tr>
+            <tr><td><span class="badge badge-vermilion">2</span></td><td><strong>체력 30% 이하</strong></td><td>빈사 위기 시 사수/방어 전환, 또는 <em>위대한정신</em> 연계 필살기</td></tr>
+            <tr><td><span class="badge badge-jade">3</span></td><td><strong>내공 30% 이하</strong></td><td>기력 고갈 직전 저소모 무공으로 교체해 평타 전락 방지</td></tr>
+            <tr><td><span class="badge badge-gold">4</span></td><td><strong>상대 2명 다운</strong></td><td>수적 우위 확보 시 돌격·체력 우선 점사로 빠른 마무리</td></tr>
+            <tr><td><span class="badge badge-vermilion">5</span></td><td><strong>우리편 2명 다운</strong></td><td>열세 상황에서 결사항전 사수 모드 및 <em>불굴의의지</em> 극대화</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">Targeting &amp; Damage</span>
+          <h2>7대 공격 타겟팅 &amp; 4단계 데미지 공식</h2>
+        </div>
+        <p>1전술과 2전술 각각 최대 3순위까지 타겟팅 우선순위를 지정할 수 있으며, 데미지는 아래 4단계를 거쳐 산출됩니다.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>🎯 공격 타겟팅 우선순위 (1~3순위)</h3>
+          <div class="table-wrap" style="margin-top:12px;">
+            <table>
+              <thead>
+                <tr><th>방침</th><th>행동 규칙</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>피해량 우선</strong></td><td>피해를 많이 받은 적 무림인을 우선 공격</td></tr>
+                <tr><td><strong>공격력 우선</strong></td><td>공격력이 높은 적 무림인을 우선 공격</td></tr>
+                <tr><td><strong>체력 우선</strong></td><td>체력이 낮은 적 무림인을 우선 공격 (각개격파)</td></tr>
+                <tr><td><strong>방어력 우선</strong></td><td>방어력이 낮은 적 무림인을 우선 공격</td></tr>
+                <tr><td><strong>내공 우선</strong></td><td>내공이 높은 적 무림인을 우선 공격</td></tr>
+                <tr><td><strong>앞열 우선</strong></td><td>앞열에 위치한 적 무림인을 우선 공격</td></tr>
+                <tr><td><strong>뒷열 우선</strong></td><td>뒷열에 위치한 적 무림인을 우선 공격</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>📐 4단계 전투 데미지 계산 흐름</h3>
+          <div class="step-list" style="margin-top:12px;">
+            <div class="step-item" style="padding:14px;">
+              <div class="step-num" style="width:36px;height:36px;font-size:0.95rem;">1</div>
+              <div>
+                <strong>기본 공격력 &amp; 성향·상성 보정</strong>
+                <p style="margin:4px 0 0;font-size:0.88rem;">공격 중시(+10) / 방어 중시(-10) 반영 후, 포지션 상성 우위 시 <strong>1.5배</strong> 증폭</p>
+              </div>
+            </div>
+            <div class="step-item" style="padding:14px;">
+              <div class="step-num" style="width:36px;height:36px;font-size:0.95rem;">2</div>
+              <div>
+                <strong>무공 발동 &amp; 계열별 특수 공식</strong>
+                <p style="margin:4px 0 0;font-size:0.88rem;">내공 충분 시 무공 발동. 검법·도법·심법 등 9대 계열별 스탯 비례 추가 피해·회복·턴 지연·내공 파괴 적용</p>
+              </div>
+            </div>
+            <div class="step-item" style="padding:14px;">
+              <div class="step-num" style="width:36px;height:36px;font-size:0.95rem;">3</div>
+              <div>
+                <strong>문파 고유 특수 능력 반영</strong>
+                <p style="margin:4px 0 0;font-size:0.88rem;">계열 명가(+8~+10), 위대한정신(+16), 승부사기질/불굴의의지(+8), 독공의대가(적 내공 -8) 적용</p>
+              </div>
+            </div>
+            <div class="step-item" style="padding:14px;">
+              <div class="step-num" style="width:36px;height:36px;font-size:0.95rem;">4</div>
+              <div>
+                <strong>최종 방어력 감쇄</strong>
+                <p style="margin:4px 0 0;font-size:0.88rem;"><code>최종 피해 = max(1, 최종 공격력 - 방어자 방어력)</code>. 체력 0 이하 시 다운, 전원 다운 또는 제한 턴 종료 시 판정.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <div class="container">
+    <div class="next-nav">
+      <a class="btn btn-ghost" href="systems.html">← 이전: 문파 경영 &amp; 육성</a>
+      <a class="btn btn-wood" href="skills.html">다음: 120종 무공 도감 →</a>
+    </div>
+  </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-title" style="margin-bottom:4px;">무림 매니저 (Murim Manager)</div>
+        <p class="footer-copy">정통 무협 문파 경영 &amp; 실시간 전투 시뮬레이션</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">게임 소개</a>
+        <a href="guide.html">입문 가이드</a>
+        <a href="systems.html">문파·육성</a>
+        <a href="battle.html">전투·전술</a>
+        <a href="skills.html">무공 도감</a>
+        <a href="guilds.html">문파 백과</a>
+        <a href="adventure.html">탐험 모드</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

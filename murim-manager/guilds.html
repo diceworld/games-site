@@ -1,0 +1,2501 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>강호 문파 &amp; 리그 백과 | 무림 매니저 공식 안내서</title>
+  <meta name="description" content="입문·중원 패권·천하쟁패 시대별 전체 문파와 소속 리그, 고유 특성, 비전 무공 백과.">
+  <link rel="icon" type="image/webp" href="assets/images/ic_launcher_round.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/images/ic_launcher_round.webp" alt="무림 매니저 아이콘">
+        <span class="brand-text">
+          <span class="brand-title">무림 매니저</span>
+          <span class="brand-sub">Murim Manager Guide</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="site-nav" data-site-nav aria-label="주요 메뉴">
+          <a class="nav-link" href="index.html">게임 소개</a>
+          <a class="nav-link" href="guide.html">입문 가이드</a>
+          <a class="nav-link" href="systems.html">문파·육성</a>
+          <a class="nav-link" href="battle.html">전투·전술</a>
+          <a class="nav-link" href="skills.html">무공 도감</a>
+          <a class="nav-link active" href="guilds.html" aria-current="page">문파 백과</a>
+          <a class="nav-link" href="adventure.html">탐험 모드</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+  <section class="page-banner">
+    <div class="hero-bg" style="background-image:url('assets/images/battlefield_grassland.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <span class="eyebrow">🏯 강호 문파 &amp; 리그 백과</span>
+      <h1>천하를 다투는 강호 문파 총람</h1>
+      <p>입문 단일 리그부터 중원 16개 리그·128개 문파까지, 실제 게임에 등장하는 모든 문파의 소속 리그·고유 특성·시설·비전 무공을 조회할 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="section" data-guild-directory>
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">Era &amp; Leagues</span>
+          <h2>시대별 강호 판도 선택</h2>
+        </div>
+        <p data-era-desc>튜토리얼 완료 후 해금. 4개 지역(하북·하남·강남·서역) 1~4부 리그 승강제와 천하 패왕전이 펼쳐지는 본격 무림 대전입니다.</p>
+      </div>
+
+      <div class="chip-row" aria-label="시대 선택">
+        <button class="chip" type="button" data-era-chip="era1" data-era-desc="리그 승강제와 패왕전이 없는 입문 시대. 소림사·무당파·개방 등 8개 대표 문파가 단일 1부 리그에서 겨룹니다.">리그의 시작 (단일 1부 · 8문파)</button>
+        <button class="chip active" type="button" data-era-chip="era2" data-era-desc="튜토리얼 완료 후 해금. 4개 지역(하북·하남·강남·서역) 1~4부 리그 승강제와 천하 패왕전이 펼쳐지는 본격 무림 대전입니다.">무림연맹과 패왕전 (16리그 · 128문파)</button>
+        <button class="chip" type="button" data-era-chip="era3" data-era-desc="리그와 패왕전 우승 후 해금. 북해빙궁 등 새로운 강호 판도와 재건된 명가들이 격돌하는 상급 시대입니다.">명가의 몰락과 재건 (16리그 · 128문파)</button>
+      </div>
+
+      <div class="filter-bar">
+        <input class="input-field" type="search" placeholder="문파명, 리그명, 비전 무공 검색 (예: 소림사, 하북 1부, 태극검)..." data-guild-search>
+        <select class="select-field" data-guild-status aria-label="문파 특성 필터">
+          <option value="all">모든 문파 특성</option>
+          <option value="가문의저력">가문의저력</option><option value="검법의명가">검법의명가</option><option value="권법의명가">권법의명가</option><option value="금강불괴">금강불괴</option><option value="도법의명가">도법의명가</option><option value="도전자정신">도전자정신</option><option value="독공의대가">독공의대가</option><option value="보법의명가">보법의명가</option><option value="봉법의명가">봉법의명가</option><option value="불굴의의지">불굴의의지</option><option value="상인의자질">상인의자질</option><option value="승부사기질">승부사기질</option><option value="심법의명가">심법의명가</option><option value="외유내강">외유내강</option><option value="위대한정신">위대한정신</option><option value="장법의명가">장법의명가</option><option value="지력중시">지력중시</option><option value="창법의명가">창법의명가</option><option value="체력중시">체력중시</option><option value="없음">없음</option>
+        </select>
+        <span class="filter-meta" data-guild-count></span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>문파명</th>
+              <th>소속 리그</th>
+              <th>고유 특성</th>
+              <th>초기 명성</th>
+              <th>초기 자산</th>
+              <th>시설 현황</th>
+              <th>문파 비전 무공</th>
+            </tr>
+          </thead>
+          <tbody data-guild-tbody>
+            
+          <tr data-era="era1" data-name="소림사" data-league="단일 1부" data-status="없음" data-skills="역근경, 백보신권, 반야신공">
+            <td><strong>소림사</strong></td>
+            <td><span class="badge badge-jade">단일 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>13,000</td>
+            <td>29,210</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 6</td>
+            <td style="font-size:0.86rem;">역근경, 백보신권, 반야신공</td>
+          </tr>
+          <tr data-era="era1" data-name="개방" data-league="단일 1부" data-status="없음" data-skills="타구봉법, 항룡십팔장, 회선장법">
+            <td><strong>개방</strong></td>
+            <td><span class="badge badge-jade">단일 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>12,000</td>
+            <td>25,500</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 6</td>
+            <td style="font-size:0.86rem;">타구봉법, 항룡십팔장, 회선장법</td>
+          </tr>
+          <tr data-era="era1" data-name="아미파" data-league="단일 1부" data-status="없음" data-skills="난피풍검법, 표설천운장">
+            <td><strong>아미파</strong></td>
+            <td><span class="badge badge-jade">단일 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>12,000</td>
+            <td>36,080</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 2</td>
+            <td style="font-size:0.86rem;">난피풍검법, 표설천운장</td>
+          </tr>
+          <tr data-era="era1" data-name="무당파" data-league="단일 1부" data-status="없음" data-skills="태극검, 태극권">
+            <td><strong>무당파</strong></td>
+            <td><span class="badge badge-jade">단일 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>11,500</td>
+            <td>25,420</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 5</td>
+            <td style="font-size:0.86rem;">태극검, 태극권</td>
+          </tr>
+          <tr data-era="era1" data-name="화산파" data-league="단일 1부" data-status="없음" data-skills="매화검법, 난화불혈수, 자하신공">
+            <td><strong>화산파</strong></td>
+            <td><span class="badge badge-jade">단일 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>10,500</td>
+            <td>29,190</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 6</td>
+            <td style="font-size:0.86rem;">매화검법, 난화불혈수, 자하신공</td>
+          </tr>
+          <tr data-era="era1" data-name="청성파" data-league="단일 1부" data-status="없음" data-skills="청풍검, 칠십이파검">
+            <td><strong>청성파</strong></td>
+            <td><span class="badge badge-jade">단일 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>9,000</td>
+            <td>31,920</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 6</td>
+            <td style="font-size:0.86rem;">청풍검, 칠십이파검</td>
+          </tr>
+          <tr data-era="era1" data-name="곤륜파" data-league="단일 1부" data-status="없음" data-skills="운룡대팔식, 태청검법, 육양수">
+            <td><strong>곤륜파</strong></td>
+            <td><span class="badge badge-jade">단일 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>8,500</td>
+            <td>32,050</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">운룡대팔식, 태청검법, 육양수</td>
+          </tr>
+          <tr data-era="era1" data-name="사천당문" data-league="단일 1부" data-status="없음" data-skills="삼양신장">
+            <td><strong>사천당문</strong></td>
+            <td><span class="badge badge-jade">단일 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>8,500</td>
+            <td>34,100</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">삼양신장</td>
+          </tr>
+          <tr data-era="era2" data-name="소림사" data-league="하남 1부" data-status="금강불괴" data-skills="역근경, 백보신권, 반야신공">
+            <td><strong>소림사</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge badge-gold">금강불괴</span></td>
+            <td>18,000</td>
+            <td>45,210</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 6 · 유소년 7</td>
+            <td style="font-size:0.86rem;">역근경, 백보신권, 반야신공</td>
+          </tr>
+          <tr data-era="era2" data-name="개방" data-league="하북 1부" data-status="봉법의명가" data-skills="타구봉법, 항룡십팔장, 회선장법">
+            <td><strong>개방</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">봉법의명가</span></td>
+            <td>15,000</td>
+            <td>36,200</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 6 · 유소년 7</td>
+            <td style="font-size:0.86rem;">타구봉법, 항룡십팔장, 회선장법</td>
+          </tr>
+          <tr data-era="era2" data-name="무당파" data-league="하남 1부" data-status="외유내강" data-skills="태극검, 태극권">
+            <td><strong>무당파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge badge-gold">외유내강</span></td>
+            <td>15,000</td>
+            <td>44,300</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 7 · 유소년 6</td>
+            <td style="font-size:0.86rem;">태극검, 태극권</td>
+          </tr>
+          <tr data-era="era2" data-name="아미파" data-league="사천 1부" data-status="검법의명가" data-skills="난피풍검법, 표설천운장">
+            <td><strong>아미파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge badge-gold">검법의명가</span></td>
+            <td>15,000</td>
+            <td>52,300</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 7 · 유소년 3</td>
+            <td style="font-size:0.86rem;">난피풍검법, 표설천운장</td>
+          </tr>
+          <tr data-era="era2" data-name="화산파" data-league="하남 1부" data-status="검법의명가" data-skills="매화검법, 난화불혈수, 자하신공">
+            <td><strong>화산파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge badge-gold">검법의명가</span></td>
+            <td>14,000</td>
+            <td>38,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 6 · 유소년 7</td>
+            <td style="font-size:0.86rem;">매화검법, 난화불혈수, 자하신공</td>
+          </tr>
+          <tr data-era="era2" data-name="청성파" data-league="사천 1부" data-status="승부사기질" data-skills="청풍검, 칠십이파검">
+            <td><strong>청성파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge badge-gold">승부사기질</span></td>
+            <td>14,000</td>
+            <td>42,820</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 7</td>
+            <td style="font-size:0.86rem;">청풍검, 칠십이파검</td>
+          </tr>
+          <tr data-era="era2" data-name="명교" data-league="청해 1부" data-status="심법의명가" data-skills="건곤대나이">
+            <td><strong>명교</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">심법의명가</span></td>
+            <td>14,000</td>
+            <td>45,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">건곤대나이</td>
+          </tr>
+          <tr data-era="era2" data-name="곤륜파" data-league="청해 1부" data-status="체력중시" data-skills="운룡대팔식, 태청검법, 육양수">
+            <td><strong>곤륜파</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">체력중시</span></td>
+            <td>13,000</td>
+            <td>43,200</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">운룡대팔식, 태청검법, 육양수</td>
+          </tr>
+          <tr data-era="era2" data-name="사천당문" data-league="사천 1부" data-status="독공의대가" data-skills="삼양신장">
+            <td><strong>사천당문</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge badge-gold">독공의대가</span></td>
+            <td>12,000</td>
+            <td>45,020</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">삼양신장</td>
+          </tr>
+          <tr data-era="era2" data-name="공동파" data-league="사천 1부" data-status="위대한정신" data-skills="칠상권">
+            <td><strong>공동파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge badge-gold">위대한정신</span></td>
+            <td>12,000</td>
+            <td>39,390</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">칠상권</td>
+          </tr>
+          <tr data-era="era2" data-name="종남파" data-league="하남 1부" data-status="보법의명가" data-skills="현천건강기, 유운비수">
+            <td><strong>종남파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge badge-gold">보법의명가</span></td>
+            <td>10,000</td>
+            <td>48,210</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">현천건강기, 유운비수</td>
+          </tr>
+          <tr data-era="era2" data-name="일월신교" data-league="청해 1부" data-status="도전자정신" data-skills="흡성대법">
+            <td><strong>일월신교</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">도전자정신</span></td>
+            <td>10,000</td>
+            <td>30,200</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 7 · 유소년 3</td>
+            <td style="font-size:0.86rem;">흡성대법</td>
+          </tr>
+          <tr data-era="era2" data-name="모용세가" data-league="하북 1부" data-status="가문의저력" data-skills="두전성이, 화석신공">
+            <td><strong>모용세가</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">가문의저력</span></td>
+            <td>9,500</td>
+            <td>48,450</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 5 · 유소년 7</td>
+            <td style="font-size:0.86rem;">두전성이, 화석신공</td>
+          </tr>
+          <tr data-era="era2" data-name="점창파" data-league="사천 1부" data-status="지력중시" data-skills="유운검법, 열양공">
+            <td><strong>점창파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge badge-gold">지력중시</span></td>
+            <td>9,500</td>
+            <td>33,200</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 6</td>
+            <td style="font-size:0.86rem;">유운검법, 열양공</td>
+          </tr>
+          <tr data-era="era2" data-name="포달랍궁" data-league="청해 1부" data-status="장법의명가" data-skills="대력금강장">
+            <td><strong>포달랍궁</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">장법의명가</span></td>
+            <td>9,000</td>
+            <td>25,320</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 6 · 유소년 5</td>
+            <td style="font-size:0.86rem;">대력금강장</td>
+          </tr>
+          <tr data-era="era2" data-name="황보세가" data-league="하북 1부" data-status="권법의명가" data-skills="벽력신권, 천왕보">
+            <td><strong>황보세가</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">권법의명가</span></td>
+            <td>8,500</td>
+            <td>45,320</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 7 · 유소년 4</td>
+            <td style="font-size:0.86rem;">벽력신권, 천왕보</td>
+          </tr>
+          <tr data-era="era2" data-name="하북팽가" data-league="하북 1부" data-status="도법의명가" data-skills="혼원벽력장, 혼원벽력도">
+            <td><strong>하북팽가</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">도법의명가</span></td>
+            <td>8,000</td>
+            <td>43,150</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 5</td>
+            <td style="font-size:0.86rem;">혼원벽력장, 혼원벽력도</td>
+          </tr>
+          <tr data-era="era2" data-name="남궁세가" data-league="하남 1부" data-status="상인의자질" data-skills="창궁무애검법">
+            <td><strong>남궁세가</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge badge-gold">상인의자질</span></td>
+            <td>7,500</td>
+            <td>33,100</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">창궁무애검법</td>
+          </tr>
+          <tr data-era="era2" data-name="제갈세가" data-league="하남 1부" data-status="지력중시" data-skills="칠현무형검법, 천기미리보">
+            <td><strong>제갈세가</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge badge-gold">지력중시</span></td>
+            <td>7,000</td>
+            <td>36,400</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">칠현무형검법, 천기미리보</td>
+          </tr>
+          <tr data-era="era2" data-name="해남파" data-league="사천 1부" data-status="도전자정신" data-skills="남해삼십육검">
+            <td><strong>해남파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge badge-gold">도전자정신</span></td>
+            <td>7,000</td>
+            <td>28,260</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">남해삼십육검</td>
+          </tr>
+          <tr data-era="era2" data-name="오독교" data-league="청해 1부" data-status="독공의대가" data-skills="오독신장">
+            <td><strong>오독교</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">독공의대가</span></td>
+            <td>7,000</td>
+            <td>34,540</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">오독신장</td>
+          </tr>
+          <tr data-era="era2" data-name="대뢰음사" data-league="청해 1부" data-status="불굴의의지" data-skills="마라신공">
+            <td><strong>대뢰음사</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">불굴의의지</span></td>
+            <td>7,000</td>
+            <td>29,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">마라신공</td>
+          </tr>
+          <tr data-era="era2" data-name="산동악가" data-league="하북 1부" data-status="창법의명가" data-skills="응조권, 악가창법">
+            <td><strong>산동악가</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">창법의명가</span></td>
+            <td>6,500</td>
+            <td>45,030</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">응조권, 악가창법</td>
+          </tr>
+          <tr data-era="era2" data-name="천룡사" data-league="청해 1부" data-status="가문의저력" data-skills="육맥신검, 일양지">
+            <td><strong>천룡사</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">가문의저력</span></td>
+            <td>6,500</td>
+            <td>27,010</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">육맥신검, 일양지</td>
+          </tr>
+          <tr data-era="era2" data-name="전진교" data-league="사천 1부" data-status="심법의명가" data-skills="선천공, 공명권">
+            <td><strong>전진교</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge badge-gold">심법의명가</span></td>
+            <td>6,000</td>
+            <td>23,605</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">선천공, 공명권</td>
+          </tr>
+          <tr data-era="era2" data-name="철혈문" data-league="사천 2부" data-status="없음" data-skills="혈랑십이도">
+            <td><strong>철혈문</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>6,000</td>
+            <td>20,190</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 6 · 유소년 1</td>
+            <td style="font-size:0.86rem;">혈랑십이도</td>
+          </tr>
+          <tr data-era="era2" data-name="북해빙궁" data-league="하북 1부" data-status="장법의명가" data-skills="빙백신장, 북해빙공">
+            <td><strong>북해빙궁</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">장법의명가</span></td>
+            <td>5,000</td>
+            <td>30,950</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 4 · 유소년 6</td>
+            <td style="font-size:0.86rem;">빙백신장, 북해빙공</td>
+          </tr>
+          <tr data-era="era2" data-name="설산파" data-league="하북 2부" data-status="없음" data-skills="신타설산장, 현빙공">
+            <td><strong>설산파</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>19,910</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">신타설산장, 현빙공</td>
+          </tr>
+          <tr data-era="era2" data-name="선검문" data-league="하북 2부" data-status="없음" data-skills="선양검법">
+            <td><strong>선검문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>21,130</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">선양검법</td>
+          </tr>
+          <tr data-era="era2" data-name="보타암" data-league="하남 1부" data-status="위대한정신" data-skills="여래검결">
+            <td><strong>보타암</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge badge-gold">위대한정신</span></td>
+            <td>5,000</td>
+            <td>22,110</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">여래검결</td>
+          </tr>
+          <tr data-era="era2" data-name="항산파" data-league="하남 2부" data-status="없음" data-skills="항산검법">
+            <td><strong>항산파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>18,900</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">항산검법</td>
+          </tr>
+          <tr data-era="era2" data-name="태산파" data-league="하남 2부" data-status="없음" data-skills="태산십팔장">
+            <td><strong>태산파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>16,810</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">태산십팔장</td>
+          </tr>
+          <tr data-era="era2" data-name="여산파" data-league="사천 2부" data-status="없음" data-skills="광풍여산검">
+            <td><strong>여산파</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>22,010</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">광풍여산검</td>
+          </tr>
+          <tr data-era="era2" data-name="파천문" data-league="청해 2부" data-status="없음" data-skills="파천십이장">
+            <td><strong>파천문</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>19,450</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">파천십이장</td>
+          </tr>
+          <tr data-era="era2" data-name="장백파" data-league="하북 1부" data-status="승부사기질" data-skills="천환검, 소양검, 백화착권">
+            <td><strong>장백파</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">승부사기질</span></td>
+            <td>4,500</td>
+            <td>25,410</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">천환검, 소양검, 백화착권</td>
+          </tr>
+          <tr data-era="era2" data-name="진주언가" data-league="하북 1부" data-status="상인의자질" data-skills="언가권">
+            <td><strong>진주언가</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">상인의자질</span></td>
+            <td>4,500</td>
+            <td>28,900</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">언가권</td>
+          </tr>
+          <tr data-era="era2" data-name="철검문" data-league="하북 2부" data-status="없음" data-skills="파검십이식">
+            <td><strong>철검문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>13,170</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 6</td>
+            <td style="font-size:0.86rem;">파검십이식</td>
+          </tr>
+          <tr data-era="era2" data-name="숭산파" data-league="하남 1부" data-status="불굴의의지" data-skills="한빙장, 숭산검법">
+            <td><strong>숭산파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge badge-gold">불굴의의지</span></td>
+            <td>4,500</td>
+            <td>30,910</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">한빙장, 숭산검법</td>
+          </tr>
+          <tr data-era="era2" data-name="고묘파" data-league="사천 1부" data-status="장법의명가" data-skills="암연소혼장, 옥녀소심검, 옥녀심경">
+            <td><strong>고묘파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge badge-gold">장법의명가</span></td>
+            <td>4,500</td>
+            <td>21,810</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 1</td>
+            <td style="font-size:0.86rem;">암연소혼장, 옥녀소심검, 옥녀심경</td>
+          </tr>
+          <tr data-era="era2" data-name="태검문" data-league="청해 1부" data-status="검법의명가" data-skills="열화검법">
+            <td><strong>태검문</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">검법의명가</span></td>
+            <td>4,500</td>
+            <td>23,175</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">열화검법</td>
+          </tr>
+          <tr data-era="era2" data-name="천검파" data-league="청해 2부" data-status="없음" data-skills="천룡벽화검">
+            <td><strong>천검파</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>22,800</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">천룡벽화검</td>
+          </tr>
+          <tr data-era="era2" data-name="하북호가" data-league="하북 2부" data-status="없음" data-skills="호가도법">
+            <td><strong>하북호가</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>13,900</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">호가도법</td>
+          </tr>
+          <tr data-era="era2" data-name="태허문" data-league="하북 2부" data-status="없음" data-skills="태허검법">
+            <td><strong>태허문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>9,890</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">태허검법</td>
+          </tr>
+          <tr data-era="era2" data-name="형산파" data-league="하남 2부" data-status="없음" data-skills="부용검법">
+            <td><strong>형산파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>15,390</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">부용검법</td>
+          </tr>
+          <tr data-era="era2" data-name="모산파" data-league="하남 2부" data-status="없음" data-skills="상청검법">
+            <td><strong>모산파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>16,105</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">상청검법</td>
+          </tr>
+          <tr data-era="era2" data-name="화씨세가" data-league="하남 2부" data-status="없음" data-skills="염화벽력수">
+            <td><strong>화씨세가</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>9,300</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">염화벽력수</td>
+          </tr>
+          <tr data-era="era2" data-name="천산파" data-league="사천 2부" data-status="없음" data-skills="청운일성검법">
+            <td><strong>천산파</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>16,860</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 5</td>
+            <td style="font-size:0.86rem;">청운일성검법</td>
+          </tr>
+          <tr data-era="era2" data-name="무이파" data-league="사천 2부" data-status="없음" data-skills="대력금나수">
+            <td><strong>무이파</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>12,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">대력금나수</td>
+          </tr>
+          <tr data-era="era2" data-name="청해궁" data-league="청해 2부" data-status="없음" data-skills="청해검결">
+            <td><strong>청해궁</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>12,720</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">청해검결</td>
+          </tr>
+          <tr data-era="era2" data-name="현월궁" data-league="하북 2부" data-status="없음" data-skills="현월장법">
+            <td><strong>현월궁</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>12,710</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">현월장법</td>
+          </tr>
+          <tr data-era="era2" data-name="창룡문" data-league="사천 2부" data-status="없음" data-skills="창룡장법, 회력심결">
+            <td><strong>창룡문</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>17,910</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 3 · 유소년 5</td>
+            <td style="font-size:0.86rem;">창룡장법, 회력심결</td>
+          </tr>
+          <tr data-era="era2" data-name="해검문" data-league="사천 2부" data-status="없음" data-skills="청해검법">
+            <td><strong>해검문</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>14,010</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 2</td>
+            <td style="font-size:0.86rem;">청해검법</td>
+          </tr>
+          <tr data-era="era2" data-name="벽화문" data-league="청해 2부" data-status="없음" data-skills="천룡벽화검">
+            <td><strong>벽화문</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>16,615</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">천룡벽화검</td>
+          </tr>
+          <tr data-era="era2" data-name="중검문" data-league="청해 2부" data-status="없음" data-skills="중검십오식">
+            <td><strong>중검문</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>10,230</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">중검십오식</td>
+          </tr>
+          <tr data-era="era2" data-name="신룡문" data-league="청해 2부" data-status="없음" data-skills="창해검법, 창해봉법">
+            <td><strong>신룡문</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>6,580</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">창해검법, 창해봉법</td>
+          </tr>
+          <tr data-era="era2" data-name="칠검문" data-league="하남 2부" data-status="없음" data-skills="칠정검">
+            <td><strong>칠검문</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,300</td>
+            <td>10,540</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 2</td>
+            <td style="font-size:0.86rem;">칠정검</td>
+          </tr>
+          <tr data-era="era2" data-name="일도문" data-league="하북 2부" data-status="없음" data-skills="유성도법">
+            <td><strong>일도문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,000</td>
+            <td>9,050</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">유성도법</td>
+          </tr>
+          <tr data-era="era2" data-name="백현파" data-league="청해 2부" data-status="없음" data-skills="선풍뇌열권">
+            <td><strong>백현파</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,000</td>
+            <td>9,055</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">선풍뇌열권</td>
+          </tr>
+          <tr data-era="era2" data-name="여래파" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>여래파</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,800</td>
+            <td>7,953</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="금룡문" data-league="사천 2부" data-status="없음" data-skills="몽환십검">
+            <td><strong>금룡문</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,800</td>
+            <td>9,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">몽환십검</td>
+          </tr>
+          <tr data-era="era2" data-name="촉산파" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>촉산파</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,800</td>
+            <td>6,520</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="백산파" data-league="청해 2부" data-status="없음" data-skills="백화검법">
+            <td><strong>백산파</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,700</td>
+            <td>5,960</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">백화검법</td>
+          </tr>
+          <tr data-era="era2" data-name="월영문" data-league="사천 2부" data-status="없음" data-skills="파야검법">
+            <td><strong>월영문</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,600</td>
+            <td>10,825</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">파야검법</td>
+          </tr>
+          <tr data-era="era2" data-name="청림파" data-league="하북 2부" data-status="없음" data-skills="청림검법, 팔괘권">
+            <td><strong>청림파</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,500</td>
+            <td>8,300</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">청림검법, 팔괘권</td>
+          </tr>
+          <tr data-era="era2" data-name="신검파" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>신검파</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,500</td>
+            <td>7,020</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="석량파" data-league="하남 2부" data-status="없음" data-skills="무의신공">
+            <td><strong>석량파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,500</td>
+            <td>9,530</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">무의신공</td>
+          </tr>
+          <tr data-era="era2" data-name="선위파" data-league="하남 2부" data-status="없음" data-skills="염화창법">
+            <td><strong>선위파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,500</td>
+            <td>8,320</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 1</td>
+            <td style="font-size:0.86rem;">염화창법</td>
+          </tr>
+          <tr data-era="era2" data-name="현청파" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>현청파</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,500</td>
+            <td>9,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="흑위문" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>흑위문</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,300</td>
+            <td>5,729</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="천양문" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>천양문</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,200</td>
+            <td>6,820</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="금산파" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>금산파</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,100</td>
+            <td>4,710</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="소현궁" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>소현궁</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,100</td>
+            <td>5,600</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="대해문" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>대해문</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,000</td>
+            <td>6,500</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="청강파" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>청강파</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,000</td>
+            <td>7,500</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="도검문" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>도검문</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,000</td>
+            <td>7,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="하오문" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>하오문</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,000</td>
+            <td>7,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="위서문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>위서문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,000</td>
+            <td>6,560</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="청린문" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>청린문</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,900</td>
+            <td>4,550</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="혈의문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>혈의문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,900</td>
+            <td>8,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="신천문" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>신천문</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,800</td>
+            <td>6,370</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="선양파" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>선양파</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,800</td>
+            <td>4,920</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 4 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="선음파" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>선음파</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,800</td>
+            <td>5,750</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="하남여가" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>하남여가</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,700</td>
+            <td>5,930</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="흑운파" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>흑운파</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,700</td>
+            <td>4,050</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="사하문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>사하문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,700</td>
+            <td>3,320</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="건양궁" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>건양궁</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,600</td>
+            <td>5,400</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="천지문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>천지문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,600</td>
+            <td>4,325</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="진양문" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>진양문</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,500</td>
+            <td>5,100</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="설위문" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>설위문</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,500</td>
+            <td>3,310</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="창진파" data-league="하남 4부" data-status="없음" data-skills="-">
+            <td><strong>창진파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,500</td>
+            <td>955</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 4 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="건곤파" data-league="사천 4부" data-status="없음" data-skills="-">
+            <td><strong>건곤파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,500</td>
+            <td>2,355</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="운해파" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>운해파</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,500</td>
+            <td>3,780</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="청화문" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>청화문</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,500</td>
+            <td>2,825</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="흑화문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>흑화문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,400</td>
+            <td>2,950</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="복건파" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>복건파</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,300</td>
+            <td>1,600</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="신위문" data-league="사천 4부" data-status="없음" data-skills="-">
+            <td><strong>신위문</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,300</td>
+            <td>1,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="선문파" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>선문파</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,300</td>
+            <td>2,490</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="백화문" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>백화문</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,250</td>
+            <td>3,990</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="금산파" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>금산파</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,250</td>
+            <td>3,510</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="일기단" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>일기단</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,250</td>
+            <td>1,655</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="협의문" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>협의문</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,200</td>
+            <td>4,140</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="화월문" data-league="하남 4부" data-status="없음" data-skills="-">
+            <td><strong>화월문</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,200</td>
+            <td>3,260</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="암영단" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>암영단</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,150</td>
+            <td>2,140</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="화도문" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>화도문</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,150</td>
+            <td>2,965</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="청운파" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>청운파</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,100</td>
+            <td>3,440</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="현산파" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>현산파</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,100</td>
+            <td>4,050</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="청위파" data-league="하남 4부" data-status="없음" data-skills="-">
+            <td><strong>청위파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,100</td>
+            <td>3,350</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="혈린단" data-league="하남 4부" data-status="없음" data-skills="-">
+            <td><strong>혈린단</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,050</td>
+            <td>2,700</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="홍화문" data-league="사천 4부" data-status="없음" data-skills="-">
+            <td><strong>홍화문</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,050</td>
+            <td>2,190</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="운룡파" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>운룡파</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,000</td>
+            <td>1,260</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="소천문" data-league="사천 4부" data-status="없음" data-skills="-">
+            <td><strong>소천문</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,000</td>
+            <td>1,840</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="소건파" data-league="하남 4부" data-status="없음" data-skills="-">
+            <td><strong>소건파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>950</td>
+            <td>1,504</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="북검파" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>북검파</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>900</td>
+            <td>1,210</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="흑혈단" data-league="사천 4부" data-status="없음" data-skills="-">
+            <td><strong>흑혈단</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>900</td>
+            <td>1,525</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="대천파" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>대천파</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>900</td>
+            <td>1,850</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="금오파" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>금오파</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>850</td>
+            <td>1,850</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="남영파" data-league="사천 4부" data-status="없음" data-skills="-">
+            <td><strong>남영파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>850</td>
+            <td>1,105</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="청도문" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>청도문</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>850</td>
+            <td>1,180</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="은혈단" data-league="하남 4부" data-status="없음" data-skills="-">
+            <td><strong>은혈단</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>800</td>
+            <td>1,525</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="염화단" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>염화단</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>800</td>
+            <td>920</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="소홍단" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>소홍단</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>750</td>
+            <td>950</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="현양파" data-league="하남 4부" data-status="없음" data-skills="-">
+            <td><strong>현양파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>750</td>
+            <td>1,230</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="비월단" data-league="사천 4부" data-status="없음" data-skills="-">
+            <td><strong>비월단</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>750</td>
+            <td>1,020</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="협행문" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>협행문</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>750</td>
+            <td>995</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 1 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="요동문" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>요동문</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>700</td>
+            <td>870</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="천수파" data-league="하남 4부" data-status="없음" data-skills="-">
+            <td><strong>천수파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>700</td>
+            <td>750</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="창천파" data-league="사천 4부" data-status="없음" data-skills="-">
+            <td><strong>창천파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>700</td>
+            <td>950</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era2" data-name="선운파" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>선운파</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>700</td>
+            <td>780</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="북해빙궁" data-league="하북 1부" data-status="장법의명가" data-skills="빙백신장, 북해빙공">
+            <td><strong>북해빙궁</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">장법의명가</span></td>
+            <td>6,500</td>
+            <td>32,950</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 4 · 유소년 6</td>
+            <td style="font-size:0.86rem;">빙백신장, 북해빙공</td>
+          </tr>
+          <tr data-era="era3" data-name="철혈문" data-league="사천 1부" data-status="없음" data-skills="혈랑십이도">
+            <td><strong>철혈문</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>6,500</td>
+            <td>30,190</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 6 · 유소년 1</td>
+            <td style="font-size:0.86rem;">혈랑십이도</td>
+          </tr>
+          <tr data-era="era3" data-name="태검문" data-league="청해 1부" data-status="검법의명가" data-skills="열화검법">
+            <td><strong>태검문</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge badge-gold">검법의명가</span></td>
+            <td>6,200</td>
+            <td>35,175</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">열화검법</td>
+          </tr>
+          <tr data-era="era3" data-name="천검파" data-league="청해 1부" data-status="없음" data-skills="천룡벽화검">
+            <td><strong>천검파</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,800</td>
+            <td>32,800</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">천룡벽화검</td>
+          </tr>
+          <tr data-era="era3" data-name="장백파" data-league="하북 1부" data-status="승부사기질" data-skills="천환검, 소양검, 백화착권">
+            <td><strong>장백파</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge badge-gold">승부사기질</span></td>
+            <td>5,500</td>
+            <td>31,410</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">천환검, 소양검, 백화착권</td>
+          </tr>
+          <tr data-era="era3" data-name="여산파" data-league="사천 1부" data-status="없음" data-skills="광풍여산검">
+            <td><strong>여산파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,300</td>
+            <td>32,010</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">광풍여산검</td>
+          </tr>
+          <tr data-era="era3" data-name="파천문" data-league="청해 1부" data-status="없음" data-skills="파천십이장">
+            <td><strong>파천문</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,200</td>
+            <td>39,450</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">파천십이장</td>
+          </tr>
+          <tr data-era="era3" data-name="청해궁" data-league="청해 1부" data-status="없음" data-skills="청해검결">
+            <td><strong>청해궁</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,100</td>
+            <td>24,720</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">청해검결</td>
+          </tr>
+          <tr data-era="era3" data-name="설산파" data-league="하북 1부" data-status="없음" data-skills="신타설산장, 현빙공">
+            <td><strong>설산파</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>21,910</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">신타설산장, 현빙공</td>
+          </tr>
+          <tr data-era="era3" data-name="선검문" data-league="하북 1부" data-status="없음" data-skills="선양검법">
+            <td><strong>선검문</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>21,630</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">선양검법</td>
+          </tr>
+          <tr data-era="era3" data-name="일도문" data-league="하북 2부" data-status="없음" data-skills="유성도법">
+            <td><strong>일도문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>12,050</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">유성도법</td>
+          </tr>
+          <tr data-era="era3" data-name="항산파" data-league="하남 1부" data-status="없음" data-skills="항산검법">
+            <td><strong>항산파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>18,900</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">항산검법</td>
+          </tr>
+          <tr data-era="era3" data-name="태산파" data-league="하남 1부" data-status="없음" data-skills="태산십팔장">
+            <td><strong>태산파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>5,000</td>
+            <td>16,810</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">태산십팔장</td>
+          </tr>
+          <tr data-era="era3" data-name="현월궁" data-league="하북 1부" data-status="없음" data-skills="현월장법">
+            <td><strong>현월궁</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,800</td>
+            <td>17,710</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">현월장법</td>
+          </tr>
+          <tr data-era="era3" data-name="촉산파" data-league="사천 2부" data-status="없음" data-skills="-">
+            <td><strong>촉산파</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,800</td>
+            <td>16,520</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="선양파" data-league="사천 2부" data-status="없음" data-skills="-">
+            <td><strong>선양파</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,800</td>
+            <td>12,920</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 4 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="중검문" data-league="청해 1부" data-status="없음" data-skills="중검십오식">
+            <td><strong>중검문</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,800</td>
+            <td>27,230</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">중검십오식</td>
+          </tr>
+          <tr data-era="era3" data-name="백산파" data-league="청해 2부" data-status="없음" data-skills="백화검법">
+            <td><strong>백산파</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,700</td>
+            <td>15,960</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">백화검법</td>
+          </tr>
+          <tr data-era="era3" data-name="벽화문" data-league="청해 1부" data-status="없음" data-skills="천룡벽화검">
+            <td><strong>벽화문</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,600</td>
+            <td>26,615</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">천룡벽화검</td>
+          </tr>
+          <tr data-era="era3" data-name="하북호가" data-league="하북 1부" data-status="없음" data-skills="호가도법">
+            <td><strong>하북호가</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>18,950</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">호가도법</td>
+          </tr>
+          <tr data-era="era3" data-name="철검문" data-league="하북 1부" data-status="없음" data-skills="파검십이식">
+            <td><strong>철검문</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>18,120</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 6</td>
+            <td style="font-size:0.86rem;">파검십이식</td>
+          </tr>
+          <tr data-era="era3" data-name="태허문" data-league="하북 1부" data-status="없음" data-skills="태허검법">
+            <td><strong>태허문</strong></td>
+            <td><span class="badge badge-jade">하북 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>19,890</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">태허검법</td>
+          </tr>
+          <tr data-era="era3" data-name="청림파" data-league="하북 2부" data-status="없음" data-skills="청림검법, 팔괘권">
+            <td><strong>청림파</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>11,300</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">청림검법, 팔괘권</td>
+          </tr>
+          <tr data-era="era3" data-name="신검파" data-league="하북 2부" data-status="없음" data-skills="-">
+            <td><strong>신검파</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>12,020</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="형산파" data-league="하남 1부" data-status="없음" data-skills="부용검법">
+            <td><strong>형산파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>18,390</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">부용검법</td>
+          </tr>
+          <tr data-era="era3" data-name="모산파" data-league="하남 1부" data-status="없음" data-skills="상청검법">
+            <td><strong>모산파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>16,105</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">상청검법</td>
+          </tr>
+          <tr data-era="era3" data-name="화씨세가" data-league="하남 1부" data-status="없음" data-skills="염화벽력수">
+            <td><strong>화씨세가</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>19,300</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">염화벽력수</td>
+          </tr>
+          <tr data-era="era3" data-name="선위파" data-league="하남 1부" data-status="없음" data-skills="염화창법">
+            <td><strong>선위파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>14,320</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 1</td>
+            <td style="font-size:0.86rem;">염화창법</td>
+          </tr>
+          <tr data-era="era3" data-name="창룡문" data-league="사천 1부" data-status="없음" data-skills="창룡장법, 회력심결">
+            <td><strong>창룡문</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>27,910</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 3 · 유소년 5</td>
+            <td style="font-size:0.86rem;">창룡장법, 회력심결</td>
+          </tr>
+          <tr data-era="era3" data-name="천산파" data-league="사천 1부" data-status="없음" data-skills="청운일성검법">
+            <td><strong>천산파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>26,860</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 5</td>
+            <td style="font-size:0.86rem;">청운일성검법</td>
+          </tr>
+          <tr data-era="era3" data-name="해검문" data-league="사천 1부" data-status="없음" data-skills="청해검법">
+            <td><strong>해검문</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>26,010</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 2</td>
+            <td style="font-size:0.86rem;">청해검법</td>
+          </tr>
+          <tr data-era="era3" data-name="현청파" data-league="사천 2부" data-status="없음" data-skills="-">
+            <td><strong>현청파</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>19,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="신룡문" data-league="청해 1부" data-status="없음" data-skills="창해검법, 창해봉법">
+            <td><strong>신룡문</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>26,580</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">창해검법, 창해봉법</td>
+          </tr>
+          <tr data-era="era3" data-name="위서문" data-league="청해 2부" data-status="없음" data-skills="-">
+            <td><strong>위서문</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,500</td>
+            <td>16,560</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="칠검문" data-league="하남 1부" data-status="없음" data-skills="칠정검">
+            <td><strong>칠검문</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,300</td>
+            <td>15,540</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 2</td>
+            <td style="font-size:0.86rem;">칠정검</td>
+          </tr>
+          <tr data-era="era3" data-name="무이파" data-league="사천 1부" data-status="없음" data-skills="대력금나수">
+            <td><strong>무이파</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,300</td>
+            <td>25,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">대력금나수</td>
+          </tr>
+          <tr data-era="era3" data-name="금룡문" data-league="사천 1부" data-status="없음" data-skills="몽환십검">
+            <td><strong>금룡문</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,300</td>
+            <td>21,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">몽환십검</td>
+          </tr>
+          <tr data-era="era3" data-name="월영문" data-league="사천 1부" data-status="없음" data-skills="파야검법">
+            <td><strong>월영문</strong></td>
+            <td><span class="badge badge-jade">사천 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,200</td>
+            <td>23,825</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 4</td>
+            <td style="font-size:0.86rem;">파야검법</td>
+          </tr>
+          <tr data-era="era3" data-name="백현파" data-league="청해 1부" data-status="없음" data-skills="선풍뇌열권">
+            <td><strong>백현파</strong></td>
+            <td><span class="badge badge-jade">청해 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,200</td>
+            <td>29,055</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">선풍뇌열권</td>
+          </tr>
+          <tr data-era="era3" data-name="소현궁" data-league="사천 2부" data-status="없음" data-skills="-">
+            <td><strong>소현궁</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,100</td>
+            <td>13,600</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="혈의문" data-league="청해 2부" data-status="없음" data-skills="-">
+            <td><strong>혈의문</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,100</td>
+            <td>18,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="대해문" data-league="하북 2부" data-status="없음" data-skills="-">
+            <td><strong>대해문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>9,500</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="청강파" data-league="하북 2부" data-status="없음" data-skills="-">
+            <td><strong>청강파</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>12,500</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="도검문" data-league="하북 2부" data-status="없음" data-skills="-">
+            <td><strong>도검문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>11,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="석량파" data-league="하남 1부" data-status="없음" data-skills="무의신공">
+            <td><strong>석량파</strong></td>
+            <td><span class="badge badge-jade">하남 1부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>15,530</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">무의신공</td>
+          </tr>
+          <tr data-era="era3" data-name="하오문" data-league="사천 2부" data-status="없음" data-skills="-">
+            <td><strong>하오문</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>17,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="흑운파" data-league="청해 2부" data-status="없음" data-skills="-">
+            <td><strong>흑운파</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>4,000</td>
+            <td>14,050</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="청린문" data-league="사천 2부" data-status="없음" data-skills="-">
+            <td><strong>청린문</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,900</td>
+            <td>11,550</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="신천문" data-league="하북 2부" data-status="없음" data-skills="-">
+            <td><strong>신천문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,800</td>
+            <td>13,370</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="여래파" data-league="하남 2부" data-status="없음" data-skills="-">
+            <td><strong>여래파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,800</td>
+            <td>13,953</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 4</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="선음파" data-league="청해 2부" data-status="없음" data-skills="-">
+            <td><strong>선음파</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,800</td>
+            <td>15,750</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="천양문" data-league="하남 2부" data-status="없음" data-skills="-">
+            <td><strong>천양문</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,700</td>
+            <td>12,820</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 4 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="사하문" data-league="청해 2부" data-status="없음" data-skills="-">
+            <td><strong>사하문</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,700</td>
+            <td>13,320</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="천지문" data-league="청해 2부" data-status="없음" data-skills="-">
+            <td><strong>천지문</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,600</td>
+            <td>14,325</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="진양문" data-league="하북 2부" data-status="없음" data-skills="-">
+            <td><strong>진양문</strong></td>
+            <td><span class="badge badge-jade">하북 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>10,100</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="하남여가" data-league="하남 2부" data-status="없음" data-skills="-">
+            <td><strong>하남여가</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>12,930</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="운해파" data-league="청해 2부" data-status="없음" data-skills="-">
+            <td><strong>운해파</strong></td>
+            <td><span class="badge badge-jade">청해 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,500</td>
+            <td>11,780</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="금산파" data-league="사천 2부" data-status="없음" data-skills="-">
+            <td><strong>금산파</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,250</td>
+            <td>13,510</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="화도문" data-league="사천 2부" data-status="없음" data-skills="-">
+            <td><strong>화도문</strong></td>
+            <td><span class="badge badge-jade">사천 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,150</td>
+            <td>12,965</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="흑위문" data-league="하남 2부" data-status="없음" data-skills="-">
+            <td><strong>흑위문</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>3,100</td>
+            <td>13,729</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="소림사" data-league="하남 4부" data-status="금강불괴" data-skills="역근경, 백보신권, 반야신공">
+            <td><strong>소림사</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge badge-gold">금강불괴</span></td>
+            <td>3,000</td>
+            <td>3,520</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 6 · 유소년 7</td>
+            <td style="font-size:0.86rem;">역근경, 백보신권, 반야신공</td>
+          </tr>
+          <tr data-era="era3" data-name="금산파" data-league="하남 2부" data-status="없음" data-skills="-">
+            <td><strong>금산파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,900</td>
+            <td>11,710</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="건양궁" data-league="하남 2부" data-status="없음" data-skills="-">
+            <td><strong>건양궁</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,900</td>
+            <td>11,400</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="백화문" data-league="하남 2부" data-status="없음" data-skills="-">
+            <td><strong>백화문</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,850</td>
+            <td>10,990</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="개방" data-league="하북 4부" data-status="봉법의명가" data-skills="타구봉법, 항룡십팔장, 회선장법">
+            <td><strong>개방</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge badge-gold">봉법의명가</span></td>
+            <td>2,500</td>
+            <td>3,200</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 6 · 유소년 7</td>
+            <td style="font-size:0.86rem;">타구봉법, 항룡십팔장, 회선장법</td>
+          </tr>
+          <tr data-era="era3" data-name="현산파" data-league="하남 2부" data-status="없음" data-skills="-">
+            <td><strong>현산파</strong></td>
+            <td><span class="badge badge-jade">하남 2부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,500</td>
+            <td>11,050</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="무당파" data-league="하남 4부" data-status="외유내강" data-skills="태극검, 태극권">
+            <td><strong>무당파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge badge-gold">외유내강</span></td>
+            <td>2,500</td>
+            <td>3,430</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 7 · 유소년 6</td>
+            <td style="font-size:0.86rem;">태극검, 태극권</td>
+          </tr>
+          <tr data-era="era3" data-name="건곤파" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>건곤파</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,500</td>
+            <td>5,355</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="아미파" data-league="사천 4부" data-status="검법의명가" data-skills="난피풍검법, 표설천운장">
+            <td><strong>아미파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge badge-gold">검법의명가</span></td>
+            <td>2,500</td>
+            <td>3,800</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 7 · 유소년 3</td>
+            <td style="font-size:0.86rem;">난피풍검법, 표설천운장</td>
+          </tr>
+          <tr data-era="era3" data-name="명교" data-league="청해 4부" data-status="심법의명가" data-skills="건곤대나이">
+            <td><strong>명교</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge badge-gold">심법의명가</span></td>
+            <td>2,500</td>
+            <td>3,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">건곤대나이</td>
+          </tr>
+          <tr data-era="era3" data-name="화산파" data-league="하남 4부" data-status="검법의명가" data-skills="매화검법, 난화불혈수, 자하신공">
+            <td><strong>화산파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge badge-gold">검법의명가</span></td>
+            <td>2,450</td>
+            <td>3,300</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 6 · 유소년 7</td>
+            <td style="font-size:0.86rem;">매화검법, 난화불혈수, 자하신공</td>
+          </tr>
+          <tr data-era="era3" data-name="곤륜파" data-league="청해 4부" data-status="체력중시" data-skills="운룡대팔식, 태청검법, 육양수">
+            <td><strong>곤륜파</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge badge-gold">체력중시</span></td>
+            <td>2,300</td>
+            <td>3,200</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">운룡대팔식, 태청검법, 육양수</td>
+          </tr>
+          <tr data-era="era3" data-name="홍화문" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>홍화문</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,150</td>
+            <td>5,190</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="창진파" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>창진파</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,100</td>
+            <td>2,555</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 4 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="신위문" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>신위문</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,100</td>
+            <td>4,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="청성파" data-league="사천 4부" data-status="승부사기질" data-skills="청풍검, 칠십이파검">
+            <td><strong>청성파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge badge-gold">승부사기질</span></td>
+            <td>2,100</td>
+            <td>3,120</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 7</td>
+            <td style="font-size:0.86rem;">청풍검, 칠십이파검</td>
+          </tr>
+          <tr data-era="era3" data-name="종남파" data-league="하남 4부" data-status="보법의명가" data-skills="현천건강기, 유운비수">
+            <td><strong>종남파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge badge-gold">보법의명가</span></td>
+            <td>2,000</td>
+            <td>3,820</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">현천건강기, 유운비수</td>
+          </tr>
+          <tr data-era="era3" data-name="남궁세가" data-league="하남 4부" data-status="상인의자질" data-skills="창궁무애검법">
+            <td><strong>남궁세가</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge badge-gold">상인의자질</span></td>
+            <td>2,000</td>
+            <td>3,110</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">창궁무애검법</td>
+          </tr>
+          <tr data-era="era3" data-name="소천문" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>소천문</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,000</td>
+            <td>4,840</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="흑화문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>흑화문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>2,000</td>
+            <td>5,950</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="일월신교" data-league="청해 4부" data-status="도전자정신" data-skills="흡성대법">
+            <td><strong>일월신교</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge badge-gold">도전자정신</span></td>
+            <td>2,000</td>
+            <td>3,000</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 7 · 유소년 3</td>
+            <td style="font-size:0.86rem;">흡성대법</td>
+          </tr>
+          <tr data-era="era3" data-name="소건파" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>소건파</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,950</td>
+            <td>2,604</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="청운파" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>청운파</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,900</td>
+            <td>3,440</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 3</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="모용세가" data-league="하북 4부" data-status="가문의저력" data-skills="두전성이, 화석신공">
+            <td><strong>모용세가</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge badge-gold">가문의저력</span></td>
+            <td>1,900</td>
+            <td>3,450</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 5 · 유소년 7</td>
+            <td style="font-size:0.86rem;">두전성이, 화석신공</td>
+          </tr>
+          <tr data-era="era3" data-name="청위파" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>청위파</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,900</td>
+            <td>4,150</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="흑혈단" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>흑혈단</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,900</td>
+            <td>4,525</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="청화문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>청화문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,900</td>
+            <td>5,825</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="포달랍궁" data-league="청해 4부" data-status="장법의명가" data-skills="대력금강장">
+            <td><strong>포달랍궁</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge badge-gold">장법의명가</span></td>
+            <td>1,900</td>
+            <td>3,320</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 6 · 유소년 5</td>
+            <td style="font-size:0.86rem;">대력금강장</td>
+          </tr>
+          <tr data-era="era3" data-name="협의문" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>협의문</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,850</td>
+            <td>4,140</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="혈린단" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>혈린단</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,850</td>
+            <td>3,700</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="남영파" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>남영파</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,850</td>
+            <td>4,105</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="화월문" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>화월문</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,800</td>
+            <td>3,960</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="은혈단" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>은혈단</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,800</td>
+            <td>2,525</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="제갈세가" data-league="하남 4부" data-status="지력중시" data-skills="칠현무형검법, 천기미리보">
+            <td><strong>제갈세가</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge badge-gold">지력중시</span></td>
+            <td>1,800</td>
+            <td>3,040</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">칠현무형검법, 천기미리보</td>
+          </tr>
+          <tr data-era="era3" data-name="사천당문" data-league="사천 4부" data-status="독공의대가" data-skills="삼양신장">
+            <td><strong>사천당문</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge badge-gold">독공의대가</span></td>
+            <td>1,800</td>
+            <td>3,020</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">삼양신장</td>
+          </tr>
+          <tr data-era="era3" data-name="공동파" data-league="사천 4부" data-status="위대한정신" data-skills="칠상권">
+            <td><strong>공동파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge badge-gold">위대한정신</span></td>
+            <td>1,800</td>
+            <td>3,390</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 6 · 유소년 6</td>
+            <td style="font-size:0.86rem;">칠상권</td>
+          </tr>
+          <tr data-era="era3" data-name="현양파" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>현양파</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,750</td>
+            <td>2,230</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="비월단" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>비월단</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,750</td>
+            <td>3,520</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="천수파" data-league="하남 3부" data-status="없음" data-skills="-">
+            <td><strong>천수파</strong></td>
+            <td><span class="badge badge-jade">하남 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,700</td>
+            <td>1,750</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="선문파" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>선문파</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,700</td>
+            <td>5,490</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="일기단" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>일기단</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,650</td>
+            <td>5,655</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="청도문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>청도문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,650</td>
+            <td>4,180</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="설위문" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>설위문</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,600</td>
+            <td>3,310</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 3 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="복건파" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>복건파</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,600</td>
+            <td>2,600</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="점창파" data-league="사천 4부" data-status="지력중시" data-skills="유운검법, 열양공">
+            <td><strong>점창파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge badge-gold">지력중시</span></td>
+            <td>1,600</td>
+            <td>3,200</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 6</td>
+            <td style="font-size:0.86rem;">유운검법, 열양공</td>
+          </tr>
+          <tr data-era="era3" data-name="암영단" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>암영단</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,550</td>
+            <td>2,140</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="황보세가" data-league="하북 4부" data-status="권법의명가" data-skills="벽력신권, 천왕보">
+            <td><strong>황보세가</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge badge-gold">권법의명가</span></td>
+            <td>1,500</td>
+            <td>3,320</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 7 · 유소년 4</td>
+            <td style="font-size:0.86rem;">벽력신권, 천왕보</td>
+          </tr>
+          <tr data-era="era3" data-name="보타암" data-league="하남 4부" data-status="위대한정신" data-skills="여래검결">
+            <td><strong>보타암</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge badge-gold">위대한정신</span></td>
+            <td>1,500</td>
+            <td>2,210</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">여래검결</td>
+          </tr>
+          <tr data-era="era3" data-name="창천파" data-league="사천 3부" data-status="없음" data-skills="-">
+            <td><strong>창천파</strong></td>
+            <td><span class="badge badge-jade">사천 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,500</td>
+            <td>3,250</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="대천파" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>대천파</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,500</td>
+            <td>4,850</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="오독교" data-league="청해 4부" data-status="독공의대가" data-skills="오독신장">
+            <td><strong>오독교</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge badge-gold">독공의대가</span></td>
+            <td>1,500</td>
+            <td>3,540</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">오독신장</td>
+          </tr>
+          <tr data-era="era3" data-name="협행문" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>협행문</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,450</td>
+            <td>3,995</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.2 · 훈련 1 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="북검파" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>북검파</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,400</td>
+            <td>3,210</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="숭산파" data-league="하남 4부" data-status="불굴의의지" data-skills="한빙장, 숭산검법">
+            <td><strong>숭산파</strong></td>
+            <td><span class="badge badge-jade">하남 4부</span></td>
+            <td><span class="badge badge-gold">불굴의의지</span></td>
+            <td>1,400</td>
+            <td>3,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">한빙장, 숭산검법</td>
+          </tr>
+          <tr data-era="era3" data-name="염화단" data-league="청해 3부" data-status="없음" data-skills="-">
+            <td><strong>염화단</strong></td>
+            <td><span class="badge badge-jade">청해 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,400</td>
+            <td>3,920</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 3 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="운룡파" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>운룡파</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,300</td>
+            <td>3,260</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="하북팽가" data-league="하북 4부" data-status="도법의명가" data-skills="혼원벽력장, 혼원벽력도">
+            <td><strong>하북팽가</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge badge-gold">도법의명가</span></td>
+            <td>1,300</td>
+            <td>3,150</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 6 · 유소년 5</td>
+            <td style="font-size:0.86rem;">혼원벽력장, 혼원벽력도</td>
+          </tr>
+          <tr data-era="era3" data-name="해남파" data-league="사천 4부" data-status="도전자정신" data-skills="남해삼십육검">
+            <td><strong>해남파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge badge-gold">도전자정신</span></td>
+            <td>1,300</td>
+            <td>3,260</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">남해삼십육검</td>
+          </tr>
+          <tr data-era="era3" data-name="대뢰음사" data-league="청해 4부" data-status="불굴의의지" data-skills="마라신공">
+            <td><strong>대뢰음사</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge badge-gold">불굴의의지</span></td>
+            <td>1,300</td>
+            <td>3,090</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">마라신공</td>
+          </tr>
+          <tr data-era="era3" data-name="금오파" data-league="하북 3부" data-status="없음" data-skills="-">
+            <td><strong>금오파</strong></td>
+            <td><span class="badge badge-jade">하북 3부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>1,250</td>
+            <td>2,850</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 2 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="산동악가" data-league="하북 4부" data-status="창법의명가" data-skills="응조권, 악가창법">
+            <td><strong>산동악가</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge badge-gold">창법의명가</span></td>
+            <td>1,200</td>
+            <td>3,030</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.5 · 훈련 5 · 유소년 5</td>
+            <td style="font-size:0.86rem;">응조권, 악가창법</td>
+          </tr>
+          <tr data-era="era3" data-name="진주언가" data-league="하북 4부" data-status="상인의자질" data-skills="언가권">
+            <td><strong>진주언가</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge badge-gold">상인의자질</span></td>
+            <td>1,200</td>
+            <td>3,900</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 5 · 유소년 4</td>
+            <td style="font-size:0.86rem;">언가권</td>
+          </tr>
+          <tr data-era="era3" data-name="전진교" data-league="사천 4부" data-status="심법의명가" data-skills="선천공, 공명권">
+            <td><strong>전진교</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge badge-gold">심법의명가</span></td>
+            <td>1,200</td>
+            <td>3,405</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">선천공, 공명권</td>
+          </tr>
+          <tr data-era="era3" data-name="고묘파" data-league="사천 4부" data-status="장법의명가" data-skills="암연소혼장, 옥녀소심검, 옥녀심경">
+            <td><strong>고묘파</strong></td>
+            <td><span class="badge badge-jade">사천 4부</span></td>
+            <td><span class="badge badge-gold">장법의명가</span></td>
+            <td>1,200</td>
+            <td>2,810</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.3 · 훈련 5 · 유소년 1</td>
+            <td style="font-size:0.86rem;">암연소혼장, 옥녀소심검, 옥녀심경</td>
+          </tr>
+          <tr data-era="era3" data-name="천룡사" data-league="청해 4부" data-status="가문의저력" data-skills="육맥신검, 일양지">
+            <td><strong>천룡사</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge badge-gold">가문의저력</span></td>
+            <td>1,100</td>
+            <td>3,010</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.4 · 훈련 4 · 유소년 5</td>
+            <td style="font-size:0.86rem;">육맥신검, 일양지</td>
+          </tr>
+          <tr data-era="era3" data-name="소홍단" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>소홍단</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>750</td>
+            <td>950</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 2</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="요동문" data-league="하북 4부" data-status="없음" data-skills="-">
+            <td><strong>요동문</strong></td>
+            <td><span class="badge badge-jade">하북 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>700</td>
+            <td>870</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          <tr data-era="era3" data-name="선운파" data-league="청해 4부" data-status="없음" data-skills="-">
+            <td><strong>선운파</strong></td>
+            <td><span class="badge badge-jade">청해 4부</span></td>
+            <td><span class="badge">일반</span></td>
+            <td>700</td>
+            <td>780</td>
+            <td style="color:var(--parchment-muted);font-size:0.86rem;">홈구장 Lv.1 · 훈련 1 · 유소년 1</td>
+            <td style="font-size:0.86rem;">-</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  
+  <div class="container">
+    <div class="next-nav">
+      <a class="btn btn-ghost" href="skills.html">← 이전: 120종 무공 도감</a>
+      <a class="btn btn-wood" href="adventure.html">다음: 강호 유람 &amp; 패왕전 →</a>
+    </div>
+  </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-title" style="margin-bottom:4px;">무림 매니저 (Murim Manager)</div>
+        <p class="footer-copy">정통 무협 문파 경영 &amp; 실시간 전투 시뮬레이션</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">게임 소개</a>
+        <a href="guide.html">입문 가이드</a>
+        <a href="systems.html">문파·육성</a>
+        <a href="battle.html">전투·전술</a>
+        <a href="skills.html">무공 도감</a>
+        <a href="guilds.html">문파 백과</a>
+        <a href="adventure.html">탐험 모드</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
