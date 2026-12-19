@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>던전 가이드 | Monsters 가이드</title>
+  <meta name="description" content="몬스터즈 월드맵 던전, 열쇠 던전, 원소의 신전, 챔피언 리그 공략 가이드" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">MO</span>
+        <span class="brand-text">
+          <strong>MONSTERS</strong>
+          <small>공식 게임 가이드</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="주 메뉴">
+          <a href="index.html" class="nav-link">게임 소개</a>
+          <a href="monsters.html" class="nav-link">몬스터 도감</a>
+          <a href="dungeons.html" class="nav-link active" aria-current="page">던전 가이드</a>
+          <a href="systems.html" class="nav-link">성장 · 시스템</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="page-banner">
+      <div class="container">
+        <h1>🏰 던전 &amp; 컨텐츠 가이드</h1>
+        <p>
+          월드맵 메인 던전 10곳부터 열쇠 던전, 매일 속성이 바뀌는 원소의 신전,
+          최강 파티를 시험하는 챔피언 리그까지 모든 전투 컨텐츠를 정리했습니다.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tab-bar" role="tablist" aria-label="던전 카테고리">
+          <button type="button" class="tab-btn active" data-tab="world" role="tab" aria-selected="true">🗺️ 월드맵 던전 (10)</button>
+          <button type="button" class="tab-btn" data-tab="key" role="tab" aria-selected="false">🔑 열쇠 던전 (9)</button>
+          <button type="button" class="tab-btn" data-tab="temple" role="tab" aria-selected="false">⛩️ 원소의 신전 (6)</button>
+          <button type="button" class="tab-btn" data-tab="champion" role="tab" aria-selected="false">🏆 챔피언 리그 (6)</button>
+        </div>
+
+        <!-- Tab 1: World Map -->
+        <div id="tab-world" class="tab-panel active">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">🗺️ 월드맵 던전 (1층 ~ 무한)</h2>
+              <p class="section-sub">각 던전을 클리어하면 다음 지역과 새로운 유물 드롭 테이블이 해금됩니다. 던전 속성과 같은 아군은 능력치 버프를 받습니다.</p>
+            </div>
+          </div>
+          <div class="grid-2">
+            
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/tower_of_beginnings.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 1</span>
+                <h3>시작의 탑</h3>
+              </div>
+              <span class="badge">무속성 버프</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>1층 ~ 5층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=poison_mist_spirit" class="boss-link">
+    <img src="assets/monsters/poison_mist_spirit2.png" alt="맹독안개정령" loading="lazy" />
+    <span>안개정령</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★0 ~ ★0 · 기본 형태</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">공유의 비서 (최초 100%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/ancient_ruins.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 2</span>
+                <h3>고대의 유적</h3>
+              </div>
+              <span class="badge elem-earth">⛰️ 땅 +10%</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>6층 ~ 15층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=troll" class="boss-link">
+    <img src="assets/monsters/troll3.png" alt="마운틴트롤" loading="lazy" />
+    <span>트롤</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★0 ~ ★0 · 기본 형태</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">개척자의 휘슬 (최초 100%), 탐욕의 항아리 (최초 30%), 골드 주머니 (최초 30%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/tower_of_wizard.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 3</span>
+                <h3>마법사의 탑</h3>
+              </div>
+              <span class="badge">무속성 버프</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>16층 ~ 35층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=lich" class="boss-link">
+    <img src="assets/monsters/lich2.png" alt="아크리치" loading="lazy" />
+    <span>리치</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★0 ~ ★1 · 부분 진화</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span> <span class="badge rank-rare">Rare</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">성장의 비전서 (최초 100%), 상인의 문장 (최초 30%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/minotaurs_labyrinth.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 4</span>
+                <h3>미노타우러스의 미궁</h3>
+              </div>
+              <span class="badge">무속성 버프</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>36층 ~ 70층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=minotaur" class="boss-link">
+    <img src="assets/monsters/minotaur2.png" alt="미노타우로스킹" loading="lazy" />
+    <span>미노타우로스</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★0 ~ ★1 · 부분 진화</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span> <span class="badge rank-rare">Rare</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">골드 주머니 (최초 100%), 공유의 비서 (최초 30%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/tower_of_the_dead.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 5</span>
+                <h3>망자의 탑</h3>
+              </div>
+              <span class="badge elem-dark">🌙 어둠 +15%</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>71층 ~ 120층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=bone_dragon" class="boss-link">
+    <img src="assets/monsters/bone_dragon2.png" alt="에이션트본드래곤" loading="lazy" />
+    <span>본드래곤</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★0 ~ ★2 · 최종 진화</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span> <span class="badge rank-rare">Rare</span> <span class="badge rank-epic">Epic</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">상인의 문장 (최초 30%), 성장의 비전서 (최초 30%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/forgotten_abyssal_fortress.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 6</span>
+                <h3>심해 요새</h3>
+              </div>
+              <span class="badge elem-water">💧 물 +15%</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>121층 ~ 200층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=leviathan" class="boss-link">
+    <img src="assets/monsters/leviathan2.png" alt="레비아탄엠퍼러" loading="lazy" />
+    <span>레비아탄</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★0 ~ ★3 · 최종 진화</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span> <span class="badge rank-rare">Rare</span> <span class="badge rank-epic">Epic</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">탐욕의 항아리 (최초 30%), 공유의 비서 (최초 30%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/tower_of_storm.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 7</span>
+                <h3>폭풍의 탑</h3>
+              </div>
+              <span class="badge elem-wind">🍃 바람 +15%</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>201층 ~ 300층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=phoenix" class="boss-link">
+    <img src="assets/monsters/phoenix2.png" alt="블레이즈피닉스" loading="lazy" />
+    <span>피닉스</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★1 ~ ★4 · 최종 진화</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span> <span class="badge rank-rare">Rare</span> <span class="badge rank-epic">Epic</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">상인의 문장 (최초 30%), 성장의 비전서 (최초 30%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/ruins_of_forgotten_king.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 8</span>
+                <h3>잊혀진 왕의 유적</h3>
+              </div>
+              <span class="badge elem-earth">⛰️ 땅 +20%</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>301층 ~ 500층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=death_knight" class="boss-link">
+    <img src="assets/monsters/death_knight2.png" alt="어비스나이트" loading="lazy" />
+    <span>데스나이트</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★1 ~ ★5 · 최종 진화</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span> <span class="badge rank-rare">Rare</span> <span class="badge rank-epic">Epic</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">탐욕의 항아리 (최초 30%), 골드 주머니 (최초 30%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/abyssal_rift.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 9</span>
+                <h3>심연의 균열</h3>
+              </div>
+              <span class="badge elem-fire">🔥 불 +20%</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>501층 ~ 1000층</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><a href="monsters.html?monster=red_dragon" class="boss-link">
+    <img src="assets/monsters/red_dragon4.png" alt="엘더레드드래곤 EX" loading="lazy" />
+    <span>레드해츨링</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★2 ~ ★5 · 최종 진화</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span> <span class="badge rank-rare">Rare</span> <span class="badge rank-epic">Epic</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">개척자의 휘슬 (최초 30%), 공유의 비서 (최초 30%)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/tower_of_infinity.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">STAGE 10</span>
+                <h3>무한의 탑</h3>
+              </div>
+              <span class="badge">무속성 버프</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>층수 구간</span>
+              <strong>1001층 ~ 무한</strong>
+            </div>
+            <div class="meta-row">
+              <span>최종 보스</span>
+              <span><span style="color:var(--text-muted)">무한 랜덤 보스</span></span>
+            </div>
+            <div class="meta-row">
+              <span>적 성급 / 진화</span>
+              <span>★3 ~ ★10 · 최종 진화</span>
+            </div>
+            <div class="meta-row">
+              <span>출현 등급</span>
+              <span style="display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-end;"><span class="badge rank-common">Common</span> <span class="badge rank-uncommon">Uncommon</span> <span class="badge rank-rare">Rare</span> <span class="badge rank-epic">Epic</span></span>
+            </div>
+            <div class="meta-row" style="border-bottom:none; padding-bottom:0;">
+              <span>드롭 유물</span>
+              <span style="text-align:right; font-size:0.8rem; color:#fde68a;">개척자의 휘슬 (최초 10%), 성장의 비전서 (최초 10%), 상인의 문장 (최초 10%), 탐욕의 항아리 (최초 10%), 골드 주머니 (최초 10%), 공유의 비서 (최초 10%)</span>
+            </div>
+          </div>
+        </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: Key Dungeons -->
+        <div id="tab-key" class="tab-panel">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">🔑 열쇠 던전 (스페셜 파밍)</h2>
+              <p class="section-sub">월드맵 던전에서 획득한 열쇠로 입장합니다. 유물 또는 다이아 보상을 확정적으로 노릴 수 있습니다.</p>
+            </div>
+          </div>
+          <div class="grid-3">
+            
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 탐욕의 열쇠</span>
+              <h3 style="margin:0;">보물창고</h3>
+            </div>
+            <span class="badge">Lv.15 · 15층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>고대의 유적</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=lizard" class="boss-link">
+    <img src="assets/monsters/lizard2.png" alt="리자드맨챔피언" loading="lazy" />
+    <span>리자드맨</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★0 ~ ★0 (부분 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              유물 [골드 주머니] 또는 💎 다이아 25개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=goblin" class="badge" style="cursor:pointer;">고블린</a> <a href="monsters.html?monster=slime" class="badge" style="cursor:pointer;">슬라임</a> <a href="monsters.html?monster=cave_bat" class="badge" style="cursor:pointer;">케이브배트</a> <a href="monsters.html?monster=gnome" class="badge" style="cursor:pointer;">놈</a> <a href="monsters.html?monster=pixie" class="badge" style="cursor:pointer;">픽시</a> <a href="monsters.html?monster=sylph" class="badge" style="cursor:pointer;">실프</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 영혼의 열쇠</span>
+              <h3 style="margin:0;">영혼의 메아리</h3>
+            </div>
+            <span class="badge">Lv.30 · 15층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>마법사의 탑</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=lich" class="boss-link">
+    <img src="assets/monsters/lich2.png" alt="아크리치" loading="lazy" />
+    <span>리치</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★1 ~ ★2 (부분 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              유물 [공유의 비서] 또는 💎 다이아 25개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=ghost_troops" class="badge" style="cursor:pointer;">고스트트루퍼</a> <a href="monsters.html?monster=ghost" class="badge" style="cursor:pointer;">고스트</a> <a href="monsters.html?monster=wraith" class="badge" style="cursor:pointer;">레이쓰</a> <a href="monsters.html?monster=living_armor" class="badge" style="cursor:pointer;">리빙아머</a> <a href="monsters.html?monster=mummy" class="badge" style="cursor:pointer;">머미</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 개척자의 열쇠</span>
+              <h3 style="margin:0;">태고의 미궁</h3>
+            </div>
+            <span class="badge">Lv.50 · 20층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>미노타우러스의 미궁</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=manticore" class="boss-link">
+    <img src="assets/monsters/manticore2.png" alt="만티코어프레데터" loading="lazy" />
+    <span>만티코어</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★2 ~ ★3 (최종 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              유물 [성장의 비전서] 또는 💎 다이아 25개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=golem" class="badge" style="cursor:pointer;">마력골렘</a> <a href="monsters.html?monster=treant" class="badge" style="cursor:pointer;">트리언트</a> <a href="monsters.html?monster=troll_warrior" class="badge" style="cursor:pointer;">트롤워리어</a> <a href="monsters.html?monster=hell_dog" class="badge" style="cursor:pointer;">헬도그</a> <a href="monsters.html?monster=gargoyle" class="badge" style="cursor:pointer;">가고일</a> <a href="monsters.html?monster=minotaur" class="badge" style="cursor:pointer;">미노타우로스</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 죽음의 열쇠</span>
+              <h3 style="margin:0;">망령의 무덤</h3>
+            </div>
+            <span class="badge">Lv.60 · 20층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>망자의 탑</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=bone_dragon" class="boss-link">
+    <img src="assets/monsters/bone_dragon2.png" alt="에이션트본드래곤" loading="lazy" />
+    <span>본드래곤</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★2 ~ ★4 (최종 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              💎 다이아 50개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=ghost" class="badge" style="cursor:pointer;">고스트</a> <a href="monsters.html?monster=ghost_troops" class="badge" style="cursor:pointer;">고스트트루퍼</a> <a href="monsters.html?monster=living_armor" class="badge" style="cursor:pointer;">리빙아머</a> <a href="monsters.html?monster=dullahan" class="badge" style="cursor:pointer;">듀라한</a> <a href="monsters.html?monster=skeleton_king" class="badge" style="cursor:pointer;">스켈레톤로드</a> <a href="monsters.html?monster=vampire" class="badge" style="cursor:pointer;">뱀파이어</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 심해의 열쇠</span>
+              <h3 style="margin:0;">해저 신전</h3>
+            </div>
+            <span class="badge">Lv.75 · 25층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>심해 요새</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=leviathan" class="boss-link">
+    <img src="assets/monsters/leviathan2.png" alt="레비아탄엠퍼러" loading="lazy" />
+    <span>레비아탄</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★3 ~ ★4 (최종 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              유물 [조련사의 팔찌] 또는 💎 다이아 50개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=fishman" class="badge" style="cursor:pointer;">피쉬맨</a> <a href="monsters.html?monster=murloc" class="badge" style="cursor:pointer;">멀록</a> <a href="monsters.html?monster=mermaid" class="badge" style="cursor:pointer;">머메이드</a> <a href="monsters.html?monster=scylla" class="badge" style="cursor:pointer;">스칼라</a> <a href="monsters.html?monster=serpent" class="badge" style="cursor:pointer;">서펜트</a> <a href="monsters.html?monster=mermaid_princess" class="badge" style="cursor:pointer;">머메이드프린세스</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 폭풍의 열쇠</span>
+              <h3 style="margin:0;">폭풍의 성소</h3>
+            </div>
+            <span class="badge">Lv.90 · 25층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>폭풍의 탑</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=phoenix" class="boss-link">
+    <img src="assets/monsters/phoenix2.png" alt="블레이즈피닉스" loading="lazy" />
+    <span>피닉스</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★3 ~ ★4 (최종 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              💎 다이아 50개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=sylph" class="badge" style="cursor:pointer;">실프</a> <a href="monsters.html?monster=harpy" class="badge" style="cursor:pointer;">하피</a> <a href="monsters.html?monster=thunderbird" class="badge" style="cursor:pointer;">스톰버드</a> <a href="monsters.html?monster=big_bird" class="badge" style="cursor:pointer;">빅버드</a> <a href="monsters.html?monster=pegasus" class="badge" style="cursor:pointer;">페가수스</a> <a href="monsters.html?monster=winged_lion" class="badge" style="cursor:pointer;">윙드라이온</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 천공의 열쇠</span>
+              <h3 style="margin:0;">하늘 성채</h3>
+            </div>
+            <span class="badge">Lv.100 · 30층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>잊혀진 왕의 유적</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=woman_angel" class="boss-link">
+    <img src="assets/monsters/woman_angel2.png" alt="대천사" loading="lazy" />
+    <span>천사</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★3 ~ ★5 (최종 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              유물 [재생의 성배] 또는 💎 다이아 75개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=pegasus" class="badge" style="cursor:pointer;">페가수스</a> <a href="monsters.html?monster=winged_lion" class="badge" style="cursor:pointer;">윙드라이온</a> <a href="monsters.html?monster=valkyrie" class="badge" style="cursor:pointer;">발키리</a> <a href="monsters.html?monster=big_bird" class="badge" style="cursor:pointer;">빅버드</a> <a href="monsters.html?monster=phoenix" class="badge" style="cursor:pointer;">피닉스</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 지옥의 열쇠</span>
+              <h3 style="margin:0;">불타는 연옥</h3>
+            </div>
+            <span class="badge">Lv.150 · 30층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>심연의 균열</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=balrog" class="boss-link">
+    <img src="assets/monsters/balrog2.png" alt="발록로드" loading="lazy" />
+    <span>발록</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★4 ~ ★6 (최종 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              유물 [탐욕의 항아리] 또는 💎 다이아 75개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=hell_dog" class="badge" style="cursor:pointer;">헬도그</a> <a href="monsters.html?monster=hell_man" class="badge" style="cursor:pointer;">헬맨</a> <a href="monsters.html?monster=low_class_demon" class="badge" style="cursor:pointer;">레서데몬</a> <a href="monsters.html?monster=ifrit" class="badge" style="cursor:pointer;">이프리트</a> <a href="monsters.html?monster=daemon" class="badge" style="cursor:pointer;">데몬</a> <a href="monsters.html?monster=pan" class="badge" style="cursor:pointer;">판</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div>
+              <span class="badge" style="color:#6ee7b7; border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.12); margin-bottom:6px;">🔑 파멸의 열쇠</span>
+              <h3 style="margin:0;">용의 둥지</h3>
+            </div>
+            <span class="badge">Lv.300 · 35층</span>
+          </div>
+
+          <div class="meta-row">
+            <span>열쇠 획득처</span>
+            <strong>무한의 탑</strong>
+          </div>
+          <div class="meta-row">
+            <span>최종 보스</span>
+            <span><a href="monsters.html?monster=black_dragon" class="boss-link">
+    <img src="assets/monsters/black_dragon4.png" alt="블랙엘더드래곤 EX" loading="lazy" />
+    <span>블랙해츨링</span>
+  </a></span>
+          </div>
+          <div class="meta-row">
+            <span>적 성급</span>
+            <span>★5 ~ ★10 (최종 진화)</span>
+          </div>
+          <div class="meta-row">
+            <span>클리어 보상</span>
+            <span style="text-align:right; color:#fde68a; font-weight:700;">
+              유물 [개척자의 휘슬] 또는 💎 다이아 100개
+            </span>
+          </div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">주요 출현 몬스터</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=dinokonda" class="badge" style="cursor:pointer;">디아나콘다</a> <a href="monsters.html?monster=lesser_dragon" class="badge" style="cursor:pointer;">어린레서드래곤</a> <a href="monsters.html?monster=drake" class="badge" style="cursor:pointer;">드레이크</a> <a href="monsters.html?monster=mutant_dragon" class="badge" style="cursor:pointer;">뮤턴트드래곤</a> <a href="monsters.html?monster=hydra" class="badge" style="cursor:pointer;">히드라</a> <a href="monsters.html?monster=bone_dragon" class="badge" style="cursor:pointer;">본드래곤</a> <a href="monsters.html?monster=daemon_dragon" class="badge" style="cursor:pointer;">데몬드래곤</a></div>
+          </div>
+        </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: Element Temples -->
+        <div id="tab-temple" class="tab-panel">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">⛩️ 원소의 신전 (일일 속성 던전)</h2>
+              <p class="section-sub">KST 자정(00:00)마다 물 → 불 → 바람 → 땅 → 빛 → 어둠 순서로 개방됩니다. 해당 속성의 순수 단일 속성 파티만 입장 가능합니다.</p>
+            </div>
+          </div>
+
+          <div class="table-wrap" style="margin-bottom: 24px;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>난이도</th>
+                  <th>권장 레벨</th>
+                  <th>권장 전투력</th>
+                  <th>진행 구간</th>
+                  <th>적 성급</th>
+                  <th>기본 클리어 보상</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+      <tr>
+        <td><strong>초급 제단</strong></td>
+        <td>Lv.10</td>
+        <td>1,000</td>
+        <td>5섹터</td>
+        <td>★0 ~ ★1</td>
+        <td>성장의 비약 (중) x3</td>
+      </tr>
+
+      <tr>
+        <td><strong>중급 제단</strong></td>
+        <td>Lv.250</td>
+        <td>25,000</td>
+        <td>10섹터</td>
+        <td>★1 ~ ★3</td>
+        <td>성장의 비약 (중) x5</td>
+      </tr>
+
+      <tr>
+        <td><strong>상급 제단</strong></td>
+        <td>Lv.700</td>
+        <td>100,000</td>
+        <td>15섹터</td>
+        <td>★3 ~ ★5</td>
+        <td>성장의 비약 (중) x10</td>
+      </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid-2">
+            
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/temple_water.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">순환 1일차</span>
+                <h3>💧 물의 신전</h3>
+              </div>
+              <span class="badge elem-water">순수 물 파티 전용</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">깊은 심해의 마력이 소용돌이치는 성소입니다. 물의 시련을 통과하여 비약을 쟁취하세요.</p>
+            <div class="meta-row">
+              <span>초급 보스</span>
+              <span><a href="monsters.html?monster=lizard" class="boss-link">
+    <img src="assets/monsters/lizard2.png" alt="리자드맨챔피언" loading="lazy" />
+    <span>리자드맨</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>중급 보스</span>
+              <span><a href="monsters.html?monster=titan" class="boss-link">
+    <img src="assets/monsters/titan2.png" alt="타이탄콜로서스" loading="lazy" />
+    <span>타이탄</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>상급 보스</span>
+              <span><a href="monsters.html?monster=leviathan" class="boss-link">
+    <img src="assets/monsters/leviathan2.png" alt="레비아탄엠퍼러" loading="lazy" />
+    <span>레비아탄</span>
+  </a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">획득 가능 에픽 알 풀</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=leviathan" class="badge rank-epic">레비아탄</a> <a href="monsters.html?monster=blue_dragon" class="badge rank-epic">청룡</a> <a href="monsters.html?monster=kraken" class="badge rank-epic">크라켄</a> <a href="monsters.html?monster=jormungandr" class="badge rank-epic">요르문간드</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/temple_fire.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">순환 2일차</span>
+                <h3>🔥 불의 신전</h3>
+              </div>
+              <span class="badge elem-fire">순수 불 파티 전용</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">대지를 녹이는 영원의 불꽃이 타오르는 성소입니다. 화염의 시련을 견뎌내고 비약을 쟁취하세요.</p>
+            <div class="meta-row">
+              <span>초급 보스</span>
+              <span><a href="monsters.html?monster=pan" class="boss-link">
+    <img src="assets/monsters/pan2.png" alt="판로드" loading="lazy" />
+    <span>판</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>중급 보스</span>
+              <span><a href="monsters.html?monster=ifrit" class="boss-link">
+    <img src="assets/monsters/ifrit2.png" alt="하이이프리트" loading="lazy" />
+    <span>이프리트</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>상급 보스</span>
+              <span><a href="monsters.html?monster=phoenix" class="boss-link">
+    <img src="assets/monsters/phoenix2.png" alt="블레이즈피닉스" loading="lazy" />
+    <span>피닉스</span>
+  </a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">획득 가능 에픽 알 풀</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=phoenix" class="badge rank-epic">피닉스</a> <a href="monsters.html?monster=balrog" class="badge rank-epic">발록</a> <a href="monsters.html?monster=daemon" class="badge rank-epic">데몬</a> <a href="monsters.html?monster=hellish" class="badge rank-epic">지옥의사령관</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/temple_wind.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">순환 3일차</span>
+                <h3>🍃 바람의 신전</h3>
+              </div>
+              <span class="badge elem-wind">순수 바람 파티 전용</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">하늘을 가르는 폭풍과 신록의 바람이 숨쉬는 성소입니다. 바람의 시험을 통과하고 비약을 쟁취하세요.</p>
+            <div class="meta-row">
+              <span>초급 보스</span>
+              <span><a href="monsters.html?monster=harpy" class="boss-link">
+    <img src="assets/monsters/harpy2.png" alt="블러드하피" loading="lazy" />
+    <span>하피</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>중급 보스</span>
+              <span><a href="monsters.html?monster=succubus" class="boss-link">
+    <img src="assets/monsters/succubus2.png" alt="서큐버스퀸" loading="lazy" />
+    <span>서큐버스</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>상급 보스</span>
+              <span><a href="monsters.html?monster=hydra" class="boss-link">
+    <img src="assets/monsters/hydra2.png" alt="히드라로드" loading="lazy" />
+    <span>히드라</span>
+  </a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">획득 가능 에픽 알 풀</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=hydra" class="badge rank-epic">히드라</a> <a href="monsters.html?monster=reaper" class="badge rank-epic">리퍼</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/temple_earth.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">순환 4일차</span>
+                <h3>⛰️ 대지의 신전</h3>
+              </div>
+              <span class="badge elem-earth">순수 땅 파티 전용</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">태고의 지층과 견고한 바위가 굳건히 수호하는 성소입니다. 대지의 심판을 버텨내고 비약을 쟁취하세요.</p>
+            <div class="meta-row">
+              <span>초급 보스</span>
+              <span><a href="monsters.html?monster=golem" class="boss-link">
+    <img src="assets/monsters/golem2.png" alt="아케인골렘" loading="lazy" />
+    <span>마력골렘</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>중급 보스</span>
+              <span><a href="monsters.html?monster=minotaur" class="boss-link">
+    <img src="assets/monsters/minotaur2.png" alt="미노타우로스킹" loading="lazy" />
+    <span>미노타우로스</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>상급 보스</span>
+              <span><a href="monsters.html?monster=basilisk" class="boss-link">
+    <img src="assets/monsters/basilisk2.png" alt="엘더바실리스크" loading="lazy" />
+    <span>바실리스크</span>
+  </a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">획득 가능 에픽 알 풀</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=mutant_dragon" class="badge rank-epic">뮤턴트드래곤</a> <a href="monsters.html?monster=basilisk" class="badge rank-epic">바실리스크</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/temple_light.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">순환 5일차</span>
+                <h3>☀️ 빛의 신전</h3>
+              </div>
+              <span class="badge elem-light">순수 빛 파티 전용</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">찬란한 성광이 어둠을 몰아내는 성스러운 성소입니다. 신성한 은총을 얻고 비약을 쟁취하세요.</p>
+            <div class="meta-row">
+              <span>초급 보스</span>
+              <span><a href="monsters.html?monster=birdman" class="boss-link">
+    <img src="assets/monsters/birdman2.png" alt="버드맨워로드" loading="lazy" />
+    <span>버드맨</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>중급 보스</span>
+              <span><a href="monsters.html?monster=elf_mage" class="boss-link">
+    <img src="assets/monsters/elf_mage2.png" alt="엘프메이지" loading="lazy" />
+    <span>하이엘프</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>상급 보스</span>
+              <span><a href="monsters.html?monster=woman_angel" class="boss-link">
+    <img src="assets/monsters/woman_angel2.png" alt="대천사" loading="lazy" />
+    <span>천사</span>
+  </a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">획득 가능 에픽 알 풀</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=woman_angel" class="badge rank-epic">천사</a> <a href="monsters.html?monster=dragonian" class="badge rank-epic">드래고니안</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/temple_dark.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">순환 6일차</span>
+                <h3>🌙 어둠의 신전</h3>
+              </div>
+              <span class="badge elem-dark">순수 어둠 파티 전용</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">끝없는 심연과 망령들이 서성이는 암흑의 성소입니다. 그림자의 힘을 다스리고 비약을 쟁취하세요.</p>
+            <div class="meta-row">
+              <span>초급 보스</span>
+              <span><a href="monsters.html?monster=wendigo" class="boss-link">
+    <img src="assets/monsters/wendigo2.png" alt="달빛의웬디고" loading="lazy" />
+    <span>웬디고</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>중급 보스</span>
+              <span><a href="monsters.html?monster=dullahan" class="boss-link">
+    <img src="assets/monsters/dullahan2.png" alt="팬텀듀라한" loading="lazy" />
+    <span>듀라한</span>
+  </a></span>
+            </div>
+            <div class="meta-row">
+              <span>상급 보스</span>
+              <span><a href="monsters.html?monster=daemon_dragon" class="boss-link">
+    <img src="assets/monsters/daemon_dragon2.png" alt="아크데몬드래곤" loading="lazy" />
+    <span>데몬드래곤</span>
+  </a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">획득 가능 에픽 알 풀</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=daemon_dragon" class="badge rank-epic">데몬드래곤</a> <a href="monsters.html?monster=bone_dragon" class="badge rank-epic">본드래곤</a> <a href="monsters.html?monster=death_knight" class="badge rank-epic">데스나이트</a> <a href="monsters.html?monster=angel_of_death" class="badge rank-epic">죽음의천사</a> <a href="monsters.html?monster=baphomet" class="badge rank-epic">바포메트</a> <a href="monsters.html?monster=nosferatu" class="badge rank-epic">노스페라투</a></div>
+            </div>
+          </div>
+        </article>
+          </div>
+        </div>
+
+        <!-- Tab 4: Champion League -->
+        <div id="tab-champion" class="tab-panel">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">🏆 챔피언 리그 (3 vs 3 서바이벌 10연전)</h2>
+              <p class="section-sub">브론즈부터 마스터까지 6개 코스로 구성된 최상위 3:3 토너먼트입니다. 각 코스는 10개의 테마 파티와 연속으로 대결합니다.</p>
+            </div>
+          </div>
+          <div class="grid-2">
+            
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/champ_bronze.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">1코스 · BRONZE</span>
+                <h3>🏆 브론즈 챔피언십</h3>
+              </div>
+              <span class="badge rank-legendary">💎 다이아 10개</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>적 기준 레벨 / 성급</span>
+              <strong>Lv.50 · ★1</strong>
+            </div>
+            <div class="meta-row">
+              <span>권장 전투력</span>
+              <strong>6,500</strong>
+            </div>
+            <div class="meta-row">
+              <span>진행 방식</span>
+              <span>3 vs 3 서바이벌 10연전 (스탯 배율 x1)</span>
+            </div>
+            <div class="meta-row">
+              <span>리더 (3라운드)</span>
+              <span style="text-align:right;"><a href="monsters.html?monster=sylph" class="badge rank-legendary">실피레아</a> <a href="monsters.html?monster=undine" class="badge rank-legendary">엘더운디네</a> <a href="monsters.html?monster=dryad" class="badge rank-legendary">고대드라이어드</a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">결승(10라운드) 챔피언 파티</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=lizard_warrior" class="badge rank-legendary">리자드맨킹</a> <a href="monsters.html?monster=lycanthrope" class="badge rank-legendary">라이칸알파</a> <a href="monsters.html?monster=minotaur" class="badge rank-legendary">미노타우로스킹</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/champ_silver.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">2코스 · SILVER</span>
+                <h3>🏆 실버 챔피언십</h3>
+              </div>
+              <span class="badge rank-legendary">💎 다이아 10개</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>적 기준 레벨 / 성급</span>
+              <strong>Lv.150 · ★2</strong>
+            </div>
+            <div class="meta-row">
+              <span>권장 전투력</span>
+              <strong>32,000</strong>
+            </div>
+            <div class="meta-row">
+              <span>진행 방식</span>
+              <span>3 vs 3 서바이벌 10연전 (스탯 배율 x1)</span>
+            </div>
+            <div class="meta-row">
+              <span>리더 (3라운드)</span>
+              <span style="text-align:right;"><a href="monsters.html?monster=blood_fiend" class="badge rank-legendary">아크블러드핀드</a> <a href="monsters.html?monster=nosferatu" class="badge rank-legendary">노스페라투로드</a> <a href="monsters.html?monster=vampire" class="badge rank-legendary">뱀파이어퀸</a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">결승(10라운드) 챔피언 파티</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=skeleton_king" class="badge rank-legendary">스켈레톤킹</a> <a href="monsters.html?monster=death_knight" class="badge rank-legendary">어비스나이트</a> <a href="monsters.html?monster=bone_dragon" class="badge rank-legendary">에이션트본드래곤</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/champ_gold.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">3코스 · GOLD</span>
+                <h3>🏆 골드 챔피언십</h3>
+              </div>
+              <span class="badge rank-legendary">💎 다이아 10개</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>적 기준 레벨 / 성급</span>
+              <strong>Lv.300 · ★3</strong>
+            </div>
+            <div class="meta-row">
+              <span>권장 전투력</span>
+              <strong>95,000</strong>
+            </div>
+            <div class="meta-row">
+              <span>진행 방식</span>
+              <span>3 vs 3 서바이벌 10연전 (스탯 배율 x1.05)</span>
+            </div>
+            <div class="meta-row">
+              <span>리더 (3라운드)</span>
+              <span style="text-align:right;"><a href="monsters.html?monster=valkyrie" class="badge rank-legendary">발키리챔피언</a> <a href="monsters.html?monster=nephilim" class="badge rank-legendary">고대네필림</a> <a href="monsters.html?monster=woman_angel" class="badge rank-legendary">대천사</a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">결승(10라운드) 챔피언 파티</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=blue_dragon" class="badge rank-legendary">동방의수호신</a> <a href="monsters.html?monster=red_dragon" class="badge rank-legendary">엘더레드드래곤 EX</a> <a href="monsters.html?monster=black_dragon" class="badge rank-legendary">블랙엘더드래곤 EX</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/champ_platinum.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">4코스 · PLATINUM</span>
+                <h3>🏆 플래티넘 챔피언십</h3>
+              </div>
+              <span class="badge rank-legendary">💎 다이아 10개</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>적 기준 레벨 / 성급</span>
+              <strong>Lv.500 · ★5</strong>
+            </div>
+            <div class="meta-row">
+              <span>권장 전투력</span>
+              <strong>220,000</strong>
+            </div>
+            <div class="meta-row">
+              <span>진행 방식</span>
+              <span>3 vs 3 서바이벌 10연전 (스탯 배율 x1.1)</span>
+            </div>
+            <div class="meta-row">
+              <span>리더 (3라운드)</span>
+              <span style="text-align:right;"><a href="monsters.html?monster=nephilim" class="badge rank-legendary">고대네필림</a> <a href="monsters.html?monster=angel_of_death" class="badge rank-legendary">고대죽음의천사</a> <a href="monsters.html?monster=woman_angel" class="badge rank-legendary">대천사</a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">결승(10라운드) 챔피언 파티</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=bone_dragon" class="badge rank-legendary">에이션트본드래곤</a> <a href="monsters.html?monster=daemon_dragon" class="badge rank-legendary">아크데몬드래곤</a> <a href="monsters.html?monster=black_dragon" class="badge rank-legendary">블랙엘더드래곤 EX</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/champ_diamond.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">5코스 · DIAMOND</span>
+                <h3>🏆 다이아몬드 챔피언십</h3>
+              </div>
+              <span class="badge rank-legendary">💎 다이아 10개</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>적 기준 레벨 / 성급</span>
+              <strong>Lv.1,000 · ★7</strong>
+            </div>
+            <div class="meta-row">
+              <span>권장 전투력</span>
+              <strong>620,000</strong>
+            </div>
+            <div class="meta-row">
+              <span>진행 방식</span>
+              <span>3 vs 3 서바이벌 10연전 (스탯 배율 x1.15)</span>
+            </div>
+            <div class="meta-row">
+              <span>리더 (3라운드)</span>
+              <span style="text-align:right;"><a href="monsters.html?monster=thunder_dragon" class="badge rank-legendary">템페스트드래곤 EX</a> <a href="monsters.html?monster=red_dragon" class="badge rank-legendary">엘더레드드래곤 EX</a> <a href="monsters.html?monster=flame_dragon" class="badge rank-legendary">인페르노드래곤 EX</a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">결승(10라운드) 챔피언 파티</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=bone_dragon" class="badge rank-legendary">에이션트본드래곤</a> <a href="monsters.html?monster=nidhogg" class="badge rank-legendary">태고의니드호그 EX</a> <a href="monsters.html?monster=black_dragon" class="badge rank-legendary">블랙엘더드래곤 EX</a></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dungeon-card">
+          <div class="dungeon-banner" style="background-image: url('assets/dungeon/champ_master.png');">
+            <div class="dungeon-banner-info">
+              <div>
+                <span class="badge" style="margin-bottom:6px; background:rgba(0,0,0,0.65);">6코스 (최종장) · MASTER</span>
+                <h3>🏆 마스터 챔피언십</h3>
+              </div>
+              <span class="badge rank-legendary">💎 다이아 50개</span>
+            </div>
+          </div>
+          <div class="dungeon-body">
+            <div class="meta-row">
+              <span>적 기준 레벨 / 성급</span>
+              <strong>Lv.2,000 · ★10</strong>
+            </div>
+            <div class="meta-row">
+              <span>권장 전투력</span>
+              <strong>1,800,000</strong>
+            </div>
+            <div class="meta-row">
+              <span>진행 방식</span>
+              <span>3 vs 3 서바이벌 10연전 (스탯 배율 x1.25)</span>
+            </div>
+            <div class="meta-row">
+              <span>리더 (3라운드)</span>
+              <span style="text-align:right;"><a href="monsters.html?monster=nephilim" class="badge rank-legendary">고대네필림</a> <a href="monsters.html?monster=angel_of_death" class="badge rank-legendary">고대죽음의천사</a> <a href="monsters.html?monster=woman_angel" class="badge rank-legendary">대천사</a></span>
+            </div>
+            <div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">결승(10라운드) 챔피언 파티</div>
+              <div style="display:flex; flex-wrap:wrap; gap:5px;"><a href="monsters.html?monster=red_dragon" class="badge rank-legendary">엘더레드드래곤 EX</a> <a href="monsters.html?monster=nidhogg" class="badge rank-legendary">태고의니드호그 EX</a> <a href="monsters.html?monster=black_dragon" class="badge rank-legendary">블랙엘더드래곤 EX</a></div>
+            </div>
+          </div>
+        </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-title">MONSTERS · 게임 안내 사이트</div>
+        <p class="footer-desc">수집 · 진화 · 태그 · 리더 스킬 기반 전략 RPG 가이드 (등록 몬스터 149종)</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/dungeons-tabs.js" defer></script>
+</body>
+</html>
