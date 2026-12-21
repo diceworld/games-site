@@ -195,5 +195,79 @@ window.GAMES_CATALOG = [
       { label: '문파 백과', href: 'murim-manager/guilds.html', badge: '128' },
       { label: '탐험 모드', href: 'murim-manager/adventure.html', badge: '19' }
     ]
+  },
+  {
+    id: 'graze-storm',
+    title: 'GRAZE STORM',
+    subtitle: '그레이즈 스톰',
+    genre: '탄막 로그라이트 슈팅',
+    category: '슈팅',
+    status: 'live',
+    accent: '#38bdf8',
+    accentSoft: 'rgba(56, 189, 248, 0.16)',
+    cover: 'assets/thumbs/graze-storm.jpg',
+    coverPosition: 'center',
+    badgeIcon: 'assets/thumbs/graze-storm-icon.png',
+    badgeText: 'GS',
+    url: 'graze-storm/index.html',
+    tagline: '스칠수록 강해지는 세로형 탄막 로그라이트 슈팅',
+    description:
+      '적의 탄막을 종이 한 장 차이로 스쳐 지나가 반격 유도탄과 아드레날린 폭주를 이끌어내세요. 13종 플레이어 기체, 17종 레벨업 스킬 시너지, 50개 스테이지와 무한 영역·32종 보스 공략을 제공합니다.',
+    highlights: [
+      '그레이즈 반격 유도탄',
+      '레벨업 3택 로그라이트 빌드',
+      '13종 기체 & 격납고 영구 강화',
+      '50 스테이지 + 무한 시공'
+    ],
+    stats: [
+      { value: '13종', label: '플레이어 기체' },
+      { value: '17종', label: '레벨업 스킬' },
+      { value: '32종', label: '네임드 보스' }
+    ],
+    catalogEntries: 62, // 기체 13 + 스킬 17 + 보스 32
+    links: [
+      { label: '게임 소개', href: 'graze-storm/index.html' },
+      { label: '기체 도감', href: 'graze-storm/ships.html', badge: '13' },
+      { label: '스킬 & 강화', href: 'graze-storm/skills.html', badge: '17' },
+      { label: '스테이지 & 보스', href: 'graze-storm/stages.html', badge: '50+∞' }
+    ]
+  },
+  {
+    id: 'prism-chain',
+    title: 'Prism Chain',
+    subtitle: '프리즘 체인',
+    genre: '로그라이크 체인 퍼즐',
+    category: '퍼즐',
+    status: 'live',
+    accent: '#f472b6',
+    accentSoft: 'rgba(244, 114, 182, 0.16)',
+    cover: 'assets/thumbs/prism-chain.jpg',
+    coverPosition: 'center 42%',
+    badgeIcon: 'prism-chain/favicon.svg',
+    badgeText: 'PC',
+    url: 'prism-chain/index.html',
+    tagline: '한붓으로 엮고 고리로 터뜨리는 7×7 8방향 체인 퍼즐',
+    description:
+      '같은 색 젬을 상하좌우·대각선 8방향으로 연결해 터뜨리고, 4개 이상 닫힌 고리(루프)로 만능 프리즘을 생성하세요. 30초 턴 타이머, 8종 로그라이크 유물, 3종 보스전과 5종 테마팩 가이드를 제공합니다.',
+    highlights: [
+      '7×7 8방향 한붓그리기',
+      '닫힌 고리(루프) & 만능 프리즘',
+      '8종 로그라이크 유물 누적',
+      '30초 타이머 · 3종 보스전'
+    ],
+    stats: [
+      { value: '7×7', label: '8방향 보드' },
+      { value: '8종', label: '로그라이크 유물' },
+      { value: '5종', label: '커스텀 테마' }
+    ],
+    catalogEntries: 16, // 유물 8 + 보스 3 + 테마 5
+    links: [
+      { label: '게임 소개', href: 'prism-chain/index.html#overview' },
+      { label: '기본 규칙', href: 'prism-chain/index.html#rules' },
+      { label: '유물 도감', href: 'prism-chain/index.html#relics', badge: '8' },
+      { label: '보스전', href: 'prism-chain/index.html#bosses', badge: '3' },
+      { label: '테마팩', href: 'prism-chain/index.html#themes', badge: '5' },
+      { label: '공략 & FAQ', href: 'prism-chain/index.html#tips' }
+    ]
   }
 ];

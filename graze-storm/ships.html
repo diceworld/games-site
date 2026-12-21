@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>기체 도감 | GRAZE STORM</title>
+  <meta name="description" content="GRAZE STORM 13종 전투기 스펙, 고유 패시브 및 영구 강화 안내" />
+  <link rel="icon" type="image/png" href="./assets/store/icon.png" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="./index.html">
+        <img class="brand-icon" src="./assets/store/icon.png" alt="GRAZE STORM 아이콘" />
+        <span class="brand-text">GRAZE STORM</span>
+      </a>
+      <button class="mobile-menu-btn" type="button" data-menu-toggle aria-expanded="false">메뉴</button>
+      <nav class="main-nav" data-main-nav aria-label="주요 메뉴">
+          <a class="nav-link" href="./index.html">게임 소개</a>
+          <a class="nav-link active" href="./ships.html">기체 도감</a>
+          <a class="nav-link" href="./skills.html">스킬 &amp; 강화</a>
+          <a class="nav-link" href="./stages.html">스테이지 &amp; 보스</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+    <section class="page-banner">
+      <div>
+        <span class="eyebrow">SHIPS &amp; HANGAR</span>
+        <h1>기체 도감</h1>
+        <p>기본 요격기부터 최강 초시공 기체까지 총 13종의 전투기 스펙과 고유 패시브를 한눈에 비교할 수 있습니다. (패시브 보정이 반영된 실전 출격 수치 기준)</p>
+      </div>
+      <div class="banner-metrics">
+        <div class="banner-metric"><strong>13종</strong><span>전체 기체</span></div>
+        <div class="banner-metric"><strong>10종</strong><span>고유 패시브</span></div>
+        <div class="banner-metric"><strong>Lv.20</strong><span>영구 강화 최대</span></div>
+      </div>
+    </section>
+
+    <div data-ships-page>
+      <div class="toolbar">
+        <div class="filter-group" role="group" aria-label="기체 분류 필터">
+          <button type="button" class="filter-btn active" data-ship-filter="all">전체 (13)</button>
+          <button type="button" class="filter-btn" data-ship-filter="starter">기본 (1)</button>
+          <button type="button" class="filter-btn" data-ship-filter="gold">골드 구매 (8)</button>
+          <button type="button" class="filter-btn" data-ship-filter="iap">프리미엄 (4)</button>
+        </div>
+        <div class="toolbar-right">
+          <label class="toggle-label">
+            <input type="checkbox" data-max-upgrade-toggle />
+            <span>영구 강화 최대(Lv.20) 수치 보기</span>
+          </label>
+          <input type="search" class="search-input" data-ship-search placeholder="기체명, 패시브 검색..." aria-label="기체 검색" />
+        </div>
+      </div>
+
+      <div class="result-count" data-result-count>표시 중인 기체: 13 / 13종</div>
+
+      <section class="ships-grid">
+        
+      <article class="card ship-card" data-ship-card data-buy-type="starter" data-search="뱅가드-01 vanguard-01 균형 잡힌 표준 요격기 기본" style="--ship-glow:#06b6d4; --ship-glow-soft:#22d3ee33;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_vanguard.png" alt="뱅가드-01" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">뱅가드-01</h3>
+              <span class="badge badge-cyan">기본 기체</span>
+            </div>
+            <div class="ship-en">VANGUARD-01</div>
+          </div>
+        </div>
+        <p class="ship-desc">균형 잡힌 표준 요격기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="18" data-max-val="54" data-base-pct="9" data-max-pct="26">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:9%; background:linear-gradient(90deg, #22d3ee, #06b6d4);"></div></div>
+            <span class="stat-val" data-stat-val>18</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="30" data-max-val="90" data-base-pct="9" data-max-pct="26">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:9%; background:linear-gradient(90deg, #22d3ee, #06b6d4);"></div></div>
+            <span class="stat-val" data-stat-val>30</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="360" data-max-val="576" data-base-pct="50" data-max-pct="80">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:50%; background:linear-gradient(90deg, #22d3ee, #06b6d4);"></div></div>
+            <span class="stat-val" data-stat-val>360</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="5.2/s" data-max-val="9.36/s" data-base-pct="33" data-max-pct="59">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:33%; background:linear-gradient(90deg, #22d3ee, #06b6d4);"></div></div>
+            <span class="stat-val" data-stat-val>5.2/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="1" data-max-val="1" data-base-pct="25" data-max-pct="25">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:25%; background:linear-gradient(90deg, #22d3ee, #06b6d4);"></div></div>
+            <span class="stat-val" data-stat-val>1</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip passive-chip-none">고유 패시브 없음</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">기본</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="gold" data-search="에어로 요격기 aero interceptor 경량 고기동 정찰 전투기 1,800 g" style="--ship-glow:#0ea5e9; --ship-glow-soft:#38bdf833;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_aero.png" alt="에어로 요격기" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">에어로 요격기</h3>
+              <span class="badge badge-amber">골드 구매</span>
+            </div>
+            <div class="ship-en">AERO INTERCEPTOR</div>
+          </div>
+        </div>
+        <p class="ship-desc">경량 고기동 정찰 전투기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="21" data-max-val="63" data-base-pct="10" data-max-pct="31">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:10%; background:linear-gradient(90deg, #38bdf8, #0ea5e9);"></div></div>
+            <span class="stat-val" data-stat-val>21</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="35" data-max-val="105" data-base-pct="10" data-max-pct="30">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:10%; background:linear-gradient(90deg, #38bdf8, #0ea5e9);"></div></div>
+            <span class="stat-val" data-stat-val>35</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="380" data-max-val="608" data-base-pct="53" data-max-pct="84">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:53%; background:linear-gradient(90deg, #38bdf8, #0ea5e9);"></div></div>
+            <span class="stat-val" data-stat-val>380</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="5.5/s" data-max-val="9.9/s" data-base-pct="35" data-max-pct="63">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:35%; background:linear-gradient(90deg, #38bdf8, #0ea5e9);"></div></div>
+            <span class="stat-val" data-stat-val>5.5/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="1" data-max-val="1" data-base-pct="25" data-max-pct="25">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:25%; background:linear-gradient(90deg, #38bdf8, #0ea5e9);"></div></div>
+            <span class="stat-val" data-stat-val>1</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip passive-chip-none">고유 패시브 없음</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">1,800 G</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="gold" data-search="애저 팔콘 azure falcon 연사 속도에 특화된 고속 전투기 4,500 g 공속 +1단계 오버클럭 연사 기본 연사 속도 및 탄속 +5%" style="--ship-glow:#3b82f6; --ship-glow-soft:#60a5fa33;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_falcon.png" alt="애저 팔콘" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">애저 팔콘</h3>
+              <span class="badge badge-amber">골드 구매</span>
+            </div>
+            <div class="ship-en">AZURE FALCON</div>
+          </div>
+        </div>
+        <p class="ship-desc">연사 속도에 특화된 고속 전투기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="24" data-max-val="72" data-base-pct="12" data-max-pct="35">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:12%; background:linear-gradient(90deg, #60a5fa, #3b82f6);"></div></div>
+            <span class="stat-val" data-stat-val>24</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="40" data-max-val="120" data-base-pct="11" data-max-pct="34">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:11%; background:linear-gradient(90deg, #60a5fa, #3b82f6);"></div></div>
+            <span class="stat-val" data-stat-val>40</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="385" data-max-val="616" data-base-pct="53" data-max-pct="86">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:53%; background:linear-gradient(90deg, #60a5fa, #3b82f6);"></div></div>
+            <span class="stat-val" data-stat-val>385</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="5.88/s" data-max-val="10.58/s" data-base-pct="37" data-max-pct="67">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:37%; background:linear-gradient(90deg, #60a5fa, #3b82f6);"></div></div>
+            <span class="stat-val" data-stat-val>5.88/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="2" data-max-val="2" data-base-pct="50" data-max-pct="50">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:50%; background:linear-gradient(90deg, #60a5fa, #3b82f6);"></div></div>
+            <span class="stat-val" data-stat-val>2</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 연사 속도 및 탄속 +5%">공속 +1단계</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">4,500 G</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="gold" data-search="템페스트 바이퍼 tempest viper 고화력 돌파형 중전투기 9,500 g 공격력 +1단계 고에너지 코어 기본 공격력 +10% 증가" style="--ship-glow:#f97316; --ship-glow-soft:#fb923c33;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_viper.png" alt="템페스트 바이퍼" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">템페스트 바이퍼</h3>
+              <span class="badge badge-amber">골드 구매</span>
+            </div>
+            <div class="ship-en">TEMPEST VIPER</div>
+          </div>
+        </div>
+        <p class="ship-desc">고화력 돌파형 중전투기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="30" data-max-val="89" data-base-pct="15" data-max-pct="44">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:15%; background:linear-gradient(90deg, #fb923c, #f97316);"></div></div>
+            <span class="stat-val" data-stat-val>30</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="46" data-max-val="138" data-base-pct="13" data-max-pct="39">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:13%; background:linear-gradient(90deg, #fb923c, #f97316);"></div></div>
+            <span class="stat-val" data-stat-val>46</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="390" data-max-val="624" data-base-pct="54" data-max-pct="87">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:54%; background:linear-gradient(90deg, #fb923c, #f97316);"></div></div>
+            <span class="stat-val" data-stat-val>390</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="5.8/s" data-max-val="10.44/s" data-base-pct="37" data-max-pct="66">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:37%; background:linear-gradient(90deg, #fb923c, #f97316);"></div></div>
+            <span class="stat-val" data-stat-val>5.8/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="2" data-max-val="2" data-base-pct="50" data-max-pct="50">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:50%; background:linear-gradient(90deg, #fb923c, #f97316);"></div></div>
+            <span class="stat-val" data-stat-val>2</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 공격력 +10% 증가">공격력 +1단계</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">9,500 G</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="gold" data-search="타이탄 이지스 titan aegis 광역 자석 필드를 탑재한 장갑기 18,000 g 자석 +1단계 광역 자석 필드 xp 자석 범위 +20px (최대치 +20px 확장)" style="--ship-glow:#10b981; --ship-glow-soft:#34d39933;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_aegis.png" alt="타이탄 이지스" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">타이탄 이지스</h3>
+              <span class="badge badge-amber">골드 구매</span>
+            </div>
+            <div class="ship-en">TITAN AEGIS</div>
+          </div>
+        </div>
+        <p class="ship-desc">광역 자석 필드를 탑재한 장갑기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="32" data-max-val="96" data-base-pct="16" data-max-pct="47">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:16%; background:linear-gradient(90deg, #34d399, #10b981);"></div></div>
+            <span class="stat-val" data-stat-val>32</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="56" data-max-val="168" data-base-pct="16" data-max-pct="48">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:16%; background:linear-gradient(90deg, #34d399, #10b981);"></div></div>
+            <span class="stat-val" data-stat-val>56</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="392" data-max-val="627" data-base-pct="54" data-max-pct="87">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:54%; background:linear-gradient(90deg, #34d399, #10b981);"></div></div>
+            <span class="stat-val" data-stat-val>392</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="5.9/s" data-max-val="10.62/s" data-base-pct="37" data-max-pct="67">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:37%; background:linear-gradient(90deg, #34d399, #10b981);"></div></div>
+            <span class="stat-val" data-stat-val>5.9/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="2" data-max-val="2" data-base-pct="50" data-max-pct="50">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:50%; background:linear-gradient(90deg, #34d399, #10b981);"></div></div>
+            <span class="stat-val" data-stat-val>2</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="XP 자석 범위 +20px (최대치 +20px 확장)">자석 +1단계</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">18,000 G</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="gold" data-search="이클립스 리퍼 eclipse reaper 멀티샷 화력에 특화된 고속 암살기 32,000 g 멀티샷 +1 멀티샷 강화 기본 동시 발사 탄환 +1발 (최대치 +1발 확장)" style="--ship-glow:#8b5cf6; --ship-glow-soft:#a78bfa33;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_reaper.png" alt="이클립스 리퍼" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">이클립스 리퍼</h3>
+              <span class="badge badge-amber">골드 구매</span>
+            </div>
+            <div class="ship-en">ECLIPSE REAPER</div>
+          </div>
+        </div>
+        <p class="ship-desc">멀티샷 화력에 특화된 고속 암살기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="36" data-max-val="108" data-base-pct="18" data-max-pct="53">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:18%; background:linear-gradient(90deg, #a78bfa, #8b5cf6);"></div></div>
+            <span class="stat-val" data-stat-val>36</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="62" data-max-val="186" data-base-pct="18" data-max-pct="53">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:18%; background:linear-gradient(90deg, #a78bfa, #8b5cf6);"></div></div>
+            <span class="stat-val" data-stat-val>62</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="400" data-max-val="640" data-base-pct="56" data-max-pct="89">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:56%; background:linear-gradient(90deg, #a78bfa, #8b5cf6);"></div></div>
+            <span class="stat-val" data-stat-val>400</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="6.1/s" data-max-val="10.98/s" data-base-pct="39" data-max-pct="69">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:39%; background:linear-gradient(90deg, #a78bfa, #8b5cf6);"></div></div>
+            <span class="stat-val" data-stat-val>6.1/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="3" data-max-val="3" data-base-pct="75" data-max-pct="75">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:75%; background:linear-gradient(90deg, #a78bfa, #8b5cf6);"></div></div>
+            <span class="stat-val" data-stat-val>3</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 동시 발사 탄환 +1발 (최대치 +1발 확장)">멀티샷 +1</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">32,000 G</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="gold" data-search="하이페리온 노바 hyperion nova 멀티샷과 넓은 회피 반경의 에너지 전투기 55,000 g 멀티샷 +1 멀티샷 강화 기본 동시 발사 탄환 +1발 (최대치 +1발 확장) 그레이즈 수치 +1단계 확장 회피 센서 그레이즈 감지 반경 +16% &amp; 회피 보너스 +15%" style="--ship-glow:#e11d48; --ship-glow-soft:#f43f5e33;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_nova.png" alt="하이페리온 노바" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">하이페리온 노바</h3>
+              <span class="badge badge-amber">골드 구매</span>
+            </div>
+            <div class="ship-en">HYPERION NOVA</div>
+          </div>
+        </div>
+        <p class="ship-desc">멀티샷과 넓은 회피 반경의 에너지 전투기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="41" data-max-val="123" data-base-pct="20" data-max-pct="60">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:20%; background:linear-gradient(90deg, #f43f5e, #e11d48);"></div></div>
+            <span class="stat-val" data-stat-val>41</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="69" data-max-val="207" data-base-pct="20" data-max-pct="59">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:20%; background:linear-gradient(90deg, #f43f5e, #e11d48);"></div></div>
+            <span class="stat-val" data-stat-val>69</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="405" data-max-val="648" data-base-pct="56" data-max-pct="90">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:56%; background:linear-gradient(90deg, #f43f5e, #e11d48);"></div></div>
+            <span class="stat-val" data-stat-val>405</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="6.3/s" data-max-val="11.34/s" data-base-pct="40" data-max-pct="72">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:40%; background:linear-gradient(90deg, #f43f5e, #e11d48);"></div></div>
+            <span class="stat-val" data-stat-val>6.3/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="3" data-max-val="3" data-base-pct="75" data-max-pct="75">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:75%; background:linear-gradient(90deg, #f43f5e, #e11d48);"></div></div>
+            <span class="stat-val" data-stat-val>3</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 동시 발사 탄환 +1발 (최대치 +1발 확장)">멀티샷 +1</span><span class="passive-chip" title="그레이즈 감지 반경 +16% &amp; 회피 보너스 +15%">그레이즈 수치 +1단계</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">55,000 G</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="gold" data-search="제니스 발키리 zenith valkyrie 멀티샷과 고속 기동을 갖춘 궤도 결전용 전략 전투기 90,000 g 멀티샷 +1 멀티샷 강화 기본 동시 발사 탄환 +1발 (최대치 +1발 확장) 반응속도 +1단계 고속 기동 스러스터 이동 속도 및 기동 반응성 +8%" style="--ship-glow:#eab308; --ship-glow-soft:#facc1533;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_zenith.png" alt="제니스 발키리" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">제니스 발키리</h3>
+              <span class="badge badge-amber">골드 구매</span>
+            </div>
+            <div class="ship-en">ZENITH VALKYRIE</div>
+          </div>
+        </div>
+        <p class="ship-desc">멀티샷과 고속 기동을 갖춘 궤도 결전용 전략 전투기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="46" data-max-val="138" data-base-pct="23" data-max-pct="68">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:23%; background:linear-gradient(90deg, #facc15, #eab308);"></div></div>
+            <span class="stat-val" data-stat-val>46</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="78" data-max-val="234" data-base-pct="22" data-max-pct="67">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:22%; background:linear-gradient(90deg, #facc15, #eab308);"></div></div>
+            <span class="stat-val" data-stat-val>78</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="445" data-max-val="712" data-base-pct="62" data-max-pct="99">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:62%; background:linear-gradient(90deg, #facc15, #eab308);"></div></div>
+            <span class="stat-val" data-stat-val>445</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="6.5/s" data-max-val="11.7/s" data-base-pct="41" data-max-pct="74">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:41%; background:linear-gradient(90deg, #facc15, #eab308);"></div></div>
+            <span class="stat-val" data-stat-val>6.5/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="3" data-max-val="3" data-base-pct="75" data-max-pct="75">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:75%; background:linear-gradient(90deg, #facc15, #eab308);"></div></div>
+            <span class="stat-val" data-stat-val>3</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 동시 발사 탄환 +1발 (최대치 +1발 확장)">멀티샷 +1</span><span class="passive-chip" title="이동 속도 및 기동 반응성 +8%">반응속도 +1단계</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">90,000 G</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="gold" data-search="아스트랄 소버린 astral sovereign 멀티샷 +2와 유도 미사일을 기본 탑재한 최강 골드 기체 200,000 g 멀티샷 +2 멀티샷 강화 ii 기본 동시 발사 탄환 +2발 (최대치 +2발 확장) 유도탄 +1 내장 유도 미사일 출격 시 유도 미사일 +1발 기본 탑재 (최대치 +1발 확장)" style="--ship-glow:#d946ef; --ship-glow-soft:#e879f933;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_sovereign.png" alt="아스트랄 소버린" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">아스트랄 소버린</h3>
+              <span class="badge badge-amber">골드 구매</span>
+            </div>
+            <div class="ship-en">ASTRAL SOVEREIGN</div>
+          </div>
+        </div>
+        <p class="ship-desc">멀티샷 +2와 유도 미사일을 기본 탑재한 최강 골드 기체</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="52" data-max-val="156" data-base-pct="25" data-max-pct="76">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:25%; background:linear-gradient(90deg, #e879f9, #d946ef);"></div></div>
+            <span class="stat-val" data-stat-val>52</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="90" data-max-val="270" data-base-pct="26" data-max-pct="77">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:26%; background:linear-gradient(90deg, #e879f9, #d946ef);"></div></div>
+            <span class="stat-val" data-stat-val>90</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="420" data-max-val="672" data-base-pct="58" data-max-pct="93">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:58%; background:linear-gradient(90deg, #e879f9, #d946ef);"></div></div>
+            <span class="stat-val" data-stat-val>420</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="6.8/s" data-max-val="12.24/s" data-base-pct="43" data-max-pct="77">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:43%; background:linear-gradient(90deg, #e879f9, #d946ef);"></div></div>
+            <span class="stat-val" data-stat-val>6.8/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="3" data-max-val="3" data-base-pct="75" data-max-pct="75">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:75%; background:linear-gradient(90deg, #e879f9, #d946ef);"></div></div>
+            <span class="stat-val" data-stat-val>3</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 동시 발사 탄환 +2발 (최대치 +2발 확장)">멀티샷 +2</span><span class="passive-chip" title="출격 시 유도 미사일 +1발 기본 탑재 (최대치 +1발 확장)">유도탄 +1</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">200,000 G</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="iap" data-search="솔라 발키리 solar valkyrie 멀티샷·고속 연사·반격 탄두 강화 프리미엄 기체 ₩1,000 멀티샷 +1 멀티샷 강화 기본 동시 발사 탄환 +1발 (최대치 +1발 확장) 그레이즈 화력 +1단계 고출력 반격 탄두 그레이즈 반격 유도탄 공격력 +25% (최대치 +25% 확장) 공속 +1단계 오버클럭 연사 기본 연사 속도 및 탄속 +5%" style="--ship-glow:#f59e0b; --ship-glow-soft:#fbbf2433;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_solar_valkyrie.png" alt="솔라 발키리" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">솔라 발키리</h3>
+              <span class="badge badge-violet">프리미엄</span>
+            </div>
+            <div class="ship-en">SOLAR VALKYRIE</div>
+          </div>
+        </div>
+        <p class="ship-desc">멀티샷·고속 연사·반격 탄두 강화 프리미엄 기체</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="29" data-max-val="87" data-base-pct="14" data-max-pct="43">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:14%; background:linear-gradient(90deg, #fbbf24, #f59e0b);"></div></div>
+            <span class="stat-val" data-stat-val>29</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="49" data-max-val="147" data-base-pct="14" data-max-pct="42">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:14%; background:linear-gradient(90deg, #fbbf24, #f59e0b);"></div></div>
+            <span class="stat-val" data-stat-val>49</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="393" data-max-val="629" data-base-pct="55" data-max-pct="87">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:55%; background:linear-gradient(90deg, #fbbf24, #f59e0b);"></div></div>
+            <span class="stat-val" data-stat-val>393</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="6.2/s" data-max-val="11.15/s" data-base-pct="39" data-max-pct="70">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:39%; background:linear-gradient(90deg, #fbbf24, #f59e0b);"></div></div>
+            <span class="stat-val" data-stat-val>6.2/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="2" data-max-val="2" data-base-pct="50" data-max-pct="50">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:50%; background:linear-gradient(90deg, #fbbf24, #f59e0b);"></div></div>
+            <span class="stat-val" data-stat-val>2</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 동시 발사 탄환 +1발 (최대치 +1발 확장)">멀티샷 +1</span><span class="passive-chip" title="그레이즈 반격 유도탄 공격력 +25% (최대치 +25% 확장)">그레이즈 화력 +1단계</span><span class="passive-chip" title="기본 연사 속도 및 탄속 +5%">공속 +1단계</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">₩1,000</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="iap" data-search="보이드 팬텀 void phantom 멀티샷·고기동·다연장 그레이즈 반격탄이 결합된 스텔스기 ₩2,900 멀티샷 +1 멀티샷 강화 기본 동시 발사 탄환 +1발 (최대치 +1발 확장) 그레이즈 탄 +1 다연장 반격 포드 그레이즈 반격 유도탄 +1발 추가 발사 반응속도 +1단계 고속 기동 스러스터 이동 속도 및 기동 반응성 +8%" style="--ship-glow:#6366f1; --ship-glow-soft:#818cf833;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_void_phantom.png" alt="보이드 팬텀" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">보이드 팬텀</h3>
+              <span class="badge badge-violet">프리미엄</span>
+            </div>
+            <div class="ship-en">VOID PHANTOM</div>
+          </div>
+        </div>
+        <p class="ship-desc">멀티샷·고기동·다연장 그레이즈 반격탄이 결합된 스텔스기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="43" data-max-val="129" data-base-pct="21" data-max-pct="63">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:21%; background:linear-gradient(90deg, #818cf8, #6366f1);"></div></div>
+            <span class="stat-val" data-stat-val>43</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="71" data-max-val="213" data-base-pct="20" data-max-pct="61">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:20%; background:linear-gradient(90deg, #818cf8, #6366f1);"></div></div>
+            <span class="stat-val" data-stat-val>71</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="442" data-max-val="706" data-base-pct="61" data-max-pct="98">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:61%; background:linear-gradient(90deg, #818cf8, #6366f1);"></div></div>
+            <span class="stat-val" data-stat-val>442</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="6.4/s" data-max-val="11.52/s" data-base-pct="40" data-max-pct="73">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:40%; background:linear-gradient(90deg, #818cf8, #6366f1);"></div></div>
+            <span class="stat-val" data-stat-val>6.4/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="3" data-max-val="3" data-base-pct="75" data-max-pct="75">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:75%; background:linear-gradient(90deg, #818cf8, #6366f1);"></div></div>
+            <span class="stat-val" data-stat-val>3</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 동시 발사 탄환 +1발 (최대치 +1발 확장)">멀티샷 +1</span><span class="passive-chip" title="그레이즈 반격 유도탄 +1발 추가 발사">그레이즈 탄 +1</span><span class="passive-chip" title="이동 속도 및 기동 반응성 +8%">반응속도 +1단계</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">₩2,900</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="iap" data-search="오메가 세라프 omega seraph 멀티샷 +2·유도탄·연사가 강화된 신화급 전투기 ₩5,900 멀티샷 +2 멀티샷 강화 ii 기본 동시 발사 탄환 +2발 (최대치 +2발 확장) 유도탄 +1 내장 유도 미사일 출격 시 유도 미사일 +1발 기본 탑재 (최대치 +1발 확장) 공속 +1단계 오버클럭 연사 기본 연사 속도 및 탄속 +5%" style="--ship-glow:#14b8a6; --ship-glow-soft:#2dd4bf33;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_omega_seraph.png" alt="오메가 세라프" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">오메가 세라프</h3>
+              <span class="badge badge-violet">프리미엄</span>
+            </div>
+            <div class="ship-en">OMEGA SERAPH</div>
+          </div>
+        </div>
+        <p class="ship-desc">멀티샷 +2·유도탄·연사가 강화된 신화급 전투기</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="57" data-max-val="171" data-base-pct="28" data-max-pct="84">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:28%; background:linear-gradient(90deg, #2dd4bf, #14b8a6);"></div></div>
+            <span class="stat-val" data-stat-val>57</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="99" data-max-val="297" data-base-pct="28" data-max-pct="85">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:28%; background:linear-gradient(90deg, #2dd4bf, #14b8a6);"></div></div>
+            <span class="stat-val" data-stat-val>99</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="430" data-max-val="688" data-base-pct="60" data-max-pct="96">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:60%; background:linear-gradient(90deg, #2dd4bf, #14b8a6);"></div></div>
+            <span class="stat-val" data-stat-val>430</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="7.88/s" data-max-val="14.18/s" data-base-pct="50" data-max-pct="90">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:50%; background:linear-gradient(90deg, #2dd4bf, #14b8a6);"></div></div>
+            <span class="stat-val" data-stat-val>7.88/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="3" data-max-val="3" data-base-pct="75" data-max-pct="75">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:75%; background:linear-gradient(90deg, #2dd4bf, #14b8a6);"></div></div>
+            <span class="stat-val" data-stat-val>3</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 동시 발사 탄환 +2발 (최대치 +2발 확장)">멀티샷 +2</span><span class="passive-chip" title="출격 시 유도 미사일 +1발 기본 탑재 (최대치 +1발 확장)">유도탄 +1</span><span class="passive-chip" title="기본 연사 속도 및 탄속 +5%">공속 +1단계</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">₩5,900</span>
+        </div>
+      </article>
+      <article class="card ship-card" data-ship-card data-buy-type="iap" data-search="제네시스 크로노스 genesis chronos 멀티샷 +2 포함 5대 패시브를 품은 궁극의 초시공 기체 ₩9,900 멀티샷 +2 멀티샷 강화 ii 기본 동시 발사 탄환 +2발 (최대치 +2발 확장) 유도탄 +1 내장 유도 미사일 출격 시 유도 미사일 +1발 기본 탑재 (최대치 +1발 확장) 자석 +1단계 광역 자석 필드 xp 자석 범위 +20px (최대치 +20px 확장) 그레이즈 화력 +1단계 고출력 반격 탄두 그레이즈 반격 유도탄 공격력 +25% (최대치 +25% 확장) 그레이즈 탄 +1 다연장 반격 포드 그레이즈 반격 유도탄 +1발 추가 발사" style="--ship-glow:#ec4899; --ship-glow-soft:#f472b633;">
+        <div class="ship-card-top">
+          <div class="ship-sprite-wrap">
+            <img src="./assets/sprites/player_ship_genesis_chronos.png" alt="제네시스 크로노스" loading="lazy" />
+          </div>
+          <div class="ship-meta">
+            <div class="ship-title-row">
+              <h3 class="ship-name">제네시스 크로노스</h3>
+              <span class="badge badge-violet">프리미엄</span>
+            </div>
+            <div class="ship-en">GENESIS CHRONOS</div>
+          </div>
+        </div>
+        <p class="ship-desc">멀티샷 +2 포함 5대 패시브를 품은 궁극의 초시공 기체</p>
+        <div class="stat-list">
+          
+          <div class="stat-row" data-stat-row data-base-val="68" data-max-val="204" data-base-pct="33" data-max-pct="100">
+            <span class="stat-label">공격력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:33%; background:linear-gradient(90deg, #f472b6, #ec4899);"></div></div>
+            <span class="stat-val" data-stat-val>68</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="117" data-max-val="351" data-base-pct="33" data-max-pct="100">
+            <span class="stat-label">최대 체력</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:33%; background:linear-gradient(90deg, #f472b6, #ec4899);"></div></div>
+            <span class="stat-val" data-stat-val>117</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="450" data-max-val="720" data-base-pct="63" data-max-pct="100">
+            <span class="stat-label">이동 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:63%; background:linear-gradient(90deg, #f472b6, #ec4899);"></div></div>
+            <span class="stat-val" data-stat-val>450</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="8.8/s" data-max-val="15.84/s" data-base-pct="56" data-max-pct="100">
+            <span class="stat-label">연사 속도</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:56%; background:linear-gradient(90deg, #f472b6, #ec4899);"></div></div>
+            <span class="stat-val" data-stat-val>8.8/s</span>
+          </div>
+          <div class="stat-row" data-stat-row data-base-val="4" data-max-val="4" data-base-pct="100" data-max-pct="100">
+            <span class="stat-label">최대 실드</span>
+            <div class="stat-bar-bg"><div class="stat-bar-fill" data-stat-bar style="width:100%; background:linear-gradient(90deg, #f472b6, #ec4899);"></div></div>
+            <span class="stat-val" data-stat-val>4</span>
+          </div>
+        </div>
+        <div class="passive-chips">
+          <span class="passive-chip" title="기본 동시 발사 탄환 +2발 (최대치 +2발 확장)">멀티샷 +2</span><span class="passive-chip" title="출격 시 유도 미사일 +1발 기본 탑재 (최대치 +1발 확장)">유도탄 +1</span><span class="passive-chip" title="XP 자석 범위 +20px (최대치 +20px 확장)">자석 +1단계</span><span class="passive-chip" title="그레이즈 반격 유도탄 공격력 +25% (최대치 +25% 확장)">그레이즈 화력 +1단계</span><span class="passive-chip" title="그레이즈 반격 유도탄 +1발 추가 발사">그레이즈 탄 +1</span>
+        </div>
+        <div class="ship-footer">
+          <span>획득 방법</span>
+          <span class="ship-price">₩9,900</span>
+        </div>
+      </article>
+      </section>
+      <div class="empty-state" data-empty-state>검색 조건에 일치하는 기체가 없습니다.</div>
+    </div>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">기체 고유 패시브 도감 (10종)</h2>
+          <p class="section-desc">기체가 기본 탑재한 패시브는 출격 즉시 적용되며, 일부 패시브는 인게임 레벨업 최대치까지 함께 확장해 줍니다.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">멀티샷 강화</h3>
+          <span class="badge badge-cyan">멀티샷 +1</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">기본 동시 발사 탄환 +1발 (최대치 +1발 확장)</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">이클립스 리퍼, 하이페리온 노바, 제니스 발키리, 솔라 발키리, 보이드 팬텀</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">멀티샷 강화 II</h3>
+          <span class="badge badge-cyan">멀티샷 +2</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">기본 동시 발사 탄환 +2발 (최대치 +2발 확장)</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">아스트랄 소버린, 오메가 세라프, 제네시스 크로노스</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">내장 유도 미사일</h3>
+          <span class="badge badge-cyan">유도탄 +1</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">출격 시 유도 미사일 +1발 기본 탑재 (최대치 +1발 확장)</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">아스트랄 소버린, 오메가 세라프, 제네시스 크로노스</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">광역 자석 필드</h3>
+          <span class="badge badge-cyan">자석 +1단계</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">XP 자석 범위 +20px (최대치 +20px 확장)</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">타이탄 이지스, 제네시스 크로노스</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">고출력 반격 탄두</h3>
+          <span class="badge badge-cyan">그레이즈 화력 +1단계</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">그레이즈 반격 유도탄 공격력 +25% (최대치 +25% 확장)</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">솔라 발키리, 제네시스 크로노스</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">오버클럭 연사</h3>
+          <span class="badge badge-cyan">공속 +1단계</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">기본 연사 속도 및 탄속 +5%</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">애저 팔콘, 솔라 발키리, 오메가 세라프</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">고에너지 코어</h3>
+          <span class="badge badge-cyan">공격력 +1단계</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">기본 공격력 +10% 증가</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">템페스트 바이퍼</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">고속 기동 스러스터</h3>
+          <span class="badge badge-cyan">반응속도 +1단계</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">이동 속도 및 기동 반응성 +8%</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">제니스 발키리, 보이드 팬텀</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">확장 회피 센서</h3>
+          <span class="badge badge-cyan">그레이즈 수치 +1단계</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">그레이즈 감지 반경 +16% &amp; 회피 보너스 +15%</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">하이페리온 노바</span>
+        </div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:1.02rem;">다연장 반격 포드</h3>
+          <span class="badge badge-cyan">그레이즈 탄 +1</span>
+        </div>
+        <p style="margin:10px 0 12px; color:var(--text-secondary); font-size:0.9rem;">그레이즈 반격 유도탄 +1발 추가 발사</p>
+        <div style="font-size:0.8rem; color:var(--text-muted);">
+          보유 기체: <span style="color:#cbd5e1;">보이드 팬텀, 제네시스 크로노스</span>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">격납고 영구 강화 시스템</h2>
+          <p class="section-desc">전투로 획득한 골드를 사용해 각 기체별로 4종의 핵심 스탯을 최대 Lv.20까지 영구 강화할 수 있습니다.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>강화 항목</th>
+              <th>레벨당 효과</th>
+              <th>최대 강화</th>
+              <th>골드 비용 공식</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+      <tr>
+        <td><strong>기본 공격력</strong></td>
+        <td>레벨당 기본 공격력 +10%</td>
+        <td>Lv.20 (최대 +200%)</td>
+        <td>기체 기준가 × (6% + 현재Lv × 3%)</td>
+      </tr>
+      <tr>
+        <td><strong>최대 체력</strong></td>
+        <td>레벨당 최대 체력 +10%</td>
+        <td>Lv.20 (최대 +200%)</td>
+        <td>기체 기준가 × (5% + 현재Lv × 2.5%)</td>
+      </tr>
+      <tr>
+        <td><strong>이동 속도</strong></td>
+        <td>레벨당 이동 속도 +3%</td>
+        <td>Lv.20 (최대 +60%)</td>
+        <td>기체 기준가 × (5.5% + 현재Lv × 2.5%)</td>
+      </tr>
+      <tr>
+        <td><strong>연사 속도</strong></td>
+        <td>레벨당 연사 속도 +4%</td>
+        <td>Lv.20 (최대 +80%)</td>
+        <td>기체 기준가 × (6.5% + 현재Lv × 3%)</td>
+      </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong style="color:#e2e8f0; letter-spacing:0.04em;">GRAZE STORM</strong>
+        <span> — 세로형 탄막 로그라이트 슈팅 게임 가이드</span>
+      </div>
+      <div class="footer-links">
+          <a href="./index.html">게임 소개</a>
+          <a href="./ships.html">기체 도감</a>
+          <a href="./skills.html">스킬 &amp; 강화</a>
+          <a href="./stages.html">스테이지 &amp; 보스</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

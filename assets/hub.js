@@ -5,7 +5,7 @@
   const games = Array.isArray(window.GAMES_CATALOG) ? window.GAMES_CATALOG : [];
 
   const STATUS_LABELS = {
-    live: { text: '운영 중', cls: '' },
+    live: null,
     new: { text: 'NEW', cls: 'is-new' },
     updating: { text: '업데이트 중', cls: 'is-new' },
     'coming-soon': { text: '준비 중', cls: 'is-coming-soon' }
@@ -223,7 +223,12 @@
 
   function renderGameCard(game, index) {
     const title = String(game.title || '게임 가이드');
-    const statusInfo = STATUS_LABELS[game.status] || STATUS_LABELS.live;
+    const statusInfo = Object.prototype.hasOwnProperty.call(STATUS_LABELS, game.status)
+      ? STATUS_LABELS[game.status]
+      : null;
+    const statusPillHtml = statusInfo
+      ? `<span class="status-pill ${statusInfo.cls}">${escapeHtml(statusInfo.text)}</span>`
+      : '';
     const isComingSoon = game.status === 'coming-soon';
     const accent = safeColor(game.accent, '#eab958');
     const accentSoft = safeColor(game.accentSoft, 'rgba(234, 185, 88, 0.16)');
@@ -293,7 +298,7 @@
           <div class="game-cover-scrim" aria-hidden="true"></div>
           <div class="game-cover-top">
             <span class="genre-pill">${escapeHtml(game.genre || game.category || '')}</span>
-            <span class="status-pill ${statusInfo.cls}">${escapeHtml(statusInfo.text)}</span>
+            ${statusPillHtml}
           </div>
           <div class="game-cover-identity">
             <div class="game-badge">${badgeInner}</div>

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>스킬 &amp; 강화 | GRAZE STORM</title>
+  <meta name="description" content="GRAZE STORM 17종 로그라이트 레벨업 스킬 및 추천 시너지 빌드" />
+  <link rel="icon" type="image/png" href="./assets/store/icon.png" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="./index.html">
+        <img class="brand-icon" src="./assets/store/icon.png" alt="GRAZE STORM 아이콘" />
+        <span class="brand-text">GRAZE STORM</span>
+      </a>
+      <button class="mobile-menu-btn" type="button" data-menu-toggle aria-expanded="false">메뉴</button>
+      <nav class="main-nav" data-main-nav aria-label="주요 메뉴">
+          <a class="nav-link" href="./index.html">게임 소개</a>
+          <a class="nav-link" href="./ships.html">기체 도감</a>
+          <a class="nav-link active" href="./skills.html">스킬 &amp; 강화</a>
+          <a class="nav-link" href="./stages.html">스테이지 &amp; 보스</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+    <section class="page-banner">
+      <div>
+        <span class="eyebrow">ROGUELITE UPGRADES</span>
+        <h1>스킬 &amp; 강화 도감</h1>
+        <p>전투 중 레벨업 시 등장하는 17종의 로그라이트 스킬 정보입니다. 각 카드의 슬라이더를 움직여 최대 랭크까지의 누적 효과를 바로 확인할 수 있습니다.</p>
+      </div>
+      <div class="banner-metrics">
+        <div class="banner-metric"><strong>6</strong><span>COMMON</span></div>
+        <div class="banner-metric"><strong style="color:var(--violet);">6</strong><span>RARE</span></div>
+        <div class="banner-metric"><strong style="color:var(--amber);">5</strong><span>EPIC</span></div>
+      </div>
+    </section>
+
+    <div data-skills-page>
+      <div class="toolbar">
+        <div class="filter-group" role="group" aria-label="스킬 등급 필터">
+          <button type="button" class="filter-btn active" data-rarity-filter="all">전체 등급</button>
+          <button type="button" class="filter-btn" data-rarity-filter="common">COMMON (6)</button>
+          <button type="button" class="filter-btn" data-rarity-filter="rare">RARE (6)</button>
+          <button type="button" class="filter-btn" data-rarity-filter="epic">EPIC (5)</button>
+        </div>
+        <div class="toolbar-right">
+          <div class="filter-group" role="group" aria-label="스킬 분류 필터">
+            <button type="button" class="filter-btn active" data-cat-filter="all">전체 분류</button>
+            <button type="button" class="filter-btn" data-cat-filter="graze">그레이즈</button>
+            <button type="button" class="filter-btn" data-cat-filter="offense">화력</button>
+            <button type="button" class="filter-btn" data-cat-filter="utility">생존·기동</button>
+          </div>
+          <input type="search" class="search-input" data-skill-search placeholder="스킬명, 효과 검색..." aria-label="스킬 검색" />
+        </div>
+      </div>
+
+      <div class="result-count" data-result-count>표시 중인 스킬: 17 / 17종</div>
+
+      <section class="skills-grid">
+        
+      <article class="card skill-card rarity-epic" data-skill-card data-rarity="epic" data-category="graze" data-search="그레이즈 포탄 증폭 counter volley 그레이즈 반격 유도탄 +1발 추가 발사 epic 그레이즈" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 그레이즈 반격 유도탄 +1발 추가&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 그레이즈 반격 유도탄 +2발 추가&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 그레이즈 반격 유도탄 +3발 추가&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 그레이즈 반격 유도탄 +4발 추가&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 그레이즈 반격 유도탄 +5발 추가&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">그레이즈 포탄 증폭</h3>
+            <div class="skill-sub">COUNTER VOLLEY</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-amber">EPIC</span>
+            <span class="badge">그레이즈</span>
+          </div>
+        </div>
+        <p class="skill-desc">그레이즈 반격 유도탄 +1발 추가 발사</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 5</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="5" value="1" aria-label="그레이즈 포탄 증폭 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 그레이즈 반격 유도탄 +1발 추가</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-rare" data-skill-card data-rarity="rare" data-category="graze" data-search="그레이즈 탄두 강화 counter warhead 그레이즈 반격 유도탄 공격력 +25% 증가 rare 그레이즈" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 그레이즈 반격탄 공격력 +25%&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 그레이즈 반격탄 공격력 +50%&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 그레이즈 반격탄 공격력 +75%&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 그레이즈 반격탄 공격력 +100%&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 그레이즈 반격탄 공격력 +125%&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: 그레이즈 반격탄 공격력 +150%&quot;},{&quot;rank&quot;:7,&quot;text&quot;:&quot;Lv.7 누적: 그레이즈 반격탄 공격력 +175%&quot;},{&quot;rank&quot;:8,&quot;text&quot;:&quot;Lv.8 누적: 그레이즈 반격탄 공격력 +200%&quot;},{&quot;rank&quot;:9,&quot;text&quot;:&quot;Lv.9 누적: 그레이즈 반격탄 공격력 +225%&quot;},{&quot;rank&quot;:10,&quot;text&quot;:&quot;Lv.10 누적: 그레이즈 반격탄 공격력 +250%&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">그레이즈 탄두 강화</h3>
+            <div class="skill-sub">COUNTER WARHEAD</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-violet">RARE</span>
+            <span class="badge">그레이즈</span>
+          </div>
+        </div>
+        <p class="skill-desc">그레이즈 반격 유도탄 공격력 +25% 증가</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 10</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="10" value="1" aria-label="그레이즈 탄두 강화 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 그레이즈 반격탄 공격력 +25%</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-rare" data-skill-card data-rarity="rare" data-category="graze" data-search="자기장 회피 센서 graze field 그레이즈 감지 반경 +16% &amp; 회피 보너스 점수/xp +15% rare 그레이즈" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 감지 반경 +16%, 회피 보너스 +15%&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 감지 반경 +35%, 회피 보너스 +30%&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 감지 반경 +56%, 회피 보너스 +45%&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 감지 반경 +81%, 회피 보너스 +60%&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 감지 반경 +110%, 회피 보너스 +75%&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">자기장 회피 센서</h3>
+            <div class="skill-sub">GRAZE FIELD</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-violet">RARE</span>
+            <span class="badge">그레이즈</span>
+          </div>
+        </div>
+        <p class="skill-desc">그레이즈 감지 반경 +16% &amp; 회피 보너스 점수/XP +15%</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 5</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="5" value="1" aria-label="자기장 회피 센서 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 감지 반경 +16%, 회피 보너스 +15%</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-epic" data-skill-card data-rarity="epic" data-category="graze" data-search="위험 감수 오버클럭 adrenaline graze 그레이즈 5회마다 연사 속도 +35% 폭주 (지속시간 강화) epic 그레이즈" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 그레이즈 5회마다 2.5초간 연사 +35%&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 그레이즈 5회마다 3.0초간 연사 +35%&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 그레이즈 5회마다 3.5초간 연사 +35%&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 그레이즈 5회마다 4.0초간 연사 +35%&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 그레이즈 5회마다 4.5초간 연사 +35%&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">위험 감수 오버클럭</h3>
+            <div class="skill-sub">ADRENALINE GRAZE</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-amber">EPIC</span>
+            <span class="badge">그레이즈</span>
+          </div>
+        </div>
+        <p class="skill-desc">그레이즈 5회마다 연사 속도 +35% 폭주 (지속시간 강화)</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 5</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="5" value="1" aria-label="위험 감수 오버클럭 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 그레이즈 5회마다 2.5초간 연사 +35%</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-epic" data-skill-card data-rarity="epic" data-category="offense" data-search="멀티 샷 multi-shot 동시 발사 탄환 수 +1 (부채꼴 확산) epic 화력" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 동시 발사 탄환 +1발 추가&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 동시 발사 탄환 +2발 추가&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 동시 발사 탄환 +3발 추가&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 동시 발사 탄환 +4발 추가&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 동시 발사 탄환 +5발 추가&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">멀티 샷</h3>
+            <div class="skill-sub">MULTI-SHOT</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-amber">EPIC</span>
+            <span class="badge">화력</span>
+          </div>
+        </div>
+        <p class="skill-desc">동시 발사 탄환 수 +1 (부채꼴 확산)</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 5</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="5" value="1" aria-label="멀티 샷 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 동시 발사 탄환 +1발 추가</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-common" data-skill-card data-rarity="common" data-category="offense" data-search="고속 연사 rapid fire 공격 속도 +5%, 탄속 +5% common 화력" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 공격 속도 +5%, 탄속 +5%&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 공격 속도 +10%, 탄속 +10%&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 공격 속도 +16%, 탄속 +16%&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 공격 속도 +22%, 탄속 +22%&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 공격 속도 +28%, 탄속 +28%&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: 공격 속도 +34%, 탄속 +34%&quot;},{&quot;rank&quot;:7,&quot;text&quot;:&quot;Lv.7 누적: 공격 속도 +41%, 탄속 +41%&quot;},{&quot;rank&quot;:8,&quot;text&quot;:&quot;Lv.8 누적: 공격 속도 +48%, 탄속 +48%&quot;},{&quot;rank&quot;:9,&quot;text&quot;:&quot;Lv.9 누적: 공격 속도 +55%, 탄속 +55%&quot;},{&quot;rank&quot;:10,&quot;text&quot;:&quot;Lv.10 누적: 공격 속도 +63%, 탄속 +63%&quot;},{&quot;rank&quot;:11,&quot;text&quot;:&quot;Lv.11 누적: 공격 속도 +71%, 탄속 +71%&quot;},{&quot;rank&quot;:12,&quot;text&quot;:&quot;Lv.12 누적: 공격 속도 +80%, 탄속 +80%&quot;},{&quot;rank&quot;:13,&quot;text&quot;:&quot;Lv.13 누적: 공격 속도 +89%, 탄속 +89%&quot;},{&quot;rank&quot;:14,&quot;text&quot;:&quot;Lv.14 누적: 공격 속도 +98%, 탄속 +98%&quot;},{&quot;rank&quot;:15,&quot;text&quot;:&quot;Lv.15 누적: 공격 속도 +108%, 탄속 +108%&quot;},{&quot;rank&quot;:16,&quot;text&quot;:&quot;Lv.16 누적: 공격 속도 +118%, 탄속 +118%&quot;},{&quot;rank&quot;:17,&quot;text&quot;:&quot;Lv.17 누적: 공격 속도 +129%, 탄속 +129%&quot;},{&quot;rank&quot;:18,&quot;text&quot;:&quot;Lv.18 누적: 공격 속도 +141%, 탄속 +141%&quot;},{&quot;rank&quot;:19,&quot;text&quot;:&quot;Lv.19 누적: 공격 속도 +153%, 탄속 +153%&quot;},{&quot;rank&quot;:20,&quot;text&quot;:&quot;Lv.20 누적: 공격 속도 +165%, 탄속 +165%&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">고속 연사</h3>
+            <div class="skill-sub">RAPID FIRE</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-cyan">COMMON</span>
+            <span class="badge">화력</span>
+          </div>
+        </div>
+        <p class="skill-desc">공격 속도 +5%, 탄속 +5%</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 20</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="20" value="1" aria-label="고속 연사 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 공격 속도 +5%, 탄속 +5%</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-rare" data-skill-card data-rarity="rare" data-category="offense" data-search="관통 탄환 piercing rounds 적 명중 시 관통 확률 +20% 증가 (최대 100%) rare 화력" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 적 명중 시 관통 확률 20%&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 적 명중 시 관통 확률 40%&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 적 명중 시 관통 확률 60%&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 적 명중 시 관통 확률 80%&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 적 명중 시 관통 확률 100%&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">관통 탄환</h3>
+            <div class="skill-sub">PIERCING ROUNDS</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-violet">RARE</span>
+            <span class="badge">화력</span>
+          </div>
+        </div>
+        <p class="skill-desc">적 명중 시 관통 확률 +20% 증가 (최대 100%)</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 5</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="5" value="1" aria-label="관통 탄환 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 적 명중 시 관통 확률 20%</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-epic" data-skill-card data-rarity="epic" data-category="offense" data-search="유도 미사일 homing missiles 주기적으로 고폭 유도 미사일 발사 (+1발) epic 화력" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 유도 미사일 +1발 발사&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 유도 미사일 +2발 발사&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 유도 미사일 +3발 발사&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 유도 미사일 +4발 발사&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 유도 미사일 +5발 발사&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: 유도 미사일 +6발 발사&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">유도 미사일</h3>
+            <div class="skill-sub">HOMING MISSILES</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-amber">EPIC</span>
+            <span class="badge">화력</span>
+          </div>
+        </div>
+        <p class="skill-desc">주기적으로 고폭 유도 미사일 발사 (+1발)</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 6</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="6" value="1" aria-label="유도 미사일 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 유도 미사일 +1발 발사</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-common" data-skill-card data-rarity="common" data-category="offense" data-search="유도 미사일 탄두 강화 missile warhead 유도 미사일 공격력 +15% 증가 common 화력" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 유도 미사일 공격력 +15%&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 유도 미사일 공격력 +30%&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 유도 미사일 공격력 +45%&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 유도 미사일 공격력 +60%&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 유도 미사일 공격력 +75%&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: 유도 미사일 공격력 +90%&quot;},{&quot;rank&quot;:7,&quot;text&quot;:&quot;Lv.7 누적: 유도 미사일 공격력 +105%&quot;},{&quot;rank&quot;:8,&quot;text&quot;:&quot;Lv.8 누적: 유도 미사일 공격력 +120%&quot;},{&quot;rank&quot;:9,&quot;text&quot;:&quot;Lv.9 누적: 유도 미사일 공격력 +135%&quot;},{&quot;rank&quot;:10,&quot;text&quot;:&quot;Lv.10 누적: 유도 미사일 공격력 +150%&quot;},{&quot;rank&quot;:11,&quot;text&quot;:&quot;Lv.11 누적: 유도 미사일 공격력 +165%&quot;},{&quot;rank&quot;:12,&quot;text&quot;:&quot;Lv.12 누적: 유도 미사일 공격력 +180%&quot;},{&quot;rank&quot;:13,&quot;text&quot;:&quot;Lv.13 누적: 유도 미사일 공격력 +195%&quot;},{&quot;rank&quot;:14,&quot;text&quot;:&quot;Lv.14 누적: 유도 미사일 공격력 +210%&quot;},{&quot;rank&quot;:15,&quot;text&quot;:&quot;Lv.15 누적: 유도 미사일 공격력 +225%&quot;},{&quot;rank&quot;:16,&quot;text&quot;:&quot;Lv.16 누적: 유도 미사일 공격력 +240%&quot;},{&quot;rank&quot;:17,&quot;text&quot;:&quot;Lv.17 누적: 유도 미사일 공격력 +255%&quot;},{&quot;rank&quot;:18,&quot;text&quot;:&quot;Lv.18 누적: 유도 미사일 공격력 +270%&quot;},{&quot;rank&quot;:19,&quot;text&quot;:&quot;Lv.19 누적: 유도 미사일 공격력 +285%&quot;},{&quot;rank&quot;:20,&quot;text&quot;:&quot;Lv.20 누적: 유도 미사일 공격력 +300%&quot;},{&quot;rank&quot;:21,&quot;text&quot;:&quot;Lv.21 누적: 유도 미사일 공격력 +315%&quot;},{&quot;rank&quot;:22,&quot;text&quot;:&quot;Lv.22 누적: 유도 미사일 공격력 +330%&quot;},{&quot;rank&quot;:23,&quot;text&quot;:&quot;Lv.23 누적: 유도 미사일 공격력 +345%&quot;},{&quot;rank&quot;:24,&quot;text&quot;:&quot;Lv.24 누적: 유도 미사일 공격력 +360%&quot;},{&quot;rank&quot;:25,&quot;text&quot;:&quot;Lv.25 누적: 유도 미사일 공격력 +375%&quot;},{&quot;rank&quot;:26,&quot;text&quot;:&quot;Lv.26 누적: 유도 미사일 공격력 +390%&quot;},{&quot;rank&quot;:27,&quot;text&quot;:&quot;Lv.27 누적: 유도 미사일 공격력 +405%&quot;},{&quot;rank&quot;:28,&quot;text&quot;:&quot;Lv.28 누적: 유도 미사일 공격력 +420%&quot;},{&quot;rank&quot;:29,&quot;text&quot;:&quot;Lv.29 누적: 유도 미사일 공격력 +435%&quot;},{&quot;rank&quot;:30,&quot;text&quot;:&quot;Lv.30 누적: 유도 미사일 공격력 +450%&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">유도 미사일 탄두 강화</h3>
+            <div class="skill-sub">MISSILE WARHEAD</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-cyan">COMMON</span>
+            <span class="badge">화력</span>
+          </div>
+        </div>
+        <p class="skill-desc">유도 미사일 공격력 +15% 증가</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 30</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="30" value="1" aria-label="유도 미사일 탄두 강화 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 유도 미사일 공격력 +15%</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-epic" data-skill-card data-rarity="epic" data-category="offense" data-search="크라이오 노바 cryo nova pulse 주기적 빙결 충격파로 주변 적 피해 및 감속 epic 화력" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 반경 146px 빙결 충격파 (5.3초 주기)&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 반경 172px 빙결 충격파 (4.8초 주기)&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 반경 198px 빙결 충격파 (4.3초 주기)&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 반경 224px 빙결 충격파 (3.8초 주기)&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 반경 250px 빙결 충격파 (3.3초 주기)&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: 반경 276px 빙결 충격파 (2.8초 주기)&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">크라이오 노바</h3>
+            <div class="skill-sub">CRYO NOVA PULSE</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-amber">EPIC</span>
+            <span class="badge">화력</span>
+          </div>
+        </div>
+        <p class="skill-desc">주기적 빙결 충격파로 주변 적 피해 및 감속</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 6</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="6" value="1" aria-label="크라이오 노바 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 반경 146px 빙결 충격파 (5.3초 주기)</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-common" data-skill-card data-rarity="common" data-category="utility" data-search="오버클럭 스러스터 thrusters 이동 속도·기동 반응성 +8% common 생존·기동" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 이동 속도·기동 반응성 +8%&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 이동 속도·기동 반응성 +17%&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 이동 속도·기동 반응성 +26%&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 이동 속도·기동 반응성 +36%&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 이동 속도·기동 반응성 +47%&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: 이동 속도·기동 반응성 +59%&quot;},{&quot;rank&quot;:7,&quot;text&quot;:&quot;Lv.7 누적: 이동 속도·기동 반응성 +71%&quot;},{&quot;rank&quot;:8,&quot;text&quot;:&quot;Lv.8 누적: 이동 속도·기동 반응성 +85%&quot;},{&quot;rank&quot;:9,&quot;text&quot;:&quot;Lv.9 누적: 이동 속도·기동 반응성 +100%&quot;},{&quot;rank&quot;:10,&quot;text&quot;:&quot;Lv.10 누적: 이동 속도·기동 반응성 +116%&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">오버클럭 스러스터</h3>
+            <div class="skill-sub">THRUSTERS</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-cyan">COMMON</span>
+            <span class="badge">생존·기동</span>
+          </div>
+        </div>
+        <p class="skill-desc">이동 속도·기동 반응성 +8%</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 10</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="10" value="1" aria-label="오버클럭 스러스터 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 이동 속도·기동 반응성 +8%</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-common" data-skill-card data-rarity="common" data-category="utility" data-search="xp 자석 확장 magnet field xp 자석 범위 +20px 증가 common 생존·기동" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: XP 자석 범위 +20px&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: XP 자석 범위 +40px&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: XP 자석 범위 +60px&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: XP 자석 범위 +80px&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: XP 자석 범위 +100px&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: XP 자석 범위 +120px&quot;},{&quot;rank&quot;:7,&quot;text&quot;:&quot;Lv.7 누적: XP 자석 범위 +140px&quot;},{&quot;rank&quot;:8,&quot;text&quot;:&quot;Lv.8 누적: XP 자석 범위 +160px&quot;},{&quot;rank&quot;:9,&quot;text&quot;:&quot;Lv.9 누적: XP 자석 범위 +180px&quot;},{&quot;rank&quot;:10,&quot;text&quot;:&quot;Lv.10 누적: XP 자석 범위 +200px&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">XP 자석 확장</h3>
+            <div class="skill-sub">MAGNET FIELD</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-cyan">COMMON</span>
+            <span class="badge">생존·기동</span>
+          </div>
+        </div>
+        <p class="skill-desc">XP 자석 범위 +20px 증가</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 10</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="10" value="1" aria-label="XP 자석 확장 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: XP 자석 범위 +20px</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-rare" data-skill-card data-rarity="rare" data-category="utility" data-search="나노 실드 nano shield 최대 실드 +1 증가 rare 생존·기동" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 최대 실드 +1 증가&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 최대 실드 +2 증가&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 최대 실드 +3 증가&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 최대 실드 +4 증가&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 최대 실드 +5 증가&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">나노 실드</h3>
+            <div class="skill-sub">NANO SHIELD</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-violet">RARE</span>
+            <span class="badge">생존·기동</span>
+          </div>
+        </div>
+        <p class="skill-desc">최대 실드 +1 증가</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 5</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="5" value="1" aria-label="나노 실드 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 최대 실드 +1 증가</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-common" data-skill-card data-rarity="common" data-category="utility" data-search="강화 장갑 reinforced hull 최대 체력 +20% 증가 &amp; 증가량만큼 즉시 회복 common 생존·기동" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 기본 최대 체력 대비 +20% 증가&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 기본 최대 체력 대비 +40% 증가&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 기본 최대 체력 대비 +60% 증가&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 기본 최대 체력 대비 +80% 증가&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 기본 최대 체력 대비 +100% 증가&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: 기본 최대 체력 대비 +120% 증가&quot;},{&quot;rank&quot;:7,&quot;text&quot;:&quot;Lv.7 누적: 기본 최대 체력 대비 +140% 증가&quot;},{&quot;rank&quot;:8,&quot;text&quot;:&quot;Lv.8 누적: 기본 최대 체력 대비 +160% 증가&quot;},{&quot;rank&quot;:9,&quot;text&quot;:&quot;Lv.9 누적: 기본 최대 체력 대비 +180% 증가&quot;},{&quot;rank&quot;:10,&quot;text&quot;:&quot;Lv.10 누적: 기본 최대 체력 대비 +200% 증가&quot;},{&quot;rank&quot;:11,&quot;text&quot;:&quot;Lv.11 누적: 기본 최대 체력 대비 +220% 증가&quot;},{&quot;rank&quot;:12,&quot;text&quot;:&quot;Lv.12 누적: 기본 최대 체력 대비 +240% 증가&quot;},{&quot;rank&quot;:13,&quot;text&quot;:&quot;Lv.13 누적: 기본 최대 체력 대비 +260% 증가&quot;},{&quot;rank&quot;:14,&quot;text&quot;:&quot;Lv.14 누적: 기본 최대 체력 대비 +280% 증가&quot;},{&quot;rank&quot;:15,&quot;text&quot;:&quot;Lv.15 누적: 기본 최대 체력 대비 +300% 증가&quot;},{&quot;rank&quot;:16,&quot;text&quot;:&quot;Lv.16 누적: 기본 최대 체력 대비 +320% 증가&quot;},{&quot;rank&quot;:17,&quot;text&quot;:&quot;Lv.17 누적: 기본 최대 체력 대비 +340% 증가&quot;},{&quot;rank&quot;:18,&quot;text&quot;:&quot;Lv.18 누적: 기본 최대 체력 대비 +360% 증가&quot;},{&quot;rank&quot;:19,&quot;text&quot;:&quot;Lv.19 누적: 기본 최대 체력 대비 +380% 증가&quot;},{&quot;rank&quot;:20,&quot;text&quot;:&quot;Lv.20 누적: 기본 최대 체력 대비 +400% 증가&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">강화 장갑</h3>
+            <div class="skill-sub">REINFORCED HULL</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-cyan">COMMON</span>
+            <span class="badge">생존·기동</span>
+          </div>
+        </div>
+        <p class="skill-desc">최대 체력 +20% 증가 &amp; 증가량만큼 즉시 회복</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 20</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="20" value="1" aria-label="강화 장갑 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 기본 최대 체력 대비 +20% 증가</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-common" data-skill-card data-rarity="common" data-category="offense" data-search="크리티컬 코어 attack core 기본 공격력 +10% 증가 common 화력" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 기본 공격력 약 +10% 증가&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 기본 공격력 약 +21% 증가&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 기본 공격력 약 +33% 증가&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 기본 공격력 약 +46% 증가&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 기본 공격력 약 +61% 증가&quot;},{&quot;rank&quot;:6,&quot;text&quot;:&quot;Lv.6 누적: 기본 공격력 약 +77% 증가&quot;},{&quot;rank&quot;:7,&quot;text&quot;:&quot;Lv.7 누적: 기본 공격력 약 +95% 증가&quot;},{&quot;rank&quot;:8,&quot;text&quot;:&quot;Lv.8 누적: 기본 공격력 약 +114% 증가&quot;},{&quot;rank&quot;:9,&quot;text&quot;:&quot;Lv.9 누적: 기본 공격력 약 +136% 증가&quot;},{&quot;rank&quot;:10,&quot;text&quot;:&quot;Lv.10 누적: 기본 공격력 약 +159% 증가&quot;},{&quot;rank&quot;:11,&quot;text&quot;:&quot;Lv.11 누적: 기본 공격력 약 +185% 증가&quot;},{&quot;rank&quot;:12,&quot;text&quot;:&quot;Lv.12 누적: 기본 공격력 약 +214% 증가&quot;},{&quot;rank&quot;:13,&quot;text&quot;:&quot;Lv.13 누적: 기본 공격력 약 +245% 증가&quot;},{&quot;rank&quot;:14,&quot;text&quot;:&quot;Lv.14 누적: 기본 공격력 약 +280% 증가&quot;},{&quot;rank&quot;:15,&quot;text&quot;:&quot;Lv.15 누적: 기본 공격력 약 +318% 증가&quot;},{&quot;rank&quot;:16,&quot;text&quot;:&quot;Lv.16 누적: 기본 공격력 약 +359% 증가&quot;},{&quot;rank&quot;:17,&quot;text&quot;:&quot;Lv.17 누적: 기본 공격력 약 +405% 증가&quot;},{&quot;rank&quot;:18,&quot;text&quot;:&quot;Lv.18 누적: 기본 공격력 약 +456% 증가&quot;},{&quot;rank&quot;:19,&quot;text&quot;:&quot;Lv.19 누적: 기본 공격력 약 +512% 증가&quot;},{&quot;rank&quot;:20,&quot;text&quot;:&quot;Lv.20 누적: 기본 공격력 약 +573% 증가&quot;},{&quot;rank&quot;:21,&quot;text&quot;:&quot;Lv.21 누적: 기본 공격력 약 +640% 증가&quot;},{&quot;rank&quot;:22,&quot;text&quot;:&quot;Lv.22 누적: 기본 공격력 약 +714% 증가&quot;},{&quot;rank&quot;:23,&quot;text&quot;:&quot;Lv.23 누적: 기본 공격력 약 +795% 증가&quot;},{&quot;rank&quot;:24,&quot;text&quot;:&quot;Lv.24 누적: 기본 공격력 약 +885% 증가&quot;},{&quot;rank&quot;:25,&quot;text&quot;:&quot;Lv.25 누적: 기본 공격력 약 +983% 증가&quot;},{&quot;rank&quot;:26,&quot;text&quot;:&quot;Lv.26 누적: 기본 공격력 약 +1092% 증가&quot;},{&quot;rank&quot;:27,&quot;text&quot;:&quot;Lv.27 누적: 기본 공격력 약 +1211% 증가&quot;},{&quot;rank&quot;:28,&quot;text&quot;:&quot;Lv.28 누적: 기본 공격력 약 +1342% 증가&quot;},{&quot;rank&quot;:29,&quot;text&quot;:&quot;Lv.29 누적: 기본 공격력 약 +1486% 증가&quot;},{&quot;rank&quot;:30,&quot;text&quot;:&quot;Lv.30 누적: 기본 공격력 약 +1645% 증가&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">크리티컬 코어</h3>
+            <div class="skill-sub">ATTACK CORE</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-cyan">COMMON</span>
+            <span class="badge">화력</span>
+          </div>
+        </div>
+        <p class="skill-desc">기본 공격력 +10% 증가</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 30</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="30" value="1" aria-label="크리티컬 코어 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 기본 공격력 약 +10% 증가</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-rare" data-skill-card data-rarity="rare" data-category="offense" data-search="치명타 확률 강화 precision optics 치명타 확률 +10% 증가 rare 화력" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 치명타 확률 +10%&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 치명타 확률 +20%&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 치명타 확률 +30%&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 치명타 확률 +40%&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 치명타 확률 +50%&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">치명타 확률 강화</h3>
+            <div class="skill-sub">PRECISION OPTICS</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-violet">RARE</span>
+            <span class="badge">화력</span>
+          </div>
+        </div>
+        <p class="skill-desc">치명타 확률 +10% 증가</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 5</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="5" value="1" aria-label="치명타 확률 강화 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 치명타 확률 +10%</div>
+        </div>
+      </article>
+      <article class="card skill-card rarity-rare" data-skill-card data-rarity="rare" data-category="utility" data-search="나노머신 nano repair 30초마다 체력 자동 회복 (레벨당 +1 회복, 최대 5) rare 생존·기동" data-rank-effects="[{&quot;rank&quot;:1,&quot;text&quot;:&quot;Lv.1 누적: 30초마다 체력 +1 자동 회복&quot;},{&quot;rank&quot;:2,&quot;text&quot;:&quot;Lv.2 누적: 30초마다 체력 +2 자동 회복&quot;},{&quot;rank&quot;:3,&quot;text&quot;:&quot;Lv.3 누적: 30초마다 체력 +3 자동 회복&quot;},{&quot;rank&quot;:4,&quot;text&quot;:&quot;Lv.4 누적: 30초마다 체력 +4 자동 회복&quot;},{&quot;rank&quot;:5,&quot;text&quot;:&quot;Lv.5 누적: 30초마다 체력 +5 자동 회복&quot;}]">
+        <div class="skill-head">
+          <div>
+            <h3 class="skill-name">나노머신</h3>
+            <div class="skill-sub">NANO REPAIR</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+            <span class="badge badge-violet">RARE</span>
+            <span class="badge">생존·기동</span>
+          </div>
+        </div>
+        <p class="skill-desc">30초마다 체력 자동 회복 (레벨당 +1 회복, 최대 5)</p>
+        <div class="rank-preview">
+          <div class="rank-preview-top">
+            <span>랭크별 누적 효과 미리보기</span>
+            <strong data-rank-label style="color:var(--cyan);">Lv.1 / 5</strong>
+          </div>
+          <input type="range" class="rank-slider" data-rank-slider min="1" max="5" value="1" aria-label="나노머신 레벨 선택" />
+          <div class="rank-effect-text" data-rank-text>Lv.1 누적: 30초마다 체력 +1 자동 회복</div>
+        </div>
+      </article>
+      </section>
+      <div class="empty-state" data-empty-state>검색 조건에 일치하는 스킬이 없습니다.</div>
+    </div>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">추천 시너지 빌드</h2>
+          <p class="section-desc">초보자부터 고난도 스테이지 공략까지 효율적인 대표 스킬 조합입니다.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+          <h3 style="margin:0; font-size:1.1rem;">그레이즈 폭주 빌드</h3>
+          <span class="badge badge-amber">고위험 고보상</span>
+        </div>
+        <p style="margin:0 0 14px; color:var(--text-secondary); font-size:0.92rem;">넓어진 회피 센서로 탄막을 적극적으로 스쳐 지나가며 다연장 반격 유도탄과 연사 속도 +35% 폭주를 상시 유지하는 핵심 정석 빌드입니다.</p>
+        <div class="passive-chips"><span class="passive-chip">그레이즈 포탄 증폭</span><span class="passive-chip">그레이즈 탄두 강화</span><span class="passive-chip">자기장 회피 센서</span><span class="passive-chip">위험 감수 오버클럭</span></div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+          <h3 style="margin:0; font-size:1.1rem;">탄막 제압 관통 빌드</h3>
+          <span class="badge badge-amber">광역 화력</span>
+        </div>
+        <p style="margin:0 0 14px; color:var(--text-secondary); font-size:0.92rem;">부채꼴로 퍼지는 다수의 탄환에 높은 관통 확률과 치명타를 결합해 밀려오는 적 웨이브를 순식간에 녹여버립니다.</p>
+        <div class="passive-chips"><span class="passive-chip">멀티 샷</span><span class="passive-chip">고속 연사</span><span class="passive-chip">관통 탄환</span><span class="passive-chip">크리티컬 코어</span><span class="passive-chip">치명타 확률 강화</span></div>
+      </article>
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+          <h3 style="margin:0; font-size:1.1rem;">자동 추적 미사일·빙결 빌드</h3>
+          <span class="badge badge-amber">안정적 보스전</span>
+        </div>
+        <p style="margin:0 0 14px; color:var(--text-secondary); font-size:0.92rem;">회피에 집중하는 동안에도 고폭 유도 미사일이 보스를 지속적으로 타격하고, 크라이오 노바 감속과 나노 실드·자동 회복으로 생존력을 극대화합니다.</p>
+        <div class="passive-chips"><span class="passive-chip">유도 미사일</span><span class="passive-chip">유도 미사일 탄두 강화</span><span class="passive-chip">크라이오 노바</span><span class="passive-chip">나노 실드</span><span class="passive-chip">나노머신</span></div>
+      </article>
+      </div>
+    </section>
+  
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong style="color:#e2e8f0; letter-spacing:0.04em;">GRAZE STORM</strong>
+        <span> — 세로형 탄막 로그라이트 슈팅 게임 가이드</span>
+      </div>
+      <div class="footer-links">
+          <a href="./index.html">게임 소개</a>
+          <a href="./ships.html">기체 도감</a>
+          <a href="./skills.html">스킬 &amp; 강화</a>
+          <a href="./stages.html">스테이지 &amp; 보스</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
