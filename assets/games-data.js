@@ -269,5 +269,44 @@ window.GAMES_CATALOG = [
       { label: '테마팩', href: 'prism-chain/index.html#themes', badge: '5' },
       { label: '공략 & FAQ', href: 'prism-chain/index.html#tips' }
     ]
+  },
+  {
+    id: 'dungeon-rush',
+    title: 'Dungeon Rush',
+    subtitle: '던전 러시',
+    genre: '로그라이크 덱빌딩 RPG',
+    category: '카드 전략',
+    status: 'live',
+    accent: '#f87171',
+    accentSoft: 'rgba(248, 113, 113, 0.16)',
+    cover: 'assets/thumbs/dungeon-rush.jpg',
+    coverPosition: 'center 42%',
+    badgeIcon: '',
+    badgeText: 'DR',
+    url: 'dungeon-rush/index.html',
+    tagline: '어둠 속 9개 막의 던전을 돌파하는 오프라인 로그라이크 덱빌딩 RPG',
+    description:
+      '9명의 개성 넘치는 영웅과 전용 카드 풀, 1,098종의 카드와 334종의 유물·포션을 조합해 9개 막의 던전 보스를 격파하세요. 몬스터·상태이상 백과와 10단계 도전 난이도·시련 가이드를 제공합니다.',
+    highlights: [
+      '9명 영웅 · 전용 덱 아키타입',
+      '분기형 9막 던전 탐험',
+      '1,098종 카드 & 강화(+) 시너지',
+      '334종 유물·포션 · 10단계 시련'
+    ],
+    stats: [
+      { value: '1,098종', label: '수집 카드' },
+      { value: '9명 · 9막', label: '영웅 · 던전' },
+      { value: '334종', label: '유물 · 포션' }
+    ],
+    catalogEntries: 1969, // 카드 1,098 + 몬스터 267 + 상태 270 + 유물·포션 334
+    links: [
+      { label: '게임 소개', href: 'dungeon-rush/index.html' },
+      { label: '던전 소개', href: 'dungeon-rush/dungeons.html', badge: '9' },
+      { label: '캐릭터 소개', href: 'dungeon-rush/characters.html', badge: '9' },
+      { label: '몬스터 소개', href: 'dungeon-rush/monsters.html', badge: '267' },
+      { label: '카드 소개', href: 'dungeon-rush/cards.html', badge: '1,098' },
+      { label: '상태 소개', href: 'dungeon-rush/statuses.html', badge: '270' },
+      { label: '유물 · 포션', href: 'dungeon-rush/relics.html', badge: '334' }
+    ]
   }
 ];

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>몬스터 소개 — Dungeon Rush 가이드 &amp; 도감</title>
+  <meta name="description" content="Dungeon Rush의 267종 몬스터 및 보스 도감입니다.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="monsters">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">⚔️</span>
+        <span class="brand-text">DUNGEON RUSH</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="주 메뉴">
+          <a class="nav-link" href="index.html">게임 소개</a>
+          <a class="nav-link" href="dungeons.html">던전 소개</a>
+          <a class="nav-link" href="characters.html">캐릭터 소개</a>
+          <a class="nav-link active" aria-current="page" href="monsters.html">몬스터 소개</a>
+          <a class="nav-link" href="cards.html">카드 소개</a>
+          <a class="nav-link" href="statuses.html">상태 소개</a>
+          <a class="nav-link" href="relics.html">유물 · 포션</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    
+    <section class="page-hero">
+      <div class="container">
+        <h1>몬스터 소개</h1>
+        <p>총 267종의 일반 몬스터, 소환수, 엘리트 및 보스의 체력과 행동 패턴을 검색할 수 있습니다.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input id="monster-search" class="search-input" type="search" placeholder="몬스터 이름, 행동명, 설명 검색..." autocomplete="off">
+          <select id="monster-act" class="filter-select" aria-label="던전 필터">
+            <option value="all">모든 던전 (전체 막)</option>
+            <option value="1">Act 1 · 잿빛 관문</option><option value="2">Act 2 · 가라앉은 서고</option><option value="3">Act 3 · 황혼의 첨탑</option><option value="4">Act 4 · 침묵의 성가대</option><option value="5">Act 5 · 황동 묘지</option><option value="6">Act 6 · 마지막 새벽</option><option value="7">Act 7 · 부서진 성좌</option><option value="8">Act 8 · 재의 왕좌</option><option value="9">Act 9 · 무한의 공허</option>
+          </select>
+          <select id="monster-tier" class="filter-select" aria-label="등급 필터">
+            <option value="all">모든 등급</option>
+            <option value="boss">보스</option>
+            <option value="elite">엘리트</option>
+            <option value="normal">일반</option>
+            <option value="minion">소환수</option>
+          </select>
+          <button id="monster-reset" class="btn btn-ghost btn-sm" type="button">초기화</button>
+        </div>
+        <div class="result-meta"><span id="monster-count"></span></div>
+        <div id="monster-grid" class="monster-grid"></div>
+        <div class="load-more-wrap">
+          <button id="monster-more" class="btn btn-secondary" type="button" hidden>더 보기</button>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>DUNGEON RUSH</strong>
+        <span>싱글플레이 로그라이크 덱빌딩 RPG 공식 가이드 &amp; 도감</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">게임 소개</a> · <a href="dungeons.html">던전 소개</a> · <a href="characters.html">캐릭터 소개</a> · <a href="monsters.html">몬스터 소개</a> · <a href="cards.html">카드 소개</a> · <a href="statuses.html">상태 소개</a> · <a href="relics.html">유물 · 포션</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="detail-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="닫기" data-close-modal>✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="data/monsters.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>카드 소개 — Dungeon Rush 가이드 &amp; 도감</title>
+  <meta name="description" content="Dungeon Rush의 1098장 카드 도감 및 강화 효과 비교입니다.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="cards">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">⚔️</span>
+        <span class="brand-text">DUNGEON RUSH</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="주 메뉴">
+          <a class="nav-link" href="index.html">게임 소개</a>
+          <a class="nav-link" href="dungeons.html">던전 소개</a>
+          <a class="nav-link" href="characters.html">캐릭터 소개</a>
+          <a class="nav-link" href="monsters.html">몬스터 소개</a>
+          <a class="nav-link active" aria-current="page" href="cards.html">카드 소개</a>
+          <a class="nav-link" href="statuses.html">상태 소개</a>
+          <a class="nav-link" href="relics.html">유물 · 포션</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    
+    <section class="page-hero">
+      <div class="container">
+        <h1>카드 소개</h1>
+        <p>총 1,098장의 카드를 직업·유형·희귀도·비용별로 탐색하고 강화(+) 효과를 비교해 보세요.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input id="card-search" class="search-input" type="search" placeholder="카드 이름 또는 효과 검색..." autocomplete="off">
+          <select id="card-class" class="filter-select" aria-label="직업 필터">
+            <option value="all">모든 직업 / 분류</option>
+            <option value="berserker">그롬</option><option value="shade">녹시아</option><option value="arcanist">글라세나</option><option value="warden">브란트</option><option value="tempest">템페스</option><option value="occultist">이졸데</option><option value="artificer">마리 스프로켓</option><option value="beastcaller">하티</option><option value="revenant">모르덴</option><option value="colorless">무색</option><option value="curse">저주</option><option value="status">상태</option>
+          </select>
+          <select id="card-type" class="filter-select" aria-label="유형 필터">
+            <option value="all">모든 유형</option>
+            <option value="attack">공격</option>
+            <option value="skill">스킬</option>
+            <option value="power">파워</option>
+            <option value="curse">저주</option>
+            <option value="status">상태</option>
+          </select>
+          <select id="card-rarity" class="filter-select" aria-label="희귀도 필터">
+            <option value="all">모든 희귀도</option>
+            <option value="starter">기본</option>
+            <option value="common">일반</option>
+            <option value="uncommon">고급</option>
+            <option value="rare">희귀</option>
+            <option value="special">특수</option>
+          </select>
+          <select id="card-cost" class="filter-select" aria-label="비용 필터">
+            <option value="all">모든 비용</option>
+            <option value="0">0 에너지</option>
+            <option value="1">1 에너지</option>
+            <option value="2">2 에너지</option>
+            <option value="3+">3+ 에너지</option>
+            <option value="X">X 에너지</option>
+            <option value="-1">사용 불가</option>
+          </select>
+          <label class="toggle-chip">
+            <input id="card-upgraded" type="checkbox">
+            <span>강화(+) 보기</span>
+          </label>
+          <button id="card-reset" class="btn btn-ghost btn-sm" type="button">초기화</button>
+        </div>
+        <div class="result-meta"><span id="card-count"></span></div>
+        <div id="card-grid" class="card-grid"></div>
+        <div class="load-more-wrap">
+          <button id="card-more" class="btn btn-secondary" type="button" hidden>더 보기</button>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>DUNGEON RUSH</strong>
+        <span>싱글플레이 로그라이크 덱빌딩 RPG 공식 가이드 &amp; 도감</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">게임 소개</a> · <a href="dungeons.html">던전 소개</a> · <a href="characters.html">캐릭터 소개</a> · <a href="monsters.html">몬스터 소개</a> · <a href="cards.html">카드 소개</a> · <a href="statuses.html">상태 소개</a> · <a href="relics.html">유물 · 포션</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="detail-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="닫기" data-close-modal>✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="data/cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

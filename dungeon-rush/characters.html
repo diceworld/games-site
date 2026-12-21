@@ -1,0 +1,1341 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>캐릭터 소개 — Dungeon Rush 가이드 &amp; 도감</title>
+  <meta name="description" content="Dungeon Rush의 9명의 플레이어블 캐릭터와 아키타입 전략 가이드입니다.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="characters">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">⚔️</span>
+        <span class="brand-text">DUNGEON RUSH</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="주 메뉴">
+          <a class="nav-link" href="index.html">게임 소개</a>
+          <a class="nav-link" href="dungeons.html">던전 소개</a>
+          <a class="nav-link active" aria-current="page" href="characters.html">캐릭터 소개</a>
+          <a class="nav-link" href="monsters.html">몬스터 소개</a>
+          <a class="nav-link" href="cards.html">카드 소개</a>
+          <a class="nav-link" href="statuses.html">상태 소개</a>
+          <a class="nav-link" href="relics.html">유물 · 포션</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    
+    <section class="page-hero">
+      <div class="container">
+        <h1>캐릭터 소개</h1>
+        <p>9명의 영웅별 기본 스탯, 시작 유물, 시작 덱 및 추천 아키타입 가이드를 확인하세요.</p>
+        <div class="jump-bar">
+    <a class="jump-chip" href="#berserker" style="--accent: #c0392b">
+      <span aria-hidden="true">⚔️</span> 그롬
+    </a>
+    <a class="jump-chip" href="#shade" style="--accent: #27ae60">
+      <span aria-hidden="true">🗡️</span> 녹시아
+    </a>
+    <a class="jump-chip" href="#arcanist" style="--accent: #2980b9">
+      <span aria-hidden="true">🔮</span> 글라세나
+    </a>
+    <a class="jump-chip" href="#warden" style="--accent: #b7950b">
+      <span aria-hidden="true">🛡️</span> 브란트
+    </a>
+    <a class="jump-chip" href="#tempest" style="--accent: #8e44ad">
+      <span aria-hidden="true">🌩️</span> 템페스
+    </a>
+    <a class="jump-chip" href="#occultist" style="--accent: #16a085">
+      <span aria-hidden="true">🕯️</span> 이졸데
+    </a>
+    <a class="jump-chip" href="#artificer" style="--accent: #d08a2e">
+      <span aria-hidden="true">⚙️</span> 마리 스프로켓
+    </a>
+    <a class="jump-chip" href="#beastcaller" style="--accent: #5fa043">
+      <span aria-hidden="true">🐺</span> 하티
+    </a>
+    <a class="jump-chip" href="#revenant" style="--accent: #7f8fa6">
+      <span aria-hidden="true">⚰️</span> 모르덴
+    </a></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container char-list">
+        
+      <article class="char-profile" id="berserker" style="--accent: #c0392b">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_berserker.png" alt="그롬" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">피의 도끼</span>
+                <h2>그롬</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=berserker">전용 카드 148장 보기 →</a>
+            </div>
+            <p class="char-desc">피를 대가로 강력한 힘을 얻는 광기의 도끼 전사입니다. 힘을 축적하고, 폭풍 같은 연타를 쏟아부으며 분노 속에서 카드를 불태웁니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 90</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 148장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>💊 피 묻은 붕대</strong>
+              </div>
+              <p>전투 시작 시 힘을 1 얻습니다. 체력을 잃을 때마다 방어도를 2 얻습니다. 전투에서 승리할 때마다 체력을 6 회복합니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="bz_strike">
+        <span class="chip-cost">1</span>
+        <span>타격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="bz_defend">
+        <span class="chip-cost">1</span>
+        <span>수비</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="bz_bloodied_axe">
+        <span class="chip-cost">1</span>
+        <span>피 묻은 도끼</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="bz_blood_scrape">
+        <span class="chip-cost">0</span>
+        <span>피의 찰과상</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>피의 대가</h4>
+            <p class="guide-desc">체력을 대가로 힘과 자원을 얻고, 잃은 체력을 더 큰 화력으로 되돌려받습니다.</p>
+            <ol class="guide-steps"><li>피의 갈망·피의 계약처럼 체력을 잃고 힘을 얻는 카드를 먼저 모읍니다.</li><li>전투 초반에 체력을 조금 일부러 잃어 힘을 쌓고, 그 힘으로 공격 카드를 몰아칩니다.</li><li>회복만 챙기기보다 출혈 엔진처럼 잃은 체력을 화력으로 바꾸는 카드를 섞으세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="bz_blood_hunger">피의 갈망</button><button type="button" class="chip-item chip-sm" data-card-id="bz_blood_pact">피의 계약</button><button type="button" class="chip-item chip-sm" data-card-id="bz_hemorrhage_engine">출혈 엔진</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_warpaint_sash">전투 안료 허리띠</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_bloodsoaked_gorget">피로 물든 목가리개</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_bloodletters_heart">사혈사의 심장</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_phoenix_ember">불사조의 불씨</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>회오리</h4>
+            <p class="guide-desc">힘을 쌓고 다단 히트와 연타로 한 턴에 몰아칩니다.</p>
+            <ol class="guide-steps"><li>힘을 올려주는 카드와 여러 번 때리는 공격 카드를 함께 모읍니다.</li><li>힘을 먼저 쌓은 뒤 회오리·도리깨 회전으로 공격 횟수만큼 피해를 증폭시킵니다.</li><li>공격 횟수가 많은 만큼 적의 가시·반격 피해를 조심하세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="bz_whirlwind">소용돌이</button><button type="button" class="chip-item chip-sm" data-card-id="bz_flail_round">도리깨 회전</button><button type="button" class="chip-item chip-sm" data-card-id="bz_hurricane_chop">폭풍 연타</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_war_drum">전쟁의 북</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_duelists_glove">결투사의 장갑</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_echoing_hilt">메아리치는 칼자루</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_quiver_of_threes">세 발 화살통</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>소각</h4>
+            <p class="guide-desc">카드를 소진해 잿더미를 쌓고, 소진될수록 화력과 방어가 커집니다.</p>
+            <ol class="guide-steps"><li>카드를 소진하는 공격·스킬을 모아 잿더미를 빠르게 쌓습니다.</li><li>잿더미가 쌓일수록 강해지는 카드를 마지막에 써서 화력과 방어를 동시에 얻습니다.</li><li>소진 카드가 많은 만큼 덱을 얇게 유지하면 매 턴 핵심 카드를 찾기 쉽습니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="bz_scorched_cleave">그을린 휩쓸기</button><button type="button" class="chip-item chip-sm" data-card-id="bz_cinder_storm">잉걸불 폭풍</button><button type="button" class="chip-item chip-sm" data-card-id="bz_kindle_soul">영혼 점화</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_cinder_tile">잿더미 타일</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_ashen_crown">잿빛 왕관</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_ember_stoker">부지깽이</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_ashmoth_wing">잿빛나방 날개</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>전장의 함성</h4>
+            <p class="guide-desc">스킬로 다음 공격을 강화하고 취약을 걸어 묵직한 한 방을 꽂습니다.</p>
+            <ol class="guide-steps"><li>다음 공격을 강화하는 함성·전투 함성 카드를 모읍니다.</li><li>함성으로 취약과 힘을 먼저 걸고, 강화된 한 방을 적의 약점에 꽂습니다.</li><li>공격 한 번에 의존하므로 에너지와 드로우를 보조하는 카드가 중요합니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="bz_warcry_smash">함성 강타</button><button type="button" class="chip-item chip-sm" data-card-id="bz_war_chant">전쟁의 찬가</button><button type="button" class="chip-item chip-sm" data-card-id="bz_scent_of_blood">피 냄새 추적</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_sharpening_pebble">연마석 조약돌</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_bent_nail">굽은 못</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_surveyors_chalk">측량사의 분필</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_echoing_hilt">메아리치는 칼자루</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>전리품</h4>
+            <p class="guide-desc">적을 처치할 때마다 전리품을 쌓아 공격·방어·회복으로 바꿉니다.</p>
+            <ol class="guide-steps"><li>적을 처치할 때 전리품을 얻는 카드를 우선 모읍니다.</li><li>약한 적부터 정리해 전리품을 쌓고, 그 힘으로 엘리트와 보스를 상대합니다.</li><li>광역기로 막타를 여러 번 내면 전리품이 빠르게 쌓입니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="bz_trophy_rack">전리품 진열대</button><button type="button" class="chip-item chip-sm" data-card-id="bz_trophy_pyre">전리품 화장터</button><button type="button" class="chip-item chip-sm" data-card-id="bz_spoils_of_war">전쟁의 전리품</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_hunters_notch">사냥꾼의 눈금</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_reapers_tally">수확자의 계산판</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_reapers_tally">묘지기의 장부</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_butchers_trophy">백정의 전리품</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      <article class="char-profile" id="shade" style="--accent: #27ae60">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_shade.png" alt="녹시아" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">침묵의 비수</span>
+                <h2>녹시아</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=shade">전용 카드 117장 보기 →</a>
+            </div>
+            <p class="char-desc">전투가 시작되기도 전에 승리를 결정짓는 민첩한 암살자입니다. 그림자 속에서 적을 중독시키고, 수많은 단도를 퍼부으며 그 누구보다 빠르게 덱을 순환시킵니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 90</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 117장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>🧥 그림자 망토</strong>
+              </div>
+              <p>전투 시작 시 카드를 2장 추가로 뽑습니다. 매 턴 시작 시 모든 적에게 중독을 2 부여합니다. 전투 승리 시 체력을 5 회복합니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="sh_strike">
+        <span class="chip-cost">1</span>
+        <span>타격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="sh_defend">
+        <span class="chip-cost">1</span>
+        <span>수비</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="sh_venom_dart">
+        <span class="chip-cost">1</span>
+        <span>독 다트</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="sh_sidestep">
+        <span class="chip-cost">1</span>
+        <span>옆걸음</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>맹독</h4>
+            <p class="guide-desc">중독을 겹겹이 쌓고 촉매로 한 번에 폭발시킵니다. 다단 히트가 독을 더 빨리 태웁니다.</p>
+            <ol class="guide-steps"><li>독을 부여하는 카드와 여러 번 때리는 카드를 함께 모읍니다.</li><li>독을 먼저 겹겹이 쌓고, 촉매·폭포로 한 번에 터뜨려 큰 피해를 줍니다.</li><li>적이 죽을 때까지 기다리는 방식이라 연막·약화 카드로 버티는 것이 중요합니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="sh_envenom">독 바르기</button><button type="button" class="chip-item chip-sm" data-card-id="sh_spreading_venom">퍼지는 맹독</button><button type="button" class="chip-item chip-sm" data-card-id="sh_venom_cascade">맹독 폭포</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_venom_vial">독액 병</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_serpents_tooth">뱀의 독니</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_tally_of_venoms">독극물 집계판</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_pepper_pouch">후추 주머니</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>단도</h4>
+            <p class="guide-desc">0코스트 단도를 대량으로 생성해 연타하고, 소진으로 다시 단도를 뽑습니다.</p>
+            <ol class="guide-steps"><li>0코스트 단도를 만들어 주는 카드를 우선 모읍니다.</li><li>단도를 많이 낸 뒤 연계 카드로 공격 횟수만큼 추가 효과를 냅니다.</li><li>카드를 많이 내는 만큼 드로우와 에너지 보조가 승부를 가릅니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="sh_shiv_pouch">단도 주머니</button><button type="button" class="chip-item chip-sm" data-card-id="sh_shiv_forge">단도 대장간</button><button type="button" class="chip-item chip-sm" data-card-id="sh_shiv_legion">단도 군단</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_knotted_cord">매듭진 끈</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_duelists_glove">결투사의 장갑</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_cracked_hourglass">금 간 모래시계</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_tenth_bell">열 번째 종</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>그림자 순환</h4>
+            <p class="guide-desc">카드를 버리고 다시 뽑으며 덱을 압축해 매 턴 필요한 패를 찾습니다.</p>
+            <ol class="guide-steps"><li>카드를 버리고 다시 뽑는 카드를 모아 덱 순환을 빠르게 만듭니다.</li><li>필요 없는 카드를 버려 매 턴 핵심 카드만 다시 잡고, 버리기 효과로 이득을 봅니다.</li><li>덱을 얇게 유지할수록 순환 카드의 효과가 커집니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="sh_sidestep">옆걸음</button><button type="button" class="chip-item chip-sm" data-card-id="sh_shadow_dance">그림자 춤</button><button type="button" class="chip-item chip-sm" data-card-id="sh_shade_walk">그림자 걸음</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_ouroboros_ring">우로보로스의 반지</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_pressed_flower">압화</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_wooden_idol">목조 우상</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_silent_step">은밀한 발걸음</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>매복</h4>
+            <p class="guide-desc">징표를 쌓고 1~2턴 안에 큰 피해로 결판냅니다. 약화와 방어로 그때까지 버팁니다.</p>
+            <ol class="guide-steps"><li>징표를 부여하는 카드와 징표 대상에게 강한 공격 카드를 모읍니다.</li><li>1~2턴 동안 징표와 약화로 버틴 뒤, 표식이 찍힌 적에게 큰 한 방을 넣습니다.</li><li>초반 방어가 약하므로 연막·옆걸음 같은 방어 카드를 꼭 섞으세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="sh_marking_knife">표식 칼날</button><button type="button" class="chip-item chip-sm" data-card-id="sh_reap_marked">징표 수확</button><button type="button" class="chip-item chip-sm" data-card-id="sh_ambush_ready">매복 준비</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="sh_relic2_tripwire">인계철선</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="sh_relic2_ledger">암살자의 장부</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_sharpening_pebble">연마석 조약돌</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_surveyors_chalk">측량사의 분필</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      <article class="char-profile" id="arcanist" style="--accent: #2980b9">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_arcanist.png" alt="글라세나" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">유리세공사</span>
+                <h2>글라세나</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=arcanist">전용 카드 119장 보기 →</a>
+            </div>
+            <p class="char-desc">비전 충전물을 축적하여 치명적인 한 방을 터뜨리는 섬세하고도 찬란한 마법사입니다. 화염과 냉기, 순수한 마나가 모두 그녀의 손끝에서 움직입니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 92</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 119장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>🏮 불씨 등불</strong>
+              </div>
+              <p>매 전투 1턴 시작 시 에너지를 1 얻습니다. 매 턴 시작 시 비전 충전을 1 얻습니다. 전투 승리 시 체력을 5 회복합니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="ar_strike">
+        <span class="chip-cost">1</span>
+        <span>비전 타격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="ar_defend">
+        <span class="chip-cost">1</span>
+        <span>마법사 수호</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="ar_kindling_bolt">
+        <span class="chip-cost">1</span>
+        <span>불씨 화살</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="ar_focus_rune">
+        <span class="chip-cost">1</span>
+        <span>집중 룬</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>비전 충전</h4>
+            <p class="guide-desc">스킬과 공격으로 비전 충전을 모아 피니셔로 터뜨립니다.</p>
+            <ol class="guide-steps"><li>비전 충전을 쌓는 스킬·공격 카드를 먼저 모읍니다.</li><li>충전을 최대한 쌓은 뒤 피날레 같은 소비 카드로 한 번에 폭발시킵니다.</li><li>충전을 쌓는 동안 방어가 비므로 서리·결계 카드로 몸을 지키세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="ar_charge_pulse">충전 파동</button><button type="button" class="chip-item chip-sm" data-card-id="ar_charged_bolt">충전된 화살</button><button type="button" class="chip-item chip-sm" data-card-id="ar_arcane_finale">비전 피날레</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ar_relic2_copper_coil">구리 코일</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_surveyors_chalk">측량사의 분필</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_quill_of_second_thoughts">재고의 깃펜</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>화염</h4>
+            <p class="guide-desc">화상과 광역 화염으로 적 전체를 서서히 태웁니다.</p>
+            <ol class="guide-steps"><li>화상을 부여하는 화염 카드를 넓게 모읍니다.</li><li>적 전체에 화상을 먼저 바르고, 광역기로 반복 공격해 화상이 터지게 합니다.</li><li>전투가 길어질수록 유리하므로 방어와 회복을 조금 섞으세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="ar_ember_storm">잉걸불 폭풍</button><button type="button" class="chip-item chip-sm" data-card-id="ar_meteor_rain">유성우</button><button type="button" class="chip-item chip-sm" data-card-id="ar_pyre_heart">장작더미 심장</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_ember_inkwell">잉걸불 잉크병</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_ashen_grimoire">잿빛 마도서</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ar_relic2_lightning_rod">피뢰침</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_reliquary_of_ash">잿빛 성유함</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>서리</h4>
+            <p class="guide-desc">냉기와 약화로 적의 공격을 무디게 만들고 방어도를 쌓습니다.</p>
+            <ol class="guide-steps"><li>냉기·약화를 부여하는 서리 카드를 모읍니다.</li><li>적의 공격을 약화로 무디게 만들고, 방어도를 쌓으며 서리 창으로 꾸준히 공격합니다.</li><li>절대영도 같은 마무리 카드를 위해 에너지를 아껴두세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="ar_frost_lance">서리 창</button><button type="button" class="chip-item chip-sm" data-card-id="ar_hailstorm">우박 폭풍</button><button type="button" class="chip-item chip-sm" data-card-id="ar_absolute_zero">절대영도</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_rusty_buckle">녹슨 버클</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_stonewall_buckler">철벽의 버클러</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_stillness_pearl">고요의 진주</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ar_relic2_lightning_rod">피뢰침</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>번개</h4>
+            <p class="guide-desc">다단 번개와 연쇄로 카드를 낼수록 피해가 늘어납니다.</p>
+            <ol class="guide-steps"><li>번개·연쇄 카드를 모아 한 턴에 여러 장을 냅니다.</li><li>카드를 낼 때마다 피해가 늘어나는 효과를 노리고, 연쇄로 적 전체를 정리합니다.</li><li>드로우와 에너지를 늘려 한 턴 사용 장수를 최대한 확보하세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="ar_chain_lightning">연쇄 번개</button><button type="button" class="chip-item chip-sm" data-card-id="ar_stormfront">폭풍전선</button><button type="button" class="chip-item chip-sm" data-card-id="ar_thunder_drum">천둥 북소리</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_cracked_hourglass">금 간 모래시계</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_knotted_cord">매듭진 끈</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ar_relic2_thunderhead">뇌운</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_tenth_bell">열 번째 종</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>마나 엔진</h4>
+            <p class="guide-desc">에너지와 카드를 계속 생성해 X비용 카드로 폭발합니다.</p>
+            <ol class="guide-steps"><li>에너지와 카드를 생성하는 마나 카드를 모읍니다.</li><li>에너지를 크게 모은 뒤 X비용 카드로 그만큼 큰 피해를 줍니다.</li><li>에너지가 넘치는 만큼 손패를 비우는 카드와 함께 쓰면 낭비가 없습니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="ar_mana_spring">마나 샘</button><button type="button" class="chip-item chip-sm" data-card-id="ar_maelstrom">불씨의 대소용돌이</button><button type="button" class="chip-item chip-sm" data-card-id="ar_overcharge_bolt">과충전 화살</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_cracked_hourglass">금 간 모래시계</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_spare_candle">여분의 양초</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_sand_of_ages">영겁의 모래</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_dry_well">메마른 우물</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      <article class="char-profile" id="warden" style="--accent: #b7950b">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_warden.png" alt="브란트" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">숲의 수호자</span>
+                <h2>브란트</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=warden">전용 카드 150장 보기 →</a>
+            </div>
+            <p class="char-desc">고대 숲의 무장한 수호자입니다. 브란트는 모든 방어도를 무기로 바꾸고, 감히 공격하는 자를 가시로 응징하며, 전투가 길어질수록 더욱 강해집니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 72</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 150장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>📿 철목 부적</strong>
+              </div>
+              <p>전투 시작 시 방어도를 4 얻습니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="wd_strike">
+        <span class="chip-cost">1</span>
+        <span>일격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="wd_defend">
+        <span class="chip-cost">1</span>
+        <span>방어</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="wd_root_guard">
+        <span class="chip-cost">1</span>
+        <span>뿌리 방어</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="wd_thorn_lash">
+        <span class="chip-cost">1</span>
+        <span>가시 채찍</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>보루</h4>
+            <p class="guide-desc">방어도를 쌓아 버티다가 방어도에 비례하는 일격으로 되돌려줍니다.</p>
+            <ol class="guide-steps"><li>방어도를 얻는 카드와 방어도를 피해로 바꾸는 카드를 모읍니다.</li><li>먼저 방어도를 두껍게 쌓고, 보루 강타로 방어도에 비례한 큰 피해를 줍니다.</li><li>방어도를 유지한 채 턴을 넘기면 다음 턴에도 그대로 쓸 수 있습니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="wd_iron_bulwark">강철 보루</button><button type="button" class="chip-item chip-sm" data-card-id="wd_bulwark_bash">보루 강타</button><button type="button" class="chip-item chip-sm" data-card-id="wd_eternal_bulwark">영원한 보루</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_rusty_buckle">녹슨 버클</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_stonewall_buckler">철벽의 버클러</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_cathedral_plate">대성당 갑판</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="wd_relic2_splintered_aegis">갈라진 이지스</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>가시</h4>
+            <p class="guide-desc">가시를 키워 적이 공격할 때마다 피해를 돌려줍니다.</p>
+            <ol class="guide-steps"><li>가시를 얻는 카드와 방어 카드를 모읍니다.</li><li>가시를 높인 뒤 적이 공격하게 유도해 공격할 때마다 피해를 돌려줍니다.</li><li>도발로 적의 공격을 자신에게 묶으면 가시 피해를 더 자주 넣습니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="wd_power_thorn_aura">가시 오라</button><button type="button" class="chip-item chip-sm" data-card-id="wd_bramble_wall">가시덤불 벽</button><button type="button" class="chip-item chip-sm" data-card-id="wd_thornstorm">가시폭풍</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_bristle_bark">가시 돋친 나무껍질</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_barnacled_shell">따개비 껍데기</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_brazen_mirror">놋쇠 거울</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="wd_relic2_briar_crown">가시덤불 관</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>성장</h4>
+            <p class="guide-desc">매 턴 성장을 쌓아 공격이 점점 강해지고, X비용으로 크게 터뜨립니다.</p>
+            <ol class="guide-steps"><li>매 턴 성장하는 카드와 X비용 카드를 모읍니다.</li><li>전투 초반은 방어하며 성장을 쌓고, 후반에 고대 채찍으로 쌓인 성장을 폭발시킵니다.</li><li>긴 전투일수록 강하므로 회복·재생 카드를 함께 넣으세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="wd_seed_of_growth">성장의 씨앗</button><button type="button" class="chip-item chip-sm" data-card-id="wd_growing_strike">성장하는 일격</button><button type="button" class="chip-item chip-sm" data-card-id="wd_ancient_lash">고대의 채찍</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_everbloom_seed">영원꽃 씨앗</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_overflow_chalice">넘치는 성배</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_mossy_pauldron">이끼 낀 어깨받침</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_rampart_clock">성채 시계</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>성역</h4>
+            <p class="guide-desc">재생과 회복으로 오래 버티며 긴 전투에서 이깁니다.</p>
+            <ol class="guide-steps"><li>재생·회복 카드를 모아 매 턴 체력을 되돌립니다.</li><li>체력을 회복할 때마다 이득을 보는 카드·유물과 조합해 회복을 자원으로 바꿉니다.</li><li>화력이 낮으므로 가시나 방어도 피해 카드를 보조로 넣으세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="wd_verdant_pact">신록의 서약</button><button type="button" class="chip-item chip-sm" data-card-id="wd_mending_grove">치유의 숲</button><button type="button" class="chip-item chip-sm" data-card-id="wd_ancient_oak">고대 참나무</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_everbloom_seed">영원꽃 씨앗</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_overflow_chalice">넘치는 성배</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_chipped_mug">이 빠진 머그잔</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_last_drop_flask">마지막 한 방울 플라스크</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>응수</h4>
+            <p class="guide-desc">도발과 응수로 적의 공격을 받아내고 보복 피해를 쌓습니다.</p>
+            <ol class="guide-steps"><li>도발과 응수(반격) 카드를 모읍니다.</li><li>도발로 적의 공격을 받아낸 뒤 응수 피해로 되돌려줍니다.</li><li>체력이 빠지므로 방어도와 회복을 함께 챙겨야 오래 버팁니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="wd_power_riposte_stance">응수의 자세</button><button type="button" class="chip-item chip-sm" data-card-id="wd_taunting_roar">도발의 함성</button><button type="button" class="chip-item chip-sm" data-card-id="wd_power_barbed_retort">가시 돋친 응수</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_brazen_mirror">놋쇠 거울</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_mirror_shard">거울 조각</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_stonewall_buckler">철벽의 버클러</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="wd_relic2_bastion_core">요새의 핵</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      <article class="char-profile" id="tempest" style="--accent: #8e44ad">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_tempest.png" alt="템페스" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">방랑하는 폭풍</span>
+                <h2>템페스</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=tempest">전용 카드 81장 보기 →</a>
+            </div>
+            <p class="char-desc">날씨 사이를 거니는 폭풍의 수도승입니다. 모든 카드로 탄력을 쌓고, 휘몰아치는 돌풍과 고요한 정적의 눈 사이를 오가며, 폭풍이 칠 때까지 적에게 정전기를 충전합니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 84</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 81장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>🔔 바람 방울</strong>
+              </div>
+              <p>턴 시작 시 탄력을 5 얻습니다. 매 턴 비용이 2 이상인 카드를 처음 낼 때 에너지를 1 돌려받습니다. 전투 승리 시 체력을 5 회복합니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="tp_strike">
+        <span class="chip-cost">1</span>
+        <span>타격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="tp_defend">
+        <span class="chip-cost">1</span>
+        <span>수비</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="tp_gust_lash">
+        <span class="chip-cost">1</span>
+        <span>돌풍 채찍</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="tp_still_breath">
+        <span class="chip-cost">1</span>
+        <span>고요한 숨결</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>탄력</h4>
+            <p class="guide-desc">카드를 낼 때마다 탄력을 쌓고 피니셔로 한 번에 소비합니다.</p>
+            <ol class="guide-steps"><li>카드를 낼 때마다 탄력을 쌓는 카드를 모읍니다.</li><li>탄력을 충분히 쌓은 뒤 방출·피날레로 한 번에 소비해 큰 피해를 줍니다.</li><li>한 턴에 여러 장을 내야 하므로 드로우와 에너지 보조가 중요합니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="tp_momentum_drum">탄력의 북</button><button type="button" class="chip-item chip-sm" data-card-id="tp_releasing_gust">돌풍 방출</button><button type="button" class="chip-item chip-sm" data-card-id="tp_tailwind_finale">순풍 피날레</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_knotted_cord">매듭진 끈</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="tp_prayer_beads">바람의 염주</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_cracked_hourglass">금 간 모래시계</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_stormcallers_tally">폭풍소환사의 계산봉</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>자세</h4>
+            <p class="guide-desc">돌풍과 정적 자세를 전환하며 공격과 방어의 리듬을 만듭니다.</p>
+            <ol class="guide-steps"><li>돌풍 자세와 정적 자세를 바꾸는 카드를 모읍니다.</li><li>공격이 필요할 땐 돌풍, 버틸 땐 정적으로 전환해 매 턴 리듬을 만듭니다.</li><li>자세 전환에 따른 추가 효과를 노려 같은 턴에 연계하세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="tp_enter_gale">돌풍 진입</button><button type="button" class="chip-item chip-sm" data-card-id="tp_enter_stillness">정적 진입</button><button type="button" class="chip-item chip-sm" data-card-id="tp_stillness_anchor">정적의 닻</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="tp_stillness_charm">정적의 부적</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="tp_prayer_beads">바람의 염주</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_sentry_bell">파수꾼의 종</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_stillness_pearl">고요의 진주</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>정전기</h4>
+            <p class="guide-desc">적에게 정전기를 충전하고 피뢰침·방전으로 감전 폭발을 일으킵니다.</p>
+            <ol class="guide-steps"><li>적에게 정전기를 부여하고 터뜨리는 카드를 모읍니다.</li><li>정전기를 여러 겹 쌓은 뒤 방전으로 감전 폭발을 일으킵니다.</li><li>적이 많을수록 폭발이 강하므로 광역 부여 카드를 우선하세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="tp_static_brand">정전기 낙인</button><button type="button" class="chip-item chip-sm" data-card-id="tp_lightning_conduit">번개 피뢰침</button><button type="button" class="chip-item chip-sm" data-card-id="tp_discharge">방전</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_pepper_pouch">후추 주머니</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="a4r_silent_metronome">침묵의 메트로놈</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_duelists_glove">결투사의 장갑</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="tp_stormglass_orrery">기압계 천의의</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>폭풍</h4>
+            <p class="guide-desc">폭풍을 저장했다가 해방 카드로 쏟아냅니다.</p>
+            <ol class="guide-steps"><li>폭풍을 축적하는 카드와 해방 카드를 모읍니다.</li><li>폭풍을 최대한 모은 뒤 해방으로 전투를 한 번에 정리합니다.</li><li>축적하는 동안 약하므로 방어 카드로 턴을 벌어야 합니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="tp_storm_vessel">폭풍 그릇</button><button type="button" class="chip-item chip-sm" data-card-id="tp_storm_release">폭풍 해방</button><button type="button" class="chip-item chip-sm" data-card-id="tp_stormcaller_sigil">폭풍소환사의 인장</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="tp_stormglass_orrery">기압계 천의의</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="tp_typhoon_heart">태풍의 심장</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_tempest_lodestar">폭풍의 길잡이별</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_spare_candle">여분의 양초</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      <article class="char-profile" id="occultist" style="--accent: #16a085">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_occultist.png" alt="이졸데" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">금서의 독자</span>
+                <h2>이졸데</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=occultist">전용 카드 80장 보기 →</a>
+            </div>
+            <p class="char-desc">화형대의 불길에 던져졌어야 할 책을 읽는 촛불 속의 마녀입니다. 적에게 주술을 걸고, 자신의 저주와 상처를 양분 삼으며, 망자로부터 생명력을 마시고 매 턴 거대해지는 의식을 거행합니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 66</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 80장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>🕯️ 밀랍 인장 촛대</strong>
+              </div>
+              <p>카드를 소멸시킬 때마다 방어도를 2 얻습니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="oc_strike">
+        <span class="chip-cost">1</span>
+        <span>타격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="oc_defend">
+        <span class="chip-cost">1</span>
+        <span>수비</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="oc_hex_needle">
+        <span class="chip-cost">1</span>
+        <span>주술 바늘</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="oc_forbidden_index">
+        <span class="chip-cost">1</span>
+        <span>금서 색인</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>주술</h4>
+            <p class="guide-desc">주술을 겹겹이 걸고 전파·소모해 적이 맞을 때마다 추가 피해를 줍니다.</p>
+            <ol class="guide-steps"><li>주술을 부여하고 전파하는 카드를 모읍니다.</li><li>적에게 주술을 겹겹이 건 뒤, 주술을 소모하는 카드로 추가 피해를 줍니다.</li><li>주술이 붙은 적을 때릴 때마다 이득을 보는 카드와 조합하세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="oc_hexbolt">주술 화살</button><button type="button" class="chip-item chip-sm" data-card-id="oc_hex_scourge">주술 채찍질</button><button type="button" class="chip-item chip-sm" data-card-id="oc_death_knell">조종</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="oc_bone_dice">조작된 뼈 주사위</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_pepper_pouch">후추 주머니</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="a4r_silent_metronome">침묵의 메트로놈</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="oc_ledger_of_debts">부채 장부</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>제물</h4>
+            <p class="guide-desc">저주와 상태이상 카드를 소진해 카드·에너지·피해로 바꿉니다.</p>
+            <ol class="guide-steps"><li>저주·상태이상 카드를 소진하는 카드를 모읍니다.</li><li>덱에 부상·저주를 넣고, 그것을 소진해 카드·에너지·피해로 바꿉니다.</li><li>소진이 많을수록 강해지므로 소진 보조 유물과 궁합이 좋습니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="oc_cursed_lash">저주받은 채찍</button><button type="button" class="chip-item chip-sm" data-card-id="oc_sacrificial_knife">제물의 단검</button><button type="button" class="chip-item chip-sm" data-card-id="oc_ashen_maw">잿빛 아귀</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_ashen_crown">잿빛 왕관</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_cinder_tile">잿더미 타일</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_ember_stoker">부지깽이</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="oc_ledger_of_debts">부채 장부</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>흡혈</h4>
+            <p class="guide-desc">적을 맞히고 처치하며 체력을 회복하고 최대 체력을 키웁니다.</p>
+            <ol class="guide-steps"><li>공격하며 체력을 회복하는 카드를 모읍니다.</li><li>적을 때려 체력을 유지하고, 처치 시 회복·최대 체력 증가로 이어갑니다.</li><li>화력이 낮아지지 않도록 힘·주술 카드를 함께 섞으세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="oc_leech_touch">흡혈 접촉</button><button type="button" class="chip-item chip-sm" data-card-id="oc_vampiric_lance">흡혈의 창</button><button type="button" class="chip-item chip-sm" data-card-id="oc_tithe_of_souls">영혼 십일조</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="oc_crimson_chalice">진홍빛 성배</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_vulture_feather">독수리 깃털</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_overflow_chalice">넘치는 성배</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_last_drop_flask">마지막 한 방울 플라스크</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>의식</h4>
+            <p class="guide-desc">매 턴 성장하는 의식과 유지 카드로 전투가 길어질수록 강해집니다.</p>
+            <ol class="guide-steps"><li>매 턴 성장하는 의식 카드와 유지 카드를 모읍니다.</li><li>전투가 길어질수록 강해지므로 방어·회복으로 턴을 벌며 의식을 쌓습니다.</li><li>저주 카드를 뽑아 의식을 얻는 유물·카드와 조합하면 성장이 빨라집니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="oc_ritual_chant">의식의 영창</button><button type="button" class="chip-item chip-sm" data-card-id="oc_coven_rite">마녀단의 의식</button><button type="button" class="chip-item chip-sm" data-card-id="oc_hymn_of_ages">영겁의 찬송가</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_ritual_codex">의식의 전서</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_everbloom_seed">영원꽃 씨앗</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_rusty_buckle">녹슨 버클</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_stillness_pearl">고요의 진주</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      <article class="char-profile" id="artificer" style="--accent: #d08a2e">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_artificer.png" alt="마리 스프로켓" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">황동의 발명가</span>
+                <h2>마리 스프로켓</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=artificer">전용 카드 75장 보기 →</a>
+            </div>
+            <p class="char-desc">공방의 불이 꺼지지 않는 땜장이입니다. 매 턴 대신 싸워주는 구조물을 배치하고, 신체를 과부하해 에너지를 폭발시키며, 사용한 카드를 고철로 변환해 다음 기계의 동력으로 삼습니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 82</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 75장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>🔩 여분의 톱니바퀴</strong>
+              </div>
+              <p>전투 시작 시 파수 포탑을 2 얻고 방어도를 4 얻습니다. 카드를 소멸시킬 때마다 방어도를 3 얻습니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="af_strike">
+        <span class="chip-cost">1</span>
+        <span>타격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="af_defend">
+        <span class="chip-cost">1</span>
+        <span>수비</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="af_wrench_jab">
+        <span class="chip-cost">1</span>
+        <span>렌치 찌르기</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="af_sentry_kit">
+        <span class="chip-cost">1</span>
+        <span>파수 키트</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>구조물</h4>
+            <p class="guide-desc">매 턴 스스로 싸우는 포탑과 구조물을 설치해 판을 깝니다.</p>
+            <ol class="guide-steps"><li>포탑·구조물을 설치하는 카드를 모읍니다.</li><li>전투 초반에 구조물을 깔아두면 매 턴 자동으로 피해를 주고 회복합니다.</li><li>구조물이 깔린 뒤에는 방어·드로우 카드로 본체를 지키세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="af_install_vent">통풍구 설치</button><button type="button" class="chip-item chip-sm" data-card-id="af_install_mender">수리장치 설치</button><button type="button" class="chip-item chip-sm" data-card-id="af_install_assembly">조립 라인 설치</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="af_gyro_compass">자이로 나침반</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_brass_ward">놋쇠 방호종</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_knotted_cord">매듭진 끈</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_sentry_bell">파수꾼의 종</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>과부하</h4>
+            <p class="guide-desc">과부하로 에너지와 카드를 당겨 쓰고, 쌓이는 부담을 폭발로 바꿉니다.</p>
+            <ol class="guide-steps"><li>과부하를 얻고 소모하는 카드를 모읍니다.</li><li>과부하를 쌓아 에너지·카드를 당겨 쓰고, 과열 부담을 폭발 피해로 바꿉니다.</li><li>과열이 쌓이면 위험하므로 냉각 카드로 관리하세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="af_install_core">오버클럭 코어 설치</button><button type="button" class="chip-item chip-sm" data-card-id="af_install_afterburner">애프터버너 설치</button><button type="button" class="chip-item chip-sm" data-card-id="af_overload_strike">과부하 일격</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="af_coolant_pump">냉각수 펌프</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_cracked_hourglass">금 간 모래시계</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_dry_well">메마른 우물</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="a5r_overheat_sink">과열 방열판</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>고철</h4>
+            <p class="guide-desc">카드를 소진해 고철을 모으고, 소진량만큼 강해지는 카드로 마무리합니다.</p>
+            <ol class="guide-steps"><li>카드를 소진해 고철을 모으는 카드를 모읍니다.</li><li>고철을 많이 쌓은 뒤 고철 타이탄 같은 소비 카드로 마무리합니다.</li><li>소진 카드가 많으므로 덱을 얇게 유지해 순환을 빠르게 하세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="af_scrap_rig">고철 분쇄 장치</button><button type="button" class="chip-item chip-sm" data-card-id="af_install_recycler">재활용기 설치</button><button type="button" class="chip-item chip-sm" data-card-id="af_scrap_titan">고철 타이탄</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="af_lucky_rivet">행운의 리벳</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_cinder_tile">잿더미 타일</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_ember_stoker">부지깽이</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="a4r_inkwell">가라앉은 먹병</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      <article class="char-profile" id="beastcaller" style="--accent: #5fa043">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_beastcaller.png" alt="하티" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">야생의 우두머리</span>
+                <h2>하티</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=beastcaller">전용 카드 74장 보기 →</a>
+            </div>
+            <p class="char-desc">더스크스파이어 변방에서 늑대 무리의 손에 자랐습니다. 스스로 물어뜯고 소소한 공격을 폭풍으로 키워내는 야수 무리를 부르며, 사냥감의 피를 말리는 상처를 찢고, 죽음에 가까워질수록 더욱 치명적인 위력을 발휘합니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 88</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 74장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>🦴 뼈 호루라기</strong>
+              </div>
+              <p>전투 시작 시 무리를 3 얻습니다. 턴 시작 시 무리 3당 방어도를 1 얻습니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="bc_strike">
+        <span class="chip-cost">1</span>
+        <span>타격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="bc_defend">
+        <span class="chip-cost">1</span>
+        <span>수비</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="bc_snapping_pack">
+        <span class="chip-cost">1</span>
+        <span>쇄도하는 무리</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="bc_rend_and_rally">
+        <span class="chip-cost">1</span>
+        <span>찢고 집결</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>무리</h4>
+            <p class="guide-desc">늑대 무리를 소환해 수를 늘리고, 무리 수에 비례해 연타합니다.</p>
+            <ol class="guide-steps"><li>무리를 소환·증가시키는 카드를 모읍니다.</li><li>무리를 최대한 늘린 뒤 무리 수에 비례하는 공격으로 한 번에 몰아칩니다.</li><li>무리가 유지되는 동안 방어·회복 카드로 본체를 보호하세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="bc_pack_rush">무리 쇄도</button><button type="button" class="chip-item chip-sm" data-card-id="bc_rally_the_pack">무리 소집</button><button type="button" class="chip-item chip-sm" data-card-id="bc_unleash_the_pack">무리 방출</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="bc_hunters_horn">사냥꾼의 뿔나팔</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_knotted_cord">매듭진 끈</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_quiver_of_threes">세 발 화살통</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_duelists_glove">결투사의 장갑</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>출혈·사냥</h4>
+            <p class="guide-desc">출혈과 사냥감 표식을 남겨 다단 히트로 피를 말립니다.</p>
+            <ol class="guide-steps"><li>출혈과 사냥감 표식을 부여하는 카드를 모읍니다.</li><li>출혈을 여러 겹 쌓고 다단 히트로 터뜨려 적의 체력을 빠르게 깎습니다.</li><li>적을 처치할 때 이득을 보는 카드·유물과 조합하면 눈덩이처럼 강해집니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="bc_mark_the_prey">먹잇감 표식</button><button type="button" class="chip-item chip-sm" data-card-id="bc_rend_and_rally">찢고 집결</button><button type="button" class="chip-item chip-sm" data-card-id="bc_rending_aura">상흔의 기운</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="bc_cracked_fang">부서진 송곳니</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_vulture_feather">독수리 깃털</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_pepper_pouch">후추 주머니</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_reapers_tally">수확자의 계산판</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>광란</h4>
+            <p class="guide-desc">체력을 깎아 광란을 쌓고, 저체력일수록 치명적인 일격을 날립니다.</p>
+            <ol class="guide-steps"><li>체력을 대가로 광란을 얻는 카드를 모읍니다.</li><li>체력을 일부러 낮춰 광란을 쌓고, 저체력에서 강해지는 일격으로 마무리합니다.</li><li>죽을 만큼 체력이 낮아지지 않도록 회복 카드 한두 장을 꼭 섞으세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="bc_cornered">궁지</button><button type="button" class="chip-item chip-sm" data-card-id="bc_rabid_frenzy">광견병 광란</button><button type="button" class="chip-item chip-sm" data-card-id="bc_feral_rebirth">야수의 환생</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="bc_alpha_mantle">우두머리의 외투</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_bloodletters_heart">사혈사의 심장</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_phoenix_ember">불사조의 불씨</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_last_ember">마지막 불씨</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      <article class="char-profile" id="revenant" style="--accent: #7f8fa6">
+        <div class="char-top">
+          <div class="char-portrait">
+            <img src="assets/heroes/char_revenant.png" alt="모르덴" loading="lazy">
+          </div>
+          <div class="char-info">
+            <div class="char-head-row">
+              <div>
+                <span class="char-title-badge">죽음의 기사</span>
+                <h2>모르덴</h2>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="cards.html?class=revenant">전용 카드 75장 보기 →</a>
+            </div>
+            <p class="char-desc">성문 앞에서 쓰러졌으나 영면에 들지 못한 망령 기사입니다. 무덤에서 사용한 카드를 건져 올리고, 고통을 대가로 힘을 얻으며, 적들을 공포에 질리게 만들어 스스로 무너지게 합니다.</p>
+            <div class="char-stats">
+              <div class="spec-pill"><span>시작 체력</span><strong>❤️ 92</strong></div>
+              <div class="spec-pill"><span>시작 골드</span><strong>🪙 99</strong></div>
+              <div class="spec-pill"><span>전용 카드</span><strong>🃏 75장</strong></div>
+            </div>
+            
+            <div class="starter-relic-box">
+              <div class="starter-relic-head">
+                <span class="relic-badge">시작 유물</span>
+                <strong>🏺 금 간 유골함</strong>
+              </div>
+              <p>전투 승리 시 체력을 4 회복합니다. 매 턴 처음 체력을 잃을 때 방어도를 4 얻습니다.</p>
+            </div>
+            <div class="starter-deck-box">
+              <span class="ref-label">시작 덱 (클릭하여 상세 보기)</span>
+              <div class="chip-wrap">
+      <button type="button" class="chip-item" data-card-id="rv_strike">
+        <span class="chip-cost">1</span>
+        <span>타격</span>
+        <span class="chip-count">×5</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="rv_defend">
+        <span class="chip-cost">1</span>
+        <span>수비</span>
+        <span class="chip-count">×4</span>
+      </button>
+      <button type="button" class="chip-item" data-card-id="rv_grave_pull">
+        <span class="chip-cost">1</span>
+        <span>무덤의 손길</span>
+        
+      </button>
+      <button type="button" class="chip-item" data-card-id="rv_hollow_stare">
+        <span class="chip-cost">1</span>
+        <span>공허한 응시</span>
+        
+      </button></div>
+            </div>
+          </div>
+        </div>
+        
+      <div class="char-guides">
+        <h3>추천 아키타입 &amp; 운영 가이드</h3>
+        <div class="guide-grid">
+          
+          <div class="guide-card">
+            <h4>무덤</h4>
+            <p class="guide-desc">버리기·소진 더미를 자원으로 삼아 카드를 되살리고 재사용합니다.</p>
+            <ol class="guide-steps"><li>버린 카드 더미를 다시 쓰는 카드를 모읍니다.</li><li>카드를 버리거나 소진한 뒤 무덤에서 되살려 같은 카드를 반복 사용합니다.</li><li>버리기·소진과 궁합이 좋은 유물을 함께 챙기면 순환이 빨라집니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="rv_grave_pull">무덤의 손길</button><button type="button" class="chip-item chip-sm" data-card-id="rv_unearth">발굴</button><button type="button" class="chip-item chip-sm" data-card-id="rv_judgment_day">심판의 날</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rv_gravediggers_spade">무덤지기의 삽</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_ouroboros_ring">우로보로스의 반지</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_ashen_crown">잿빛 왕관</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_ossuary_lamp">납골당 등불</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>불사</h4>
+            <p class="guide-desc">체력을 대가로 힘을 얻고, 방어도를 이월하며 한 번은 죽음을 거부합니다.</p>
+            <ol class="guide-steps"><li>체력을 대가로 힘을 얻고 죽음을 버티는 카드를 모읍니다.</li><li>체력을 잃어 힘을 쌓고, 방어도를 이월해 다음 턴까지 버팁니다.</li><li>한 번은 죽음을 거부하는 효과를 믿고 과감하게 싸우되, 회복 수단도 남겨두세요.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="rv_spite">원한</button><button type="button" class="chip-item chip-sm" data-card-id="rv_hard_to_kill">불사신</button><button type="button" class="chip-item chip-sm" data-card-id="rv_ironbound">무쇠 결속</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rv_phylactery">몰락자의 성유물함</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="ra_phoenix_ember">불사조의 불씨</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_bloodletters_heart">사혈사의 심장</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_last_ember">마지막 불씨</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h4>공포</h4>
+            <p class="guide-desc">공포·부패·쇠약을 겹쳐 적을 약화시키고 디버프 수만큼 피해를 줍니다.</p>
+            <ol class="guide-steps"><li>공포·부패·쇠약을 부여하는 카드를 모읍니다.</li><li>적의 힘과 공격을 깎은 뒤, 디버프 수에 비례하는 피해로 마무리합니다.</li><li>디버프를 자주 부여할수록 이득을 보는 유물과 궁합이 좋습니다.</li></ol>
+            
+            <div class="guide-refs">
+              <span class="ref-label">핵심 카드</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm" data-card-id="rv_dread_wail">공포의 비명</button><button type="button" class="chip-item chip-sm" data-card-id="rv_spreading_rot">부패 확산</button><button type="button" class="chip-item chip-sm" data-card-id="rv_dread_sovereign">공포의 군주</button>
+              </div>
+            </div>
+            
+            <div class="guide-refs">
+              <span class="ref-label">추천 유물</span>
+              <div class="chip-wrap">
+                <button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rv_widows_ring">과부의 반지</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="a4r_silent_metronome">침묵의 메트로놈</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rc_pepper_pouch">후추 주머니</button><button type="button" class="chip-item chip-sm chip-relic" data-relic-id="rb_surveyors_chalk">측량사의 분필</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </article>
+    
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>DUNGEON RUSH</strong>
+        <span>싱글플레이 로그라이크 덱빌딩 RPG 공식 가이드 &amp; 도감</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">게임 소개</a> · <a href="dungeons.html">던전 소개</a> · <a href="characters.html">캐릭터 소개</a> · <a href="monsters.html">몬스터 소개</a> · <a href="cards.html">카드 소개</a> · <a href="statuses.html">상태 소개</a> · <a href="relics.html">유물 · 포션</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="detail-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="닫기" data-close-modal>✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="data/cards.js"></script>
+  <script src="data/relics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

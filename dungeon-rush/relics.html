@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>유물 · 포션 — Dungeon Rush 가이드 &amp; 도감</title>
+  <meta name="description" content="Dungeon Rush의 유물 227종, 포션 107종, 시련 24종 도감입니다.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="relics">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">⚔️</span>
+        <span class="brand-text">DUNGEON RUSH</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="주 메뉴">
+          <a class="nav-link" href="index.html">게임 소개</a>
+          <a class="nav-link" href="dungeons.html">던전 소개</a>
+          <a class="nav-link" href="characters.html">캐릭터 소개</a>
+          <a class="nav-link" href="monsters.html">몬스터 소개</a>
+          <a class="nav-link" href="cards.html">카드 소개</a>
+          <a class="nav-link" href="statuses.html">상태 소개</a>
+          <a class="nav-link active" aria-current="page" href="relics.html">유물 · 포션</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    
+    <section class="page-hero">
+      <div class="container">
+        <h1>유물 · 포션 · 시련</h1>
+        <p>탐험의 판도를 바꾸는 유물 227종, 포션 107종, 도전 시련 24종을 확인하세요.</p>
+        <div class="tab-bar" role="tablist">
+          <button class="tab-btn active" type="button" role="tab" data-tab="relics" aria-selected="true">유물 (227)</button>
+          <button class="tab-btn" type="button" role="tab" data-tab="potions" aria-selected="false">포션 (107)</button>
+          <button class="tab-btn" type="button" role="tab" data-tab="trials" aria-selected="false">시련 (24)</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="panel-relics" class="tab-panel">
+          <div class="filter-bar">
+            <input id="relic-search" class="search-input" type="search" placeholder="유물 이름 또는 효과 검색..." autocomplete="off">
+            <select id="relic-rarity" class="filter-select" aria-label="희귀도 필터">
+              <option value="all">모든 희귀도</option>
+              <option value="starter">기본</option>
+              <option value="common">일반</option>
+              <option value="uncommon">고급</option>
+              <option value="rare">희귀</option>
+              <option value="boss">보스</option>
+              <option value="shop">상점</option>
+              <option value="event">이벤트</option>
+            </select>
+            <select id="relic-class" class="filter-select" aria-label="직업 필터">
+              <option value="all">공용 + 전용 전체</option>
+              <option value="common_only">공용 유물만</option>
+              <option value="berserker">그롬 전용</option><option value="shade">녹시아 전용</option><option value="arcanist">글라세나 전용</option><option value="warden">브란트 전용</option><option value="tempest">템페스 전용</option><option value="occultist">이졸데 전용</option><option value="artificer">마리 스프로켓 전용</option><option value="beastcaller">하티 전용</option><option value="revenant">모르덴 전용</option>
+            </select>
+            <button id="relic-reset" class="btn btn-ghost btn-sm" type="button">초기화</button>
+          </div>
+          <div class="result-meta"><span id="relic-count"></span></div>
+          <div id="relic-grid" class="item-grid"></div>
+          <div class="load-more-wrap">
+            <button id="relic-more" class="btn btn-secondary" type="button" hidden>더 보기</button>
+          </div>
+        </div>
+
+        <div id="panel-potions" class="tab-panel" hidden>
+          <div class="filter-bar">
+            <input id="potion-search" class="search-input" type="search" placeholder="포션 이름 또는 효과 검색..." autocomplete="off">
+            <select id="potion-rarity" class="filter-select" aria-label="희귀도 필터">
+              <option value="all">모든 희귀도</option>
+              <option value="common">일반</option>
+              <option value="uncommon">고급</option>
+              <option value="rare">희귀</option>
+            </select>
+            <button id="potion-reset" class="btn btn-ghost btn-sm" type="button">초기화</button>
+          </div>
+          <div class="result-meta"><span id="potion-count"></span></div>
+          <div id="potion-grid" class="item-grid"></div>
+        </div>
+
+        <div id="panel-trials" class="tab-panel" hidden>
+          <div class="filter-bar">
+            <input id="trial-search" class="search-input" type="search" placeholder="시련 이름 또는 효과 검색..." autocomplete="off">
+            <select id="trial-kind" class="filter-select" aria-label="유형 필터">
+              <option value="all">제약 + 축복 전체</option>
+              <option value="handicap">제약 (점수 보너스 +)</option>
+              <option value="boon">축복 (점수 보정 -)</option>
+            </select>
+          </div>
+          <div class="result-meta"><span id="trial-count"></span></div>
+          <div id="trial-grid" class="item-grid"></div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>DUNGEON RUSH</strong>
+        <span>싱글플레이 로그라이크 덱빌딩 RPG 공식 가이드 &amp; 도감</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">게임 소개</a> · <a href="dungeons.html">던전 소개</a> · <a href="characters.html">캐릭터 소개</a> · <a href="monsters.html">몬스터 소개</a> · <a href="cards.html">카드 소개</a> · <a href="statuses.html">상태 소개</a> · <a href="relics.html">유물 · 포션</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="detail-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="닫기" data-close-modal>✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="data/relics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
