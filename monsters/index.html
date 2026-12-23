@@ -25,6 +25,9 @@
           <a href="monsters.html" class="nav-link">몬스터 도감</a>
           <a href="dungeons.html" class="nav-link">던전 가이드</a>
           <a href="systems.html" class="nav-link">성장 · 시스템</a>
+          <div class="nav-store-group">
+          <a class="nav-store-btn" href="https://m.onestore.co.kr/v2/ko-kr/app/0001005965" target="_blank" rel="noopener noreferrer" title="원스토어에서 다운로드"><img class="store-logo-sm" src="assets/ui/store-onestore.png" alt="원스토어" width="18" height="18" /><span>원스토어</span></a>
+          </div>
       </nav>
     </div>
   </header>
@@ -44,6 +47,7 @@
           <a href="monsters.html" class="btn btn-primary">📖 몬스터 도감 보기 (149종)</a>
           <a href="dungeons.html" class="btn btn-secondary">🏰 던전 &amp; 컨텐츠 안내</a>
           <a href="systems.html" class="btn btn-secondary">✨ 유물 · 태그 · 성장</a>
+          <a href="https://m.onestore.co.kr/v2/ko-kr/app/0001005965" class="btn btn-store" target="_blank" rel="noopener noreferrer"><img class="store-logo-md" src="assets/ui/store-onestore.png" alt="원스토어" width="20" height="20" /><span>원스토어에서 다운로드</span></a>
         </div>
 
         <div class="stats-strip">
@@ -139,28 +143,92 @@
         </div>
 
         <div class="element-chart-wrap">
-          <div class="card">
+          <div class="card element-chart-card">
             <h3>🔄 4대 속성 순환 상성 (유리 시 1.5배 피해)</h3>
-            <div class="cycle-flow">
-              <span class="badge elem-water">💧 물</span>
-              <span class="cycle-arrow">→ <strong>x1.5</strong></span>
-              <span class="badge elem-fire">🔥 불</span>
-              <span class="cycle-arrow">→ <strong>x1.5</strong></span>
-              <span class="badge elem-wind">🍃 바람</span>
-              <span class="cycle-arrow">→ <strong>x1.5</strong></span>
-              <span class="badge elem-earth">⛰️ 땅</span>
-              <span class="cycle-arrow">→ <strong>x1.5</strong></span>
-              <span class="badge elem-water">💧 물</span>
+            <div class="element-diamond-box" aria-label="4대 속성 순환 상성: 물은 불에, 불은 바람에, 바람은 땅에, 땅은 물에 1.5배 피해">
+              <div class="element-diamond">
+                <!-- Top: 불 -->
+                <div class="elem-node elem-node-top">
+                  <div class="elem-icon-box elem-box-fire" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="rgba(239, 68, 68, 0.3)" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                  </div>
+                  <span class="elem-node-label elem-text-fire">불</span>
+                </div>
+
+                <!-- Right: 바람 -->
+                <div class="elem-node elem-node-right">
+                  <div class="elem-icon-box elem-box-wind" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></svg>
+                  </div>
+                  <span class="elem-node-label elem-text-wind">바람</span>
+                </div>
+
+                <!-- Bottom: 땅 -->
+                <div class="elem-node elem-node-bottom">
+                  <div class="elem-icon-box elem-box-earth" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="rgba(245, 158, 11, 0.3)" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
+                  </div>
+                  <span class="elem-node-label elem-text-earth">땅</span>
+                </div>
+
+                <!-- Left: 물 -->
+                <div class="elem-node elem-node-left">
+                  <div class="elem-icon-box elem-box-water" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="rgba(59, 130, 246, 0.3)" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+                  </div>
+                  <span class="elem-node-label elem-text-water">물</span>
+                </div>
+
+                <!-- Top-Right: 불 -> 바람 -->
+                <div class="elem-arrow elem-arrow-tr elem-text-fire" aria-hidden="true">
+                  <span class="elem-arrow-mult">x1.5</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+
+                <!-- Right-Bottom: 바람 -> 땅 -->
+                <div class="elem-arrow elem-arrow-rb elem-text-wind" aria-hidden="true">
+                  <span class="elem-arrow-mult elem-arrow-mult-flip">x1.5</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+
+                <!-- Bottom-Left: 땅 -> 물 -->
+                <div class="elem-arrow elem-arrow-bl elem-text-earth" aria-hidden="true">
+                  <span class="elem-arrow-mult elem-arrow-mult-flip">x1.5</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+
+                <!-- Left-Top: 물 -> 불 -->
+                <div class="elem-arrow elem-arrow-lt elem-text-water" aria-hidden="true">
+                  <span class="elem-arrow-mult">x1.5</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </div>
+              </div>
             </div>
             <p>보스 공략이 막힐 때는 보스 속성에 유리한 속성 딜러를 편성해 1.5배 약점 피해를 노려보세요.</p>
           </div>
 
-          <div class="card">
+          <div class="card element-chart-card">
             <h3>✨ 빛 &amp; 어둠 상호 상성 (상호 1.5배 피해)</h3>
-            <div class="cycle-flow">
-              <span class="badge elem-light">☀️ 빛</span>
-              <span class="cycle-arrow">⇄ <strong>상호 x1.5</strong> ⇄</span>
-              <span class="badge elem-dark">🌙 어둠</span>
+            <div class="element-dual-box" aria-label="빛과 어둠 상호 상성: 서로 1.5배 피해">
+              <div class="elem-node">
+                <div class="elem-icon-box elem-box-light" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="rgba(250, 204, 21, 0.3)" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                </div>
+                <span class="elem-node-label elem-text-light">빛</span>
+              </div>
+
+              <div class="elem-dual-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                <span>x1.5</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </div>
+
+              <div class="elem-node">
+                <div class="elem-icon-box elem-box-dark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="rgba(168, 85, 247, 0.3)" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </div>
+                <span class="elem-node-label elem-text-dark">어둠</span>
+              </div>
             </div>
             <p>빛과 어둠 속성은 서로에게 1.5배의 피해를 입힙니다. 강력한 공격력을 가진 대신 역상성 피해도 크므로 탱커 배치가 중요합니다.</p>
           </div>
@@ -392,6 +460,13 @@
       <div>
         <div class="footer-title">MONSTERS · 게임 안내 사이트</div>
         <p class="footer-desc">수집 · 진화 · 태그 · 리더 스킬 기반 전략 RPG 가이드 (등록 몬스터 149종)</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">게임 소개</a>
+        <a href="monsters.html">몬스터 도감</a>
+        <a href="dungeons.html">던전 가이드</a>
+        <a href="systems.html">성장 · 시스템</a>
+        <a class="footer-store-link" href="https://m.onestore.co.kr/v2/ko-kr/app/0001005965" target="_blank" rel="noopener noreferrer"><img class="store-logo-xs" src="assets/ui/store-onestore.png" alt="원스토어" width="15" height="15" /><span>원스토어 다운로드</span></a>
       </div>
     </div>
   </footer>

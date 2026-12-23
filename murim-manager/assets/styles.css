@@ -207,6 +207,44 @@ p {
   border-color: rgba(212, 162, 66, 0.35);
 }
 
+.nav-store-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 6px;
+}
+
+.nav-store-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  background: rgba(240, 230, 210, 0.08);
+  border: 1px solid rgba(240, 230, 210, 0.22);
+  color: var(--parchment);
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
+}
+
+.nav-store-btn:hover {
+  background: rgba(240, 230, 210, 0.15);
+  border-color: rgba(212, 162, 66, 0.65);
+  color: var(--gold-bright);
+  transform: translateY(-1px);
+}
+
+.store-logo-xs,
+.store-logo-sm,
+.store-logo-md {
+  border-radius: 4px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .nav-toggle {
   display: none;
   align-items: center;
@@ -288,6 +326,19 @@ p {
   background: rgba(240, 230, 210, 0.06);
   color: var(--parchment);
   border-color: var(--parchment-dim);
+}
+
+/* Store CTA: 스토어 다운로드 버튼 */
+.btn-store {
+  background: rgba(240, 230, 210, 0.09);
+  border-color: rgba(240, 230, 210, 0.24);
+  color: var(--parchment);
+}
+
+.btn-store:hover {
+  background: rgba(240, 230, 210, 0.16);
+  border-color: var(--gold);
+  color: var(--gold-bright);
 }
 
 /* ==========================================================================
@@ -936,8 +987,21 @@ tbody tr:hover {
 .footer-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 16px;
   font-size: 0.9rem;
+}
+
+.footer-links .footer-store-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--parchment);
+  font-weight: 700;
+}
+
+.footer-links .footer-store-link:hover {
+  color: var(--gold-bright);
 }
 
 .footer-copy {
@@ -982,6 +1046,13 @@ tbody tr:hover {
   }
   .site-nav.open {
     display: flex;
+  }
+  .nav-store-group {
+    margin-left: 0;
+    margin-top: 6px;
+    padding-top: 10px;
+    border-top: 1px solid var(--ink-wash);
+    flex-wrap: wrap;
   }
   .grid-2,
   .grid-3,

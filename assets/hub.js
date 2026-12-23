@@ -291,6 +291,17 @@
       ? `<span class="game-cta" aria-disabled="true"><span>가이드 준비 중</span><span aria-hidden="true">⏳</span></span>`
       : `<a class="game-cta" href="${escapeHtml(gameUrl)}"><span>${escapeHtml(title)} 가이드 열기</span><span class="game-cta-arrow" aria-hidden="true">→</span></a>`;
 
+    const storeUrl = !isComingSoon ? safeUrl(game.storeUrl) : '';
+    const storeCtaHtml = storeUrl
+      ? `<a class="game-store-cta" href="${escapeHtml(storeUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(title)} 원스토어에서 다운로드">
+          <span class="game-store-cta-label">
+            <img class="store-logo" src="assets/store-onestore.png" alt="" width="18" height="18" loading="lazy" />
+            <span>원스토어에서 다운로드</span>
+          </span>
+          <span class="game-cta-arrow" aria-hidden="true">↗</span>
+        </a>`
+      : '';
+
     return `
       <article class="game-card${isComingSoon ? ' is-coming-soon' : ''}" style="--card-accent: ${accent}; --card-accent-soft: ${accentSoft};">
         ${coverTagOpen}
@@ -321,7 +332,10 @@
                 ? `<span class="game-links-label">바로가기 메뉴</span><div class="game-quick-links">${linksHtml}</div>`
                 : ''
             }
-            ${ctaHtml}
+            <div class="game-cta-group">
+              ${ctaHtml}
+              ${storeCtaHtml}
+            </div>
           </div>
         </div>
       </article>

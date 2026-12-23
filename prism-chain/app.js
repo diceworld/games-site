@@ -61,8 +61,8 @@
     });
   }
 
-  // Active nav link highlight on scroll
-  const navLinks = Array.from(document.querySelectorAll('.site-nav a'));
+  // Active nav link highlight on scroll (only internal hash anchors)
+  const navLinks = Array.from(document.querySelectorAll('.site-nav a[href^="#"]'));
   const sections = navLinks
     .map((link) => document.querySelector(link.getAttribute('href')))
     .filter(Boolean);
@@ -82,5 +82,56 @@
     );
 
     sections.forEach((section) => observer.observe(section));
+  }
+
+  // Screenshot Lightbox
+  const triggers = Array.from(document.querySelectorAll('.screenshot-trigger'));
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxTitle = document.getElementById('lightbox-title');
+  const lightboxDesc = document.getElementById('lightbox-desc');
+  const prevBtn = lightbox?.querySelector('.lightbox-prev');
+  const nextBtn = lightbox?.querySelector('.lightbox-next');
+
+  if (lightbox && lightboxImg && triggers.length > 0) {
+    let currentIndex = 0;
+
+    function showSlide(index) {
+      currentIndex = (index + triggers.length) % triggers.length;
+      const trigger = triggers[currentIndex];
+      lightboxImg.src = trigger.dataset.lightboxSrc || '';
+      lightboxImg.alt = trigger.dataset.lightboxTitle || '';
+      if (lightboxTitle) lightboxTitle.textContent = trigger.dataset.lightboxTitle || '';
+      if (lightboxDesc) lightboxDesc.textContent = trigger.dataset.lightboxCaption || '';
+    }
+
+    function openLightbox(index) {
+      showSlide(index);
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    triggers.forEach((trigger, idx) => {
+      trigger.addEventListener('click', () => openLightbox(idx));
+    });
+
+    lightbox.querySelectorAll('[data-lightbox-close]').forEach((el) => {
+      el.addEventListener('click', closeLightbox);
+    });
+
+    prevBtn?.addEventListener('click', () => showSlide(currentIndex - 1));
+    nextBtn?.addEventListener('click', () => showSlide(currentIndex + 1));
+
+    document.addEventListener('keydown', (event) => {
+      if (lightbox.hidden) return;
+      if (event.key === 'Escape') closeLightbox();
+      else if (event.key === 'ArrowLeft') showSlide(currentIndex - 1);
+      else if (event.key === 'ArrowRight') showSlide(currentIndex + 1);
+    });
   }
 })();

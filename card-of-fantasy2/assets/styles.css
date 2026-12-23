@@ -177,6 +177,43 @@ code {
   color: #161106;
 }
 
+.nav-store-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: 0.4rem;
+}
+
+.nav-store-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.72rem;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #fff;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+}
+
+.nav-store-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(234, 185, 88, 0.55);
+  transform: translateY(-1px);
+}
+
+.store-logo-xs,
+.store-logo-sm,
+.store-logo-md {
+  border-radius: 4px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .menu-toggle {
   display: none;
   flex-direction: column;
@@ -254,18 +291,22 @@ code {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.45rem;
-  padding: 0.75rem 1.35rem;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0 1.35rem;
   border-radius: 10px;
   font-weight: 700;
   font-size: 0.95rem;
+  line-height: 1.2;
+  white-space: nowrap;
   border: 1px solid transparent;
   cursor: pointer;
   transition: transform 0.15s ease, background 0.18s ease, border-color 0.18s ease;
@@ -273,6 +314,17 @@ code {
 
 .btn:hover {
   transform: translateY(-1px);
+}
+
+.btn-store {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.btn-store:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(234, 185, 88, 0.55);
 }
 
 .btn-primary {
@@ -1615,6 +1667,18 @@ code {
   color: var(--gold);
 }
 
+.footer-links .footer-store-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #e5ecf7;
+  font-weight: 700;
+}
+
+.footer-links .footer-store-link:hover {
+  color: var(--gold);
+}
+
 .footer-meta {
   display: flex;
   flex-wrap: wrap;
@@ -1686,6 +1750,13 @@ code {
     border-bottom: 1px solid var(--border);
   }
   .site-nav.is-open { display: flex; }
+  .nav-store-group {
+    margin-left: 0;
+    margin-top: 0.35rem;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
 }
 
 @media (max-width: 580px) {

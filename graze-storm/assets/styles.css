@@ -131,6 +131,43 @@ img {
   box-shadow: 0 0 18px rgba(34, 211, 238, 0.15);
 }
 
+.nav-store-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 6px;
+}
+
+.nav-store-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+}
+
+.nav-store-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(34, 211, 238, 0.55);
+  transform: translateY(-1px);
+}
+
+.store-logo-xs,
+.store-logo-sm,
+.store-logo-md {
+  border-radius: 4px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .mobile-menu-btn {
   display: none;
   background: rgba(15, 23, 48, 0.9);
@@ -235,6 +272,7 @@ main {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 12px;
 }
 
@@ -243,10 +281,13 @@ main {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 12px 22px;
+  min-height: 46px;
+  padding: 0 22px;
   border-radius: 12px;
   font-size: 0.95rem;
   font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
   cursor: pointer;
   border: 1px solid transparent;
   transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
@@ -1079,6 +1120,30 @@ main {
   color: var(--cyan);
 }
 
+.footer-links .footer-store-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #e2e8f0;
+  font-weight: 700;
+}
+
+.footer-links .footer-store-link:hover {
+  color: var(--cyan);
+}
+
+.btn-store {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.btn-store:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(34, 211, 238, 0.55);
+  transform: translateY(-1px);
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
   .hero-content {
@@ -1117,6 +1182,13 @@ main {
   }
   .main-nav.open {
     display: flex;
+  }
+  .nav-store-group {
+    margin-left: 0;
+    margin-top: 6px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border-subtle);
+    flex-wrap: wrap;
   }
   .hero-stats-grid {
     grid-template-columns: repeat(2, 1fr);

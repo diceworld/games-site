@@ -20,6 +20,7 @@
  *   badgeIcon: '',           // 선택: 정사각형 아이콘 경로 (없으면 badgeText 사용)
  *   badgeText: 'NG',         // badgeIcon이 없을 때 표시할 2글자 이니셜
  *   url: 'new-game-slug/index.html',
+ *   storeUrl: 'https://m.onestore.co.kr/v2/ko-kr/app/...', // 선택: 원스토어 다운로드 링크
  *   tagline: '게임의 핵심 매력을 한 줄로 요약',
  *   description: '게임 특징과 가이드에서 확인할 수 있는 내용을 2~3줄로 설명합니다.',
  *   highlights: ['핵심 특징 1', '핵심 특징 2', '핵심 특징 3'],
@@ -62,7 +63,8 @@ window.GAMES_CATALOG = [
     badgeIcon: 'assets/thumbs/card-of-fantasy2-icon.png',
     badgeText: 'CF',
     url: 'card-of-fantasy2/index.html',
-    tagline: '정확히 25장의 카드로 완성하는 정통 턴제 전략 배틀',
+    storeUrl: 'https://m.onestore.co.kr/v2/ko-kr/app/0001006637',
+    tagline: '25장의 카드로 완성하는 정통 턴제 전략 배틀',
     description:
       '전투 중 실시간으로 진화하는 유닛과 5대 마스터의 고유 오라를 조합하세요. 695종 카드 도감, 153종 스킬 백과, 150 모험 스테이지와 17개 클래스 카드리그·보스 레이드 공략을 제공합니다.',
     highlights: [
@@ -96,9 +98,10 @@ window.GAMES_CATALOG = [
     accentSoft: 'rgba(192, 132, 252, 0.16)',
     cover: 'assets/thumbs/monster-rush.jpg',
     coverPosition: 'center 35%',
-    badgeIcon: '',
+    badgeIcon: 'assets/thumbs/monster-rush-icon.png',
     badgeText: 'MR',
     url: 'monster-rush/index.html',
+    storeUrl: 'https://m.onestore.co.kr/v2/ko-kr/app/0001007883',
     tagline: '포지션 보너스 · 30종 태그 시너지 · 2배속 피버 방치형 RPG',
     description:
       '149종의 몬스터를 수집·진화시켜 3인 파티를 완성하세요. 리더·딜러·탱커 포지션 보너스, 3마리 동일 태그 시너지, 피버 고속 전투와 타임스톤 회귀로 무한의 탑과 챔피언 리그를 정복할 수 있습니다.',
@@ -132,9 +135,10 @@ window.GAMES_CATALOG = [
     accentSoft: 'rgba(251, 146, 60, 0.16)',
     cover: 'assets/thumbs/monsters.jpg',
     coverPosition: 'center 35%',
-    badgeIcon: '',
+    badgeIcon: 'assets/thumbs/monsters-icon.png',
     badgeText: 'MO',
     url: 'monsters/index.html',
+    storeUrl: 'https://m.onestore.co.kr/v2/ko-kr/app/0001005965',
     tagline: '야생 포획 · 리더 스킬 · 6대 속성 상성 정통 턴제 RPG',
     description:
       '전투 중 적의 체력을 낮춰 직접 포획하고 1레벨부터 최강으로 육성하는 정통 수집형 턴제 RPG. 6대 속성 상성, 1번 슬롯 리더 스킬 조합, 역할군별 파티 전략 및 11종 영구 유물 정보를 확인하세요.',
@@ -168,9 +172,10 @@ window.GAMES_CATALOG = [
     accentSoft: 'rgba(79, 209, 181, 0.16)',
     cover: 'assets/thumbs/murim-manager.jpg',
     coverPosition: 'center 28%',
-    badgeIcon: 'murim-manager/assets/images/ic_launcher_round.webp',
+    badgeIcon: 'assets/thumbs/murim-manager-icon.png',
     badgeText: 'MM',
     url: 'murim-manager/index.html',
+    storeUrl: 'https://m.onestore.co.kr/v2/ko-kr/app/0000740087',
     tagline: '천하제일 문파의 장문인이 되어 강호의 패권을 쟁취하는 정통 무협 매니저',
     description:
       '구파일방·오대세가·마교가 격돌하는 강호에서 무림인을 영입·육성하고 120종 무공과 2단계 듀얼 전술로 실시간 비무를 지휘하세요. 128개 문파 백과, 이적료 공식, 탐험 모드와 패왕전 공략을 제공합니다.',
@@ -210,6 +215,7 @@ window.GAMES_CATALOG = [
     badgeIcon: 'assets/thumbs/graze-storm-icon.png',
     badgeText: 'GS',
     url: 'graze-storm/index.html',
+    storeUrl: 'https://m.onestore.co.kr/v2/ko-kr/app/0001015451',
     tagline: '스칠수록 강해지는 세로형 탄막 로그라이트 슈팅',
     description:
       '적의 탄막을 종이 한 장 차이로 스쳐 지나가 반격 유도탄과 아드레날린 폭주를 이끌어내세요. 13종 플레이어 기체, 17종 레벨업 스킬 시너지, 50개 스테이지와 무한 영역·32종 보스 공략을 제공합니다.',
@@ -243,9 +249,10 @@ window.GAMES_CATALOG = [
     accentSoft: 'rgba(244, 114, 182, 0.16)',
     cover: 'assets/thumbs/prism-chain.jpg',
     coverPosition: 'center 42%',
-    badgeIcon: 'prism-chain/favicon.svg',
+    badgeIcon: 'assets/thumbs/prism-chain-icon.png',
     badgeText: 'PC',
     url: 'prism-chain/index.html',
+    storeUrl: 'https://m.onestore.co.kr/v2/ko-kr/app/0001015454',
     tagline: '한붓으로 엮고 고리로 터뜨리는 7×7 8방향 체인 퍼즐',
     description:
       '같은 색 젬을 상하좌우·대각선 8방향으로 연결해 터뜨리고, 4개 이상 닫힌 고리(루프)로 만능 프리즘을 생성하세요. 30초 턴 타이머, 8종 로그라이크 유물, 3종 보스전과 5종 테마팩 가이드를 제공합니다.',
@@ -281,7 +288,7 @@ window.GAMES_CATALOG = [
     accentSoft: 'rgba(248, 113, 113, 0.16)',
     cover: 'assets/thumbs/dungeon-rush.jpg',
     coverPosition: 'center 42%',
-    badgeIcon: '',
+    badgeIcon: 'assets/thumbs/dungeon-rush-icon.png',
     badgeText: 'DR',
     url: 'dungeon-rush/index.html',
     tagline: '어둠 속 9개 막의 던전을 돌파하는 오프라인 로그라이크 덱빌딩 RPG',

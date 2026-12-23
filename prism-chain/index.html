@@ -8,8 +8,15 @@
     name="description"
     content="7×7 8방향 한붓그리기 로그라이크 체인 퍼즐, Prism Chain의 게임 소개, 기본 규칙, 유물 도감, 보스전 및 테마팩 안내 페이지입니다."
   />
+  <meta property="og:title" content="Prism Chain — 공식 게임 가이드" />
+  <meta
+    property="og:description"
+    content="한붓으로 엮고, 고리로 터뜨려라! 7×7 8방향 한붓그리기 로그라이크 체인 퍼즐 Prism Chain."
+  />
+  <meta property="og:image" content="./assets/store/graphic.png" />
   <meta name="theme-color" content="#090b14" />
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/png" href="./assets/store/icon.png" />
+  <link rel="apple-touch-icon" href="./assets/store/icon.png" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -19,7 +26,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark" aria-hidden="true">◈</span>
+        <img class="brand-icon" src="./assets/store/icon.png" alt="Prism Chain" width="32" height="32" />
         <span class="brand-name">Prism Chain</span>
       </a>
 
@@ -42,6 +49,9 @@
         <a href="#bosses">보스전</a>
         <a href="#themes">테마팩</a>
         <a href="#tips">공략 &amp; FAQ</a>
+        <div class="nav-store-group">
+          <a class="nav-store-btn" href="https://m.onestore.co.kr/v2/ko-kr/app/0001015454" target="_blank" rel="noopener noreferrer" title="원스토어에서 다운로드"><img class="store-logo-sm" src="./assets/ui/store-onestore.png" alt="원스토어" width="18" height="18" /><span>원스토어</span></a>
+        </div>
       </nav>
     </div>
   </header>
@@ -64,6 +74,7 @@
           </p>
 
           <div class="hero-actions">
+            <a class="btn btn-store" href="https://m.onestore.co.kr/v2/ko-kr/app/0001015454" target="_blank" rel="noopener noreferrer"><img class="store-logo-md" src="./assets/ui/store-onestore.png" alt="원스토어" width="20" height="20" /><span>원스토어에서 다운로드</span></a>
             <a href="#rules" class="btn btn-primary">게임 규칙 보기</a>
             <a href="#relics" class="btn btn-secondary">유물 도감 (8종)</a>
             <a href="#themes" class="btn btn-ghost">테마팩 보기</a>
@@ -89,73 +100,14 @@
           </div>
         </div>
 
-        <div class="hero-visual" aria-hidden="true">
-      <svg class="prism-orbit-svg" viewBox="0 0 300 280" role="presentation">
-        <defs>
-          <linearGradient id="chain-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#38bdf8" />
-            <stop offset="50%" stop-color="#c084fc" />
-            <stop offset="100%" stop-color="#facc15" />
-          </linearGradient>
-          <radialGradient id="prism-core" cx="50%" cy="45%" r="55%">
-            <stop offset="0%" stop-color="#ffffff" />
-            <stop offset="45%" stop-color="#a5f3fc" />
-            <stop offset="100%" stop-color="#818cf8" />
-          </radialGradient>
-        </defs>
-        <polygon
-          points="150,42 252,112 214,224 86,224 48,112"
-          fill="rgba(56, 189, 248, 0.05)"
-          stroke="url(#chain-stroke)"
-          stroke-width="3"
-          stroke-dasharray="8 6"
-          class="orbit-ring"
+        <div class="hero-visual hero-visual-graphic">
+        <img
+          class="hero-graphic-img"
+          src="./assets/store/graphic.png"
+          alt="Prism Chain 대표 그래픽"
+          loading="eager"
         />
-        <line x1="150" y1="42" x2="150" y2="142" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
-        <line x1="252" y1="112" x2="150" y2="142" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
-        <line x1="214" y1="224" x2="150" y2="142" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
-        <line x1="86" y1="224" x2="150" y2="142" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
-        <line x1="48" y1="112" x2="150" y2="142" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
-        
-        <g transform="translate(150, 42)">
-          <circle r="28" fill="rgba(255, 59, 107, 0.75)" opacity="0.22" />
-          <polygon points="0,-20 18,-10 18,10 0,20 -18,10 -18,-10" fill="#ff3b6b" stroke="#ff9ebb" stroke-width="2" />
-          <polygon points="0,-13 11,-6 0,1 -11,-6" fill="rgba(255,255,255,0.35)" />
-        </g>
-      
-        <g transform="translate(252, 112)">
-          <circle r="28" fill="rgba(41, 152, 255, 0.75)" opacity="0.22" />
-          <polygon points="0,-20 18,-10 18,10 0,20 -18,10 -18,-10" fill="#2998ff" stroke="#9bd4ff" stroke-width="2" />
-          <polygon points="0,-13 11,-6 0,1 -11,-6" fill="rgba(255,255,255,0.35)" />
-        </g>
-      
-        <g transform="translate(214, 224)">
-          <circle r="28" fill="rgba(24, 217, 139, 0.75)" opacity="0.22" />
-          <polygon points="0,-20 18,-10 18,10 0,20 -18,10 -18,-10" fill="#18d98b" stroke="#9affd3" stroke-width="2" />
-          <polygon points="0,-13 11,-6 0,1 -11,-6" fill="rgba(255,255,255,0.35)" />
-        </g>
-      
-        <g transform="translate(86, 224)">
-          <circle r="28" fill="rgba(255, 184, 41, 0.75)" opacity="0.22" />
-          <polygon points="0,-20 18,-10 18,10 0,20 -18,10 -18,-10" fill="#ffb829" stroke="#ffe699" stroke-width="2" />
-          <polygon points="0,-13 11,-6 0,1 -11,-6" fill="rgba(255,255,255,0.35)" />
-        </g>
-      
-        <g transform="translate(48, 112)">
-          <circle r="28" fill="rgba(182, 92, 255, 0.75)" opacity="0.22" />
-          <polygon points="0,-20 18,-10 18,10 0,20 -18,10 -18,-10" fill="#b65cff" stroke="#e2b8ff" stroke-width="2" />
-          <polygon points="0,-13 11,-6 0,1 -11,-6" fill="rgba(255,255,255,0.35)" />
-        </g>
-      
-        <g transform="translate(150, 142)">
-          <g class="prism-center">
-            <circle r="38" fill="rgba(165, 243, 252, 0.16)" />
-            <polygon points="0,-28 24,0 0,28 -24,0" fill="url(#prism-core)" stroke="#ffffff" stroke-width="2" />
-            <polygon points="0,-16 12,0 0,16 -12,0" fill="rgba(255,255,255,0.65)" />
-          </g>
-        </g>
-      </svg>
-    </div>
+      </div>
       </div>
     </section>
 
@@ -234,6 +186,177 @@
       </article>
     
         </div>
+
+        <div class="subsection-head screenshot-head">
+      <div>
+        <h3>인게임 스크린샷 미리보기</h3>
+        <p class="subsection-desc">이미지를 클릭하면 큰 화면으로 자세히 확인할 수 있습니다.</p>
+      </div>
+    </div>
+    <div class="screenshot-strip" role="list" aria-label="인게임 스크린샷">
+      
+      <figure class="screenshot-card">
+        <button
+          type="button"
+          class="screenshot-trigger"
+          data-lightbox-index="0"
+          data-lightbox-src="./assets/store/1.png"
+          data-lightbox-title="타이틀 화면"
+          data-lightbox-caption="체인 링크 × 로그라이크 퍼즐, 매 판 새로운 퍼즐 모험"
+          aria-label="타이틀 화면 스크린샷 크게 보기"
+        >
+          <img
+            src="./assets/store/1.png"
+            alt="타이틀 화면 — 체인 링크 × 로그라이크 퍼즐, 매 판 새로운 퍼즐 모험"
+            loading="lazy"
+          />
+          <span class="screenshot-zoom-hint" aria-hidden="true">확대 보기</span>
+        </button>
+        <figcaption class="screenshot-meta">
+          <strong>타이틀 화면</strong>
+          <span>체인 링크 × 로그라이크 퍼즐, 매 판 새로운 퍼즐 모험</span>
+        </figcaption>
+      </figure>
+    
+      <figure class="screenshot-card">
+        <button
+          type="button"
+          class="screenshot-trigger"
+          data-lightbox-index="1"
+          data-lightbox-src="./assets/store/2.png"
+          data-lightbox-title="8방향 한붓그리기"
+          data-lightbox-caption="상하좌우 + 대각선으로 자유롭게 잇는 직관적인 3초 룰"
+          aria-label="8방향 한붓그리기 스크린샷 크게 보기"
+        >
+          <img
+            src="./assets/store/2.png"
+            alt="8방향 한붓그리기 — 상하좌우 + 대각선으로 자유롭게 잇는 직관적인 3초 룰"
+            loading="lazy"
+          />
+          <span class="screenshot-zoom-hint" aria-hidden="true">확대 보기</span>
+        </button>
+        <figcaption class="screenshot-meta">
+          <strong>8방향 한붓그리기</strong>
+          <span>상하좌우 + 대각선으로 자유롭게 잇는 직관적인 3초 룰</span>
+        </figcaption>
+      </figure>
+    
+      <figure class="screenshot-card">
+        <button
+          type="button"
+          class="screenshot-trigger"
+          data-lightbox-index="2"
+          data-lightbox-src="./assets/store/3.png"
+          data-lightbox-title="30초 타임어택 &amp; 콤보"
+          data-lightbox-caption="처음 10초 내 체인 확정 시 스피드 보너스 ×1.15 적용"
+          aria-label="30초 타임어택 &amp; 콤보 스크린샷 크게 보기"
+        >
+          <img
+            src="./assets/store/3.png"
+            alt="30초 타임어택 &amp; 콤보 — 처음 10초 내 체인 확정 시 스피드 보너스 ×1.15 적용"
+            loading="lazy"
+          />
+          <span class="screenshot-zoom-hint" aria-hidden="true">확대 보기</span>
+        </button>
+        <figcaption class="screenshot-meta">
+          <strong>30초 타임어택 &amp; 콤보</strong>
+          <span>처음 10초 내 체인 확정 시 스피드 보너스 ×1.15 적용</span>
+        </figcaption>
+      </figure>
+    
+      <figure class="screenshot-card">
+        <button
+          type="button"
+          class="screenshot-trigger"
+          data-lightbox-index="3"
+          data-lightbox-src="./assets/store/4.png"
+          data-lightbox-title="유물 드래프트"
+          data-lightbox-caption="스테이지 클리어마다 유물을 선택해 나만의 시너지 빌드 완성"
+          aria-label="유물 드래프트 스크린샷 크게 보기"
+        >
+          <img
+            src="./assets/store/4.png"
+            alt="유물 드래프트 — 스테이지 클리어마다 유물을 선택해 나만의 시너지 빌드 완성"
+            loading="lazy"
+          />
+          <span class="screenshot-zoom-hint" aria-hidden="true">확대 보기</span>
+        </button>
+        <figcaption class="screenshot-meta">
+          <strong>유물 드래프트</strong>
+          <span>스테이지 클리어마다 유물을 선택해 나만의 시너지 빌드 완성</span>
+        </figcaption>
+      </figure>
+    
+      <figure class="screenshot-card">
+        <button
+          type="button"
+          class="screenshot-trigger"
+          data-lightbox-index="4"
+          data-lightbox-src="./assets/store/5.png"
+          data-lightbox-title="테마팩 상점 &amp; 설정"
+          data-lightbox-caption="강아지·고양이·테디베어·크리스마스 스킨과 전용 BGM 자유 조합"
+          aria-label="테마팩 상점 &amp; 설정 스크린샷 크게 보기"
+        >
+          <img
+            src="./assets/store/5.png"
+            alt="테마팩 상점 &amp; 설정 — 강아지·고양이·테디베어·크리스마스 스킨과 전용 BGM 자유 조합"
+            loading="lazy"
+          />
+          <span class="screenshot-zoom-hint" aria-hidden="true">확대 보기</span>
+        </button>
+        <figcaption class="screenshot-meta">
+          <strong>테마팩 상점 &amp; 설정</strong>
+          <span>강아지·고양이·테디베어·크리스마스 스킨과 전용 BGM 자유 조합</span>
+        </figcaption>
+      </figure>
+    
+      <figure class="screenshot-card">
+        <button
+          type="button"
+          class="screenshot-trigger"
+          data-lightbox-index="5"
+          data-lightbox-src="./assets/store/6.png"
+          data-lightbox-title="강아지 테마팩 플레이"
+          data-lightbox-caption="전용 배경·상단 HUD 스킨·강아지 젬 5종과 루프 블래스트 연출"
+          aria-label="강아지 테마팩 플레이 스크린샷 크게 보기"
+        >
+          <img
+            src="./assets/store/6.png"
+            alt="강아지 테마팩 플레이 — 전용 배경·상단 HUD 스킨·강아지 젬 5종과 루프 블래스트 연출"
+            loading="lazy"
+          />
+          <span class="screenshot-zoom-hint" aria-hidden="true">확대 보기</span>
+        </button>
+        <figcaption class="screenshot-meta">
+          <strong>강아지 테마팩 플레이</strong>
+          <span>전용 배경·상단 HUD 스킨·강아지 젬 5종과 루프 블래스트 연출</span>
+        </figcaption>
+      </figure>
+    
+      <figure class="screenshot-card">
+        <button
+          type="button"
+          class="screenshot-trigger"
+          data-lightbox-index="6"
+          data-lightbox-src="./assets/store/7.png"
+          data-lightbox-title="고양이 테마팩 &amp; 보스전"
+          data-lightbox-caption="매 5스테이지마다 열리는 보스 모디파이어와 고양이 테마 플레이"
+          aria-label="고양이 테마팩 &amp; 보스전 스크린샷 크게 보기"
+        >
+          <img
+            src="./assets/store/7.png"
+            alt="고양이 테마팩 &amp; 보스전 — 매 5스테이지마다 열리는 보스 모디파이어와 고양이 테마 플레이"
+            loading="lazy"
+          />
+          <span class="screenshot-zoom-hint" aria-hidden="true">확대 보기</span>
+        </button>
+        <figcaption class="screenshot-meta">
+          <strong>고양이 테마팩 &amp; 보스전</strong>
+          <span>매 5스테이지마다 열리는 보스 모디파이어와 고양이 테마 플레이</span>
+        </figcaption>
+      </figure>
+    
+    </div>
       </div>
     </section>
 
@@ -664,7 +787,7 @@
           <span class="section-kicker">THEME PACKS</span>
           <h2>테마팩 안내 (기본 1종 + 상점 4종)</h2>
           <p>
-            보드의 젬 스킨과 배경음악(BGM)을 취향에 맞게 꾸며보세요.
+            <strong>전용 젬 스킨 5종 · 전체 배경 · 상단 HUD 스킨 · 전용 BGM 3곡</strong>으로 보드 분위기를 완전히 바꿔보세요.
             구매한 테마팩은 타이틀 화면의 <strong>로비 설정(⚙)</strong>에서 스킨과 BGM을 각각 ON/OFF하여 자유롭게 조합할 수 있습니다.
           </p>
         </div>
@@ -681,38 +804,95 @@
             <div class="theme-price">무료</div>
           </div>
           <div class="theme-card-body">
+            <div class="theme-gem-preview" aria-label="기본 프리즘 테마 기본 보석 5종 미리보기">
+      <span class="theme-gem-svg-wrap"><svg class="gem-svg" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+      <defs>
+        <radialGradient id="theme-default-gem-0" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#ff9ebb" />
+          <stop offset="55%" stop-color="#ff3b6b" />
+          <stop offset="100%" stop-color="#9e0b36" />
+        </radialGradient>
+      </defs>
+      <polygon points="32,5 55,19 55,45 32,59 9,45 9,19" fill="url(#theme-default-gem-0)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+      <polygon points="32,12 48,22 32,32 16,22" fill="rgba(255,255,255,0.28)" />
+      <circle cx="24" cy="21" r="3.5" fill="rgba(255,255,255,0.75)" />
+    </svg></span><span class="theme-gem-svg-wrap"><svg class="gem-svg" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+      <defs>
+        <radialGradient id="theme-default-gem-1" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#9bd4ff" />
+          <stop offset="55%" stop-color="#2998ff" />
+          <stop offset="100%" stop-color="#0c4396" />
+        </radialGradient>
+      </defs>
+      <polygon points="32,5 55,19 55,45 32,59 9,45 9,19" fill="url(#theme-default-gem-1)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+      <polygon points="32,12 48,22 32,32 16,22" fill="rgba(255,255,255,0.28)" />
+      <circle cx="24" cy="21" r="3.5" fill="rgba(255,255,255,0.75)" />
+    </svg></span><span class="theme-gem-svg-wrap"><svg class="gem-svg" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+      <defs>
+        <radialGradient id="theme-default-gem-2" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#9affd3" />
+          <stop offset="55%" stop-color="#18d98b" />
+          <stop offset="100%" stop-color="#066b43" />
+        </radialGradient>
+      </defs>
+      <polygon points="32,5 55,19 55,45 32,59 9,45 9,19" fill="url(#theme-default-gem-2)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+      <polygon points="32,12 48,22 32,32 16,22" fill="rgba(255,255,255,0.28)" />
+      <circle cx="24" cy="21" r="3.5" fill="rgba(255,255,255,0.75)" />
+    </svg></span><span class="theme-gem-svg-wrap"><svg class="gem-svg" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+      <defs>
+        <radialGradient id="theme-default-gem-3" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#ffe699" />
+          <stop offset="55%" stop-color="#ffb829" />
+          <stop offset="100%" stop-color="#9c5a00" />
+        </radialGradient>
+      </defs>
+      <polygon points="32,5 55,19 55,45 32,59 9,45 9,19" fill="url(#theme-default-gem-3)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+      <polygon points="32,12 48,22 32,32 16,22" fill="rgba(255,255,255,0.28)" />
+      <circle cx="24" cy="21" r="3.5" fill="rgba(255,255,255,0.75)" />
+    </svg></span><span class="theme-gem-svg-wrap"><svg class="gem-svg" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+      <defs>
+        <radialGradient id="theme-default-gem-4" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#e2b8ff" />
+          <stop offset="55%" stop-color="#b65cff" />
+          <stop offset="100%" stop-color="#581399" />
+        </radialGradient>
+      </defs>
+      <polygon points="32,5 55,19 55,45 32,59 9,45 9,19" fill="url(#theme-default-gem-4)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+      <polygon points="32,12 48,22 32,32 16,22" fill="rgba(255,255,255,0.28)" />
+      <circle cx="24" cy="21" r="3.5" fill="rgba(255,255,255,0.75)" />
+    </svg></span>
+    </div>
             <p class="theme-summary">선명한 5색 보석 젬과 경쾌한 기본 사운드로 즐길 수 있는 오리지널 프리즘 테마입니다.</p>
-            <p class="theme-details">구성: 기본 보석 젬 5종 · 전용 기본 배경음악(BGM)</p>
+            <p class="theme-details">기본 보석 젬 5종 · 전용 기본 배경음악(BGM)</p>
             <div class="theme-tags">
-              <span class="mini-pill">젬 스킨 5종</span>
-              <span class="mini-pill">전용 BGM 3곡</span>
-              <span class="mini-pill">기본 내장</span>
+              <span class="mini-pill">젬 스킨 5종</span><span class="mini-pill">전용 BGM 3곡</span><span class="mini-pill">기본 내장</span>
             </div>
           </div>
         </article>
       
         <article class="theme-card" style="--accent: #fb923c">
-          <div class="theme-card-top">
+          <div class="theme-card-top has-bg-preview" style="--theme-bg: url('./assets/themes/bg/puppy.png')">
             <div class="theme-meta-row">
               <span class="theme-category">테마팩</span>
-              <span class="theme-badge">서비스 특가</span>
+              
             </div>
             <h3>강아지 테마팩</h3>
             <div class="theme-price">₩1,000</div>
           </div>
           <div class="theme-card-body">
-            <p class="theme-summary">귀여운 강아지 콘셉트의 젬과 밝고 경쾌한 음악이 담긴 테마팩입니다.</p>
-            <p class="theme-details">구성: 강아지 젬 스킨 5종 · 전용 테마 음악(BGM)</p>
+            <div class="theme-gem-preview" aria-label="강아지 테마팩 젬 스킨 5종 미리보기">
+        <img class="theme-gem-thumb" src="./assets/themes/puppy_0.png" alt="강아지 테마팩 젬 1" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/puppy_1.png" alt="강아지 테마팩 젬 2" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/puppy_2.png" alt="강아지 테마팩 젬 3" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/puppy_3.png" alt="강아지 테마팩 젬 4" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/puppy_4.png" alt="강아지 테마팩 젬 5" width="44" height="44" loading="lazy" />
+      </div>
+            <p class="theme-summary">귀여운 강아지 젬과 경쾌한 전용 테마 음악이 담긴 테마팩입니다.</p>
+            <p class="theme-details">강아지 젬 스킨 5종 · 전용 테마 음악</p>
             <div class="theme-tags">
-              <span class="mini-pill">젬 스킨 5종</span>
-              <span class="mini-pill">전용 BGM 3곡</span>
-              <span class="mini-pill">영구 소장</span>
+              <span class="mini-pill">젬 스킨 5종</span><span class="mini-pill">전용 HUD 스킨</span><span class="mini-pill">전용 배경</span><span class="mini-pill">전용 BGM 3곡</span><span class="mini-pill">영구 소장</span>
             </div>
           </div>
         </article>
       
         <article class="theme-card" style="--accent: #f472b6">
-          <div class="theme-card-top">
+          <div class="theme-card-top has-bg-preview" style="--theme-bg: url('./assets/themes/bg/kitty.png')">
             <div class="theme-meta-row">
               <span class="theme-category">테마팩</span>
               
@@ -721,52 +901,55 @@
             <div class="theme-price">₩2,900</div>
           </div>
           <div class="theme-card-body">
-            <p class="theme-summary">새침하고 아기자기한 고양이 콘셉트의 젬과 감성적인 음악 테마팩입니다.</p>
-            <p class="theme-details">구성: 고양이 젬 스킨 5종 · 전용 테마 음악(BGM)</p>
+            <div class="theme-gem-preview" aria-label="고양이 테마팩 젬 스킨 5종 미리보기">
+        <img class="theme-gem-thumb" src="./assets/themes/kitty_0.png" alt="고양이 테마팩 젬 1" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/kitty_1.png" alt="고양이 테마팩 젬 2" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/kitty_2.png" alt="고양이 테마팩 젬 3" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/kitty_3.png" alt="고양이 테마팩 젬 4" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/kitty_4.png" alt="고양이 테마팩 젬 5" width="44" height="44" loading="lazy" />
+      </div>
+            <p class="theme-summary">아기자기한 고양이 젬과 감성적인 전용 테마 음악이 담긴 테마팩입니다.</p>
+            <p class="theme-details">고양이 젬 스킨 5종 · 전용 테마 음악</p>
             <div class="theme-tags">
-              <span class="mini-pill">젬 스킨 5종</span>
-              <span class="mini-pill">전용 BGM 3곡</span>
-              <span class="mini-pill">영구 소장</span>
+              <span class="mini-pill">젬 스킨 5종</span><span class="mini-pill">전용 HUD 스킨</span><span class="mini-pill">전용 배경</span><span class="mini-pill">전용 BGM 3곡</span><span class="mini-pill">영구 소장</span>
             </div>
           </div>
         </article>
       
         <article class="theme-card" style="--accent: #facc15">
-          <div class="theme-card-top">
+          <div class="theme-card-top has-bg-preview" style="--theme-bg: url('./assets/themes/bg/teddy.png')">
             <div class="theme-meta-row">
               <span class="theme-category">테마팩</span>
               
             </div>
-            <h3>곰(테디베어) 테마팩</h3>
+            <h3>테디베어 테마팩</h3>
             <div class="theme-price">₩2,900</div>
           </div>
           <div class="theme-card-body">
-            <p class="theme-summary">포근하고 따뜻한 감성의 테디베어 젬과 오르골풍 음악 테마팩입니다.</p>
-            <p class="theme-details">구성: 테디베어 젬 스킨 5종 · 전용 테마 음악(BGM)</p>
+            <div class="theme-gem-preview" aria-label="테디베어 테마팩 젬 스킨 5종 미리보기">
+        <img class="theme-gem-thumb" src="./assets/themes/teddy_0.png" alt="테디베어 테마팩 젬 1" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/teddy_1.png" alt="테디베어 테마팩 젬 2" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/teddy_2.png" alt="테디베어 테마팩 젬 3" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/teddy_3.png" alt="테디베어 테마팩 젬 4" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/teddy_4.png" alt="테디베어 테마팩 젬 5" width="44" height="44" loading="lazy" />
+      </div>
+            <p class="theme-summary">포근한 테디베어 젬과 따뜻한 전용 테마 음악이 담긴 테마팩입니다.</p>
+            <p class="theme-details">테디베어 젬 스킨 5종 · 전용 테마 음악</p>
             <div class="theme-tags">
-              <span class="mini-pill">젬 스킨 5종</span>
-              <span class="mini-pill">전용 BGM 3곡</span>
-              <span class="mini-pill">영구 소장</span>
+              <span class="mini-pill">젬 스킨 5종</span><span class="mini-pill">전용 HUD 스킨</span><span class="mini-pill">전용 배경</span><span class="mini-pill">전용 BGM 3곡</span><span class="mini-pill">영구 소장</span>
             </div>
           </div>
         </article>
       
         <article class="theme-card" style="--accent: #ef4444">
-          <div class="theme-card-top">
+          <div class="theme-card-top has-bg-preview" style="--theme-bg: url('./assets/themes/bg/christmas.png')">
             <div class="theme-meta-row">
-              <span class="theme-category">시즌 테마팩</span>
-              <span class="theme-badge">시즌</span>
+              <span class="theme-category">테마팩</span>
+              
             </div>
-            <h3>크리스마스 테마팩 (산타 &amp; 루돌프)</h3>
+            <h3>크리스마스 테마팩</h3>
             <div class="theme-price">₩2,900</div>
           </div>
           <div class="theme-card-body">
-            <p class="theme-summary">산타와 루돌프 젬, 경쾌한 겨울 캐롤 음악으로 꾸미는 시즌 테마팩입니다.</p>
-            <p class="theme-details">구성: 산타·루돌프 젬 스킨 5종 · 전용 캐롤 음악(BGM)</p>
+            <div class="theme-gem-preview" aria-label="크리스마스 테마팩 젬 스킨 5종 미리보기">
+        <img class="theme-gem-thumb" src="./assets/themes/chiristmas_0.png" alt="크리스마스 테마팩 젬 1" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/chiristmas_1.png" alt="크리스마스 테마팩 젬 2" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/chiristmas_2.png" alt="크리스마스 테마팩 젬 3" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/chiristmas_3.png" alt="크리스마스 테마팩 젬 4" width="44" height="44" loading="lazy" /><img class="theme-gem-thumb" src="./assets/themes/chiristmas_4.png" alt="크리스마스 테마팩 젬 5" width="44" height="44" loading="lazy" />
+      </div>
+            <p class="theme-summary">산타·루돌프 젬과 따뜻한 전용 테마 음악이 담긴 테마팩입니다.</p>
+            <p class="theme-details">산타·루돌프 젬 스킨 5종 · 전용 테마 음악</p>
             <div class="theme-tags">
-              <span class="mini-pill">젬 스킨 5종</span>
-              <span class="mini-pill">전용 BGM 3곡</span>
-              <span class="mini-pill">영구 소장</span>
+              <span class="mini-pill">젬 스킨 5종</span><span class="mini-pill">전용 HUD 스킨</span><span class="mini-pill">전용 배경</span><span class="mini-pill">전용 BGM 3곡</span><span class="mini-pill">영구 소장</span>
             </div>
           </div>
         </article>
@@ -828,7 +1011,7 @@
           <details class="faq-item">
             <summary>구매한 테마팩의 스킨만 쓰고 음악은 기본 BGM을 들을 수 있나요?</summary>
             <p>
-              네. 타이틀 화면의 로비 설정(⚙)에서 테마 스킨과 테마 BGM 적용 여부를 각각 따로 설정할 수 있으며,
+              네. 타이틀 화면의 로비 설정(⚙)에서 테마 스킨(젬·배경·HUD)과 테마 BGM 적용 여부를 각각 따로 설정할 수 있으며,
               플레이 중에도 상단 설정 버튼에서 음악을 간편하게 켜고 끌 수 있습니다.
             </p>
           </details>
@@ -854,7 +1037,7 @@
     <div class="container footer-inner">
       <div>
         <div class="brand">
-          <span class="brand-mark" aria-hidden="true">◈</span>
+          <img class="brand-icon" src="./assets/store/icon.png" alt="Prism Chain" width="32" height="32" />
           <span class="brand-name">Prism Chain</span>
         </div>
         <p class="footer-desc">7×7 8방향 한붓그리기 로그라이크 체인 퍼즐 게임 안내 페이지</p>
@@ -866,9 +1049,27 @@
         <a href="#bosses">보스전</a>
         <a href="#themes">테마팩</a>
         <a href="#tips">공략 &amp; FAQ</a>
+        <a class="footer-store-link" href="https://m.onestore.co.kr/v2/ko-kr/app/0001015454" target="_blank" rel="noopener noreferrer"><img class="store-logo-xs" src="./assets/ui/store-onestore.png" alt="원스토어" width="15" height="15" /><span>원스토어 다운로드</span></a>
       </div>
     </div>
   </footer>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="스크린샷 크게 보기" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="닫기">×</button>
+      <button type="button" class="lightbox-nav lightbox-prev" aria-label="이전 스크린샷">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption class="lightbox-caption">
+          <strong id="lightbox-title"></strong>
+          <span id="lightbox-desc"></span>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" aria-label="다음 스크린샷">›</button>
+    </div>
+  </div>
 
   <script src="./app.js" defer></script>
 </body>

@@ -282,72 +282,180 @@
   "themes": [
     {
       "id": "default",
+      "icon": "◈",
       "name": "기본 프리즘 테마",
       "category": "기본 제공",
       "price": 0,
       "badge": "기본",
       "accent": "#38bdf8",
       "summary": "선명한 5색 보석 젬과 경쾌한 기본 사운드로 즐길 수 있는 오리지널 프리즘 테마입니다.",
-      "details": "구성: 기본 보석 젬 5종 · 전용 기본 배경음악(BGM)",
+      "details": "기본 보석 젬 5종 · 전용 기본 배경음악(BGM)",
       "isDefault": true,
       "bgmCount": 3,
-      "customImageCount": 0
+      "customImageCount": 0,
+      "gemImages": [],
+      "hasHudSkin": false,
+      "hasPageBg": false,
+      "pageBgImage": null
     },
     {
       "id": "puppy",
       "productId": "com.diceworld.prismchain.theme.puppy",
+      "icon": "🐶",
       "name": "강아지 테마팩",
       "category": "테마팩",
       "price": 1000,
-      "badge": "서비스 특가",
+      "badge": null,
       "accent": "#fb923c",
-      "summary": "귀여운 강아지 콘셉트의 젬과 밝고 경쾌한 음악이 담긴 테마팩입니다.",
-      "details": "구성: 강아지 젬 스킨 5종 · 전용 테마 음악(BGM)",
+      "summary": "귀여운 강아지 젬과 경쾌한 전용 테마 음악이 담긴 테마팩입니다.",
+      "details": "강아지 젬 스킨 5종 · 전용 테마 음악",
       "isDefault": false,
       "bgmCount": 3,
-      "customImageCount": 0
+      "customImageCount": 5,
+      "gemImages": [
+        "assets/themes/puppy_0.png",
+        "assets/themes/puppy_1.png",
+        "assets/themes/puppy_2.png",
+        "assets/themes/puppy_3.png",
+        "assets/themes/puppy_4.png"
+      ],
+      "hasHudSkin": true,
+      "hasPageBg": true,
+      "pageBgImage": "assets/themes/bg/puppy.png"
     },
     {
       "id": "kitty",
       "productId": "com.diceworld.prismchain.theme.kitty",
+      "icon": "🐱",
       "name": "고양이 테마팩",
       "category": "테마팩",
       "price": 2900,
       "badge": null,
       "accent": "#f472b6",
-      "summary": "새침하고 아기자기한 고양이 콘셉트의 젬과 감성적인 음악 테마팩입니다.",
-      "details": "구성: 고양이 젬 스킨 5종 · 전용 테마 음악(BGM)",
+      "summary": "아기자기한 고양이 젬과 감성적인 전용 테마 음악이 담긴 테마팩입니다.",
+      "details": "고양이 젬 스킨 5종 · 전용 테마 음악",
       "isDefault": false,
       "bgmCount": 3,
-      "customImageCount": 0
+      "customImageCount": 5,
+      "gemImages": [
+        "assets/themes/kitty_0.png",
+        "assets/themes/kitty_1.png",
+        "assets/themes/kitty_2.png",
+        "assets/themes/kitty_3.png",
+        "assets/themes/kitty_4.png"
+      ],
+      "hasHudSkin": true,
+      "hasPageBg": true,
+      "pageBgImage": "assets/themes/bg/kitty.png"
     },
     {
       "id": "teddy",
       "productId": "com.diceworld.prismchain.theme.teddy",
-      "name": "곰(테디베어) 테마팩",
+      "icon": "🧸",
+      "name": "테디베어 테마팩",
       "category": "테마팩",
       "price": 2900,
       "badge": null,
       "accent": "#facc15",
-      "summary": "포근하고 따뜻한 감성의 테디베어 젬과 오르골풍 음악 테마팩입니다.",
-      "details": "구성: 테디베어 젬 스킨 5종 · 전용 테마 음악(BGM)",
+      "summary": "포근한 테디베어 젬과 따뜻한 전용 테마 음악이 담긴 테마팩입니다.",
+      "details": "테디베어 젬 스킨 5종 · 전용 테마 음악",
       "isDefault": false,
       "bgmCount": 3,
-      "customImageCount": 0
+      "customImageCount": 5,
+      "gemImages": [
+        "assets/themes/teddy_0.png",
+        "assets/themes/teddy_1.png",
+        "assets/themes/teddy_2.png",
+        "assets/themes/teddy_3.png",
+        "assets/themes/teddy_4.png"
+      ],
+      "hasHudSkin": true,
+      "hasPageBg": true,
+      "pageBgImage": "assets/themes/bg/teddy.png"
     },
     {
       "id": "christmas",
       "productId": "com.diceworld.prismchain.theme.christmas",
-      "name": "크리스마스 테마팩 (산타 & 루돌프)",
-      "category": "시즌 테마팩",
+      "icon": "🎄",
+      "name": "크리스마스 테마팩",
+      "category": "테마팩",
       "price": 2900,
-      "badge": "시즌",
+      "freePromoUntil": "2027-01-31T23:59:59+09:00",
+      "badge": null,
       "accent": "#ef4444",
-      "summary": "산타와 루돌프 젬, 경쾌한 겨울 캐롤 음악으로 꾸미는 시즌 테마팩입니다.",
-      "details": "구성: 산타·루돌프 젬 스킨 5종 · 전용 캐롤 음악(BGM)",
+      "summary": "산타·루돌프 젬과 따뜻한 전용 테마 음악이 담긴 테마팩입니다.",
+      "details": "산타·루돌프 젬 스킨 5종 · 전용 테마 음악",
       "isDefault": false,
       "bgmCount": 3,
-      "customImageCount": 0
+      "customImageCount": 5,
+      "gemImages": [
+        "assets/themes/chiristmas_0.png",
+        "assets/themes/chiristmas_1.png",
+        "assets/themes/chiristmas_2.png",
+        "assets/themes/chiristmas_3.png",
+        "assets/themes/chiristmas_4.png"
+      ],
+      "hasHudSkin": true,
+      "hasPageBg": true,
+      "pageBgImage": "assets/themes/bg/christmas.png"
+    }
+  ],
+  "storeMedia": {
+    "icon": "assets/store/icon.png",
+    "graphic": "assets/store/graphic.png",
+    "screenshots": [
+      {
+        "file": "1.png",
+        "title": "타이틀 화면",
+        "caption": "체인 링크 × 로그라이크 퍼즐, 매 판 새로운 퍼즐 모험",
+        "src": "assets/store/1.png"
+      },
+      {
+        "file": "2.png",
+        "title": "8방향 한붓그리기",
+        "caption": "상하좌우 + 대각선으로 자유롭게 잇는 직관적인 3초 룰",
+        "src": "assets/store/2.png"
+      },
+      {
+        "file": "3.png",
+        "title": "30초 타임어택 & 콤보",
+        "caption": "처음 10초 내 체인 확정 시 스피드 보너스 ×1.15 적용",
+        "src": "assets/store/3.png"
+      },
+      {
+        "file": "4.png",
+        "title": "유물 드래프트",
+        "caption": "스테이지 클리어마다 유물을 선택해 나만의 시너지 빌드 완성",
+        "src": "assets/store/4.png"
+      },
+      {
+        "file": "5.png",
+        "title": "테마팩 상점 & 설정",
+        "caption": "강아지·고양이·테디베어·크리스마스 스킨과 전용 BGM 자유 조합",
+        "src": "assets/store/5.png"
+      },
+      {
+        "file": "6.png",
+        "title": "강아지 테마팩 플레이",
+        "caption": "전용 배경·상단 HUD 스킨·강아지 젬 5종과 루프 블래스트 연출",
+        "src": "assets/store/6.png"
+      },
+      {
+        "file": "7.png",
+        "title": "고양이 테마팩 & 보스전",
+        "caption": "매 5스테이지마다 열리는 보스 모디파이어와 고양이 테마 플레이",
+        "src": "assets/store/7.png"
+      }
+    ]
+  },
+  "stores": [
+    {
+      "id": "onestore",
+      "name": "원스토어",
+      "shortLabel": "원스토어",
+      "ctaLabel": "원스토어에서 다운로드",
+      "url": "https://m.onestore.co.kr/v2/ko-kr/app/0001015454",
+      "logo": "store-onestore.png"
     }
   ]
 }
