@@ -755,7 +755,8 @@ main {
   box-shadow: inset 0 0 22px var(--ship-glow-soft, rgba(34, 211, 238, 0.18));
 }
 
-.ship-sprite-wrap img {
+.ship-sprite-wrap img,
+.ship-sprite-wrap .ship-fallback-svg {
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -869,6 +870,20 @@ main {
 .ship-price {
   font-weight: 800;
   color: var(--amber);
+}
+
+.ship-upgrade-footer {
+  margin-top: -8px;
+  padding-top: 0;
+  border-top: 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.ship-upgrade-cost {
+  font-weight: 700;
+  color: #cbd5e1;
+  font-variant-numeric: tabular-nums;
 }
 
 /* Skill Cards */

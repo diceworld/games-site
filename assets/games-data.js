@@ -235,7 +235,7 @@ window.GAMES_CATALOG = [
       { label: '게임 소개', href: 'graze-storm/index.html' },
       { label: '기체 도감', href: 'graze-storm/ships.html', badge: '13' },
       { label: '스킬 & 강화', href: 'graze-storm/skills.html', badge: '17' },
-      { label: '스테이지 & 보스', href: 'graze-storm/stages.html', badge: '50+∞' }
+      { label: '스테이지 & 보스', href: 'graze-storm/stages.html', badge: '100+∞' }
     ]
   },
   {
