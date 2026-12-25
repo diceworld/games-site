@@ -318,6 +318,13 @@ main {
   color: #ffffff;
 }
 
+.btn-hub-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
 .hero-visual {
   display: flex;
   flex-direction: column;

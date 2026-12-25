@@ -328,6 +328,13 @@ code {
   background: rgba(51, 65, 85, 0.9);
 }
 
+.btn-hub-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
 /* KPI Strip */
 .stats-strip {
   display: grid;
@@ -1559,6 +1566,15 @@ table.data-table {
   color: #fde68a;
   border-color: rgba(245, 158, 11, 0.5);
   background: rgba(255, 255, 255, 0.09);
+}
+
+.footer-links .footer-hub-link {
+  color: var(--text-secondary);
+  transition: color 0.18s ease;
+}
+
+.footer-links .footer-hub-link:hover {
+  color: #fde68a;
 }
 
 .footer-meta {

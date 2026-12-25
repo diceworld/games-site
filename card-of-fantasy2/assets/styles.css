@@ -348,6 +348,13 @@ code {
   border-color: rgba(255, 255, 255, 0.22);
 }
 
+.btn-hub-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

@@ -326,6 +326,19 @@ code {
   border: 1px solid var(--border);
 }
 
+.btn-ghost:hover {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.42);
+  color: #ffffff;
+}
+
+.btn-home-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1251,12 +1264,6 @@ code {
   gap: 20px;
 }
 
-.footer-desc {
-  margin: 8px 0 0;
-  color: var(--text-muted);
-  font-size: 0.88rem;
-}
-
 .footer-links {
   display: flex;
   flex-wrap: wrap;
@@ -1280,6 +1287,14 @@ code {
 
 .footer-links .footer-store-link:hover {
   color: var(--primary);
+}
+
+.footer-links .footer-games-link {
+  color: var(--text-soft);
+}
+
+.footer-links .footer-games-link:hover {
+  color: #ffffff;
 }
 
 /* Responsive */

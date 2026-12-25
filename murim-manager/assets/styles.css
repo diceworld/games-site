@@ -328,6 +328,13 @@ p {
   border-color: var(--parchment-dim);
 }
 
+.btn-hub-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
 /* Store CTA: 스토어 다운로드 버튼 */
 .btn-store {
   background: rgba(240, 230, 210, 0.09);
@@ -1002,6 +1009,14 @@ tbody tr:hover {
 
 .footer-links .footer-store-link:hover {
   color: var(--gold-bright);
+}
+
+.footer-links .footer-hub-link {
+  color: var(--parchment-muted);
+}
+
+.footer-links .footer-hub-link:hover {
+  color: var(--parchment);
 }
 
 .footer-copy {

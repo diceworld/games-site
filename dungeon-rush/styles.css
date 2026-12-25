@@ -134,6 +134,7 @@ button, input, select { font: inherit; color: inherit; }
   color: var(--text-muted);
 }
 .btn-ghost:hover { color: var(--text); border-color: var(--border-strong); }
+.btn-hub-icon { width: 17px; height: 17px; flex-shrink: 0; opacity: 0.8; }
 .btn-sm { padding: 7px 13px; font-size: 0.86rem; border-radius: 8px; }
 
 /* Hero */
@@ -903,6 +904,7 @@ button, input, select { font: inherit; color: inherit; }
 .footer-brand span { font-size: 0.84rem; color: var(--text-muted); }
 .footer-links { font-size: 0.84rem; color: var(--text-muted); }
 .footer-links a:hover { color: var(--gold); }
+.footer-links .footer-hub-link { color: var(--text-dim); font-weight: 700; }
 
 /* Responsive */
 @media (max-width: 860px) {
